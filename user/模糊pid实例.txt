@@ -1,0 +1,60 @@
+// 定义一个指向PID结构体指针的指针数组，用于存储多个PID控制器的指针
+struct PID **pid_vector;
+
+// main函数中初始化
+
+// 定义一个二维数组rule_base，用于存储模糊控制规则库
+int rule_base[][qf_default] = {
+    // delta kp规则库
+    {PB, PB, PM, PM, PS, ZO, ZO},
+    {PB, PB, PM, PS, PS, ZO, NS},
+    {PM, PM, PM, PS, ZO, NS, NS},
+    {PM, PM, PS, ZO, NS, NM, NM},
+    {PS, PS, ZO, NS, NS, NM, NM},
+    {PS, ZO, NS, NM, NM, NM, NB},
+    {ZO, ZO, NM, NM, NM, NB, NB},
+    // delta ki规则库
+    {NB, NB, NM, NM, NS, ZO, ZO},
+    {NB, NB, NM, NS, NS, ZO, ZO},
+    {NB, NM, NS, NS, ZO, PS, PS},
+    {NM, NM, NS, ZO, PS, PM, PM},
+    {NM, NS, ZO, PS, PS, PM, PB},
+    {ZO, ZO, PS, PS, PM, PB, PB},
+    {ZO, ZO, PS, PM, PM, PB, PB},
+    // delta kd规则库
+    {PS, NS, NB, NB, NB, NM, PS},
+    {PS, NS, NB, NM, NM, NS, ZO},
+    {ZO, NS, NM, NM, NS, NS, ZO},
+    {ZO, NS, NS, NS, NS, NS, ZO},
+    {ZO, ZO, ZO, ZO, ZO, ZO, ZO},
+    {PB, PS, PS, PS, PS, PS, PB},
+    {PB, PM, PM, PM, PS, PS, PB}
+};
+
+// 定义一个数组mf_params，用于存储隶属函数的默认参数
+int mf_params[4 * qf_default] = {-3, -3, -2, 0,
+                                -3, -2, -1, 0,
+                                -2, -1,  0, 0,
+                                -1,  0,  1, 0,
+                                 0,  1,  2, 0,
+                                 1,  2,  3, 0,
+                                 2,  3,  3, 0};
+
+// 定义一个二维数组fuzzy_pid_params，用于存储模糊PID控制器的参数
+float fuzzy_pid_params[1][pid_params_count] = {{25.4597502f,  10.0053997f,    15.59500027f,    1800, 0, 0, 1}};
+
+// 调用fuzzy_pid_vector_init函数初始化模糊PID控制器向量
+struct PID **subpid_vector = fuzzy_pid_vector_init(fuzzy_pid_params, 4.0f, 4, 1, 0, mf_params, rule_base, 1);
+
+// 将初始化后的模糊PID控制器向量赋值给全局变量pid_vector
+pid_vector = subpid_vector;
+
+// 中断中调用
+// 调用fuzzy_pid_control函数进行模糊PID控制计算
+control_uk = fuzzy_pid_control(Voltage_Real, pid.Ref, pid_vector[0]);
+// 如果计算结果小于150，则将结果限制为150
+if(control_uk < 150)
+    control_uk = 150;
+// 如果计算结果大于2800，则将结果限制为2800
+else if (control_uk > 2800)
+    control_uk = 2800;

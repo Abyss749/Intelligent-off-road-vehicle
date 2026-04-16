@@ -1,0 +1,7920 @@
+	; Module start
+	.compiler_version	"TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler v1.1r8 Build 22011964"
+	.compiler_invocation	"ctc -f cc27560a --dep-file=fuzzyPID.d -c99 --fp-model=1cFLNRSTZ -D__CPU__=tc26xb -D__CPU_TC26XB__ --core=tc1.6.x -D__CPU__=tc26xb -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18) -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\API -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\BSP -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\FATFS -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\FATFS\\\\exfuns -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\FATFS\\\\src -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\MALLOC -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Configurations -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Infra -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Platform -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Platform\\\\Tricore -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Platform\\\\Tricore\\\\Compilers -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Sfr -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Sfr\\\\TC26B -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Sfr\\\\TC26B\\\\_Reg -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\If -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\If\\\\Ccu6If -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\StdIf -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Bsp -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Comm -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\General -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Math -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Time -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\_Utilities -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Asc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Lin -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Spi -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6 -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Icu -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\PwmBc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\PwmHl -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\TPwm -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Timer -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\TimerWithTrigger -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cif -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cif\\\\Cam -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cif\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\CStart -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Irq -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Trap -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma\\\\Dma -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc\\\\Dsadc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc\\\\Rdc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dts -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dts\\\\Dts -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dts\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Emem -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Emem\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eray -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eray\\\\Eray -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eray\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eth -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eth\\\\Phy_Pef7071 -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eth\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fce -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fce\\\\Crc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fce\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fft -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fft\\\\Fft -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fft\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Flash -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Flash\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12 -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12\\\\IncrEnc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom\\\\Pwm -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom\\\\PwmHl -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom\\\\Timer -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tim -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tim\\\\In -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom\\\\Pwm -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom\\\\PwmHl -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom\\\\Timer -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Trig -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Hssl -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Hssl\\\\Hssl -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Hssl\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\I2c -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\I2c\\\\I2c -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\I2c\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Iom -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Iom\\\\Driver -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Iom\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Msc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Msc\\\\Msc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Msc\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Mtu -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Mtu\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Multican -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Multican\\\\Can -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Multican\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port\\\\Io -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5 -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5\\\\Psi5 -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5s -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5s\\\\Psi5s -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5s\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\SpiMaster -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\SpiSlave -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Scu -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Scu\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Sent -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Sent\\\\Sent -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Sent\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Smu -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Smu\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Src -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Src\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm\\\\Timer -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc\\\\Adc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Impl -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib\\\\DataHandling -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib\\\\InternalMux -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_PinMap -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\zf_common -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\zf_device -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\zf_driver -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\user -g2 -w544 -w557 -t4 --language=+volatile -N0 -O0 -Y0 -Z0 --compact-max-size=200 --misrac-version=2004 -o libraries/API/fuzzyPID.src ../libraries/API/fuzzyPID.c"
+	.compiler_name		"ctc"
+	;source	'../libraries/API/fuzzyPID.c'
+
+	
+$TC16X
+	.sdecl	'.rodata.fuzzyPID..3.cnt',data,rom
+	.sect	'.rodata.fuzzyPID..3.cnt'
+	.align	4
+.3.cnt:	.type	object
+	.size	.3.cnt,8
+	.word	-350469331,1058682594
+	
+	.sdecl	'.text.fuzzyPID.fuzzy_init',code,cluster('fuzzy_init')
+	.sect	'.text.fuzzyPID.fuzzy_init'
+	.align	2
+	
+	.global	fuzzy_init
+; Function fuzzy_init
+.L125:
+fuzzy_init:	.type	func
+	mov	d8,d4
+.L605:
+	mov	d15,d5
+.L607:
+	mov	d4,#32
+.L603:
+	call	malloc
+.L604:
+	mov.aa	a15,a2
+.L609:
+	st.w	[a15],d8
+.L850:
+	st.w	[a15]4,d15
+.L851:
+	add	d8,d15
+.L606:
+	mul	d4,d8,#4
+	call	malloc
+.L608:
+	st.a	[a15]12,a2
+.L852:
+	mul	d4,d15,#4
+	call	malloc
+.L853:
+	st.a	[a15]28,a2
+.L854:
+	mov.aa	a2,a15
+.L610:
+	j	.L2
+.L2:
+	ret
+.L359:
+	
+__fuzzy_init_function_end:
+	.size	fuzzy_init,__fuzzy_init_function_end-fuzzy_init
+.L196:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.delete_fuzzy',code,cluster('delete_fuzzy')
+	.sect	'.text.fuzzyPID.delete_fuzzy'
+	.align	2
+	
+	.global	delete_fuzzy
+; Function delete_fuzzy
+.L127:
+delete_fuzzy:	.type	func
+	mov.aa	a15,a4
+.L612:
+	ld.a	a4,[a15]12
+.L611:
+	call	free
+.L1204:
+	ld.a	a4,[a15]28
+	call	free
+.L1205:
+	mov.aa	a4,a15
+.L613:
+	call	free
+.L614:
+	ret
+.L514:
+	
+__delete_fuzzy_function_end:
+	.size	delete_fuzzy,__delete_fuzzy_function_end-delete_fuzzy
+.L276:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.fuzzy_params_init',code,cluster('fuzzy_params_init')
+	.sect	'.text.fuzzyPID.fuzzy_params_init'
+	.align	2
+	
+	.global	fuzzy_params_init
+; Function fuzzy_params_init
+.L129:
+fuzzy_params_init:	.type	func
+	mov	d1,#0
+.L615:
+	j	.L3
+.L4:
+	mul	d15,d1,#4
+.L859:
+	ld.a	a15,[a4]12
+.L860:
+	addsc.a	a15,a15,d15,#0
+.L861:
+	st.w	[a15],d4
+.L862:
+	add	d1,#1
+.L3:
+	ld.w	d0,[a4]
+.L863:
+	ld.w	d15,[a4]4
+.L864:
+	add	d0,d15
+.L865:
+	jlt.u	d1,d0,.L4
+.L373:
+	mov	d0,#0
+.L616:
+	j	.L5
+.L6:
+	mul	d15,d0,#4
+.L866:
+	ld.a	a15,[a4]28
+.L867:
+	addsc.a	a15,a15,d15,#0
+.L868:
+	mov	d15,#0
+.L869:
+	st.w	[a15],d15
+.L870:
+	add	d0,#1
+.L5:
+	ld.w	d15,[a4]4
+.L871:
+	jlt.u	d0,d15,.L6
+.L375:
+	st.a	[a4]16,a5
+.L872:
+	st.a	[a4]24,a6
+.L873:
+	st.w	[a4]8,d5
+.L874:
+	st.w	[a4]20,d6
+.L875:
+	ret
+.L364:
+	
+__fuzzy_params_init_function_end:
+	.size	fuzzy_params_init,__fuzzy_params_init_function_end-fuzzy_params_init
+.L201:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.gaussmf',code,cluster('gaussmf')
+	.sect	'.text.fuzzyPID.gaussmf'
+	.align	2
+	
+	.global	gaussmf
+; Function gaussmf
+.L131:
+gaussmf:	.type	func
+	sub.f	d15,d4,d6
+	div.f	d4,d15,d5
+.L619:
+	movh	d5,#16384
+.L618:
+	call	_powprecisef
+.L617:
+	insn.t	d4,d2:31,d2:31
+	call	expf
+.L1210:
+	j	.L7
+.L7:
+	ret
+.L516:
+	
+__gaussmf_function_end:
+	.size	gaussmf,__gaussmf_function_end-gaussmf
+.L281:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.gbellmf',code,cluster('gbellmf')
+	.sect	'.text.fuzzyPID.gbellmf'
+	.align	2
+	
+	.global	gbellmf
+; Function gbellmf
+.L133:
+gbellmf:	.type	func
+	sub.f	d15,d4,d7
+	div.f	d15,d15,d5
+	insert	d4,d15,#0,#31,#1
+.L622:
+	movh	d15,#16384
+	mul.f	d5,d6,d15
+.L620:
+	call	_powprecisef
+.L621:
+	movh	d15,#16256
+	add.f	d2,d2,d15
+.L1215:
+	j	.L8
+.L8:
+	ret
+.L520:
+	
+__gbellmf_function_end:
+	.size	gbellmf,__gbellmf_function_end-gbellmf
+.L286:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.sigmf',code,cluster('sigmf')
+	.sect	'.text.fuzzyPID.sigmf'
+	.align	2
+	
+	.global	sigmf
+; Function sigmf
+.L135:
+sigmf:	.type	func
+	sub.f	d15,d6,d4
+	mul.f	d4,d5,d15
+.L624:
+	call	expf
+.L623:
+	movh	d15,#16256
+	add.f	d2,d2,d15
+.L1220:
+	j	.L9
+.L9:
+	ret
+.L525:
+	
+__sigmf_function_end:
+	.size	sigmf,__sigmf_function_end-sigmf
+.L291:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.trapmf',code,cluster('trapmf')
+	.sect	'.text.fuzzyPID.trapmf'
+	.align	2
+	
+	.global	trapmf
+; Function trapmf
+.L137:
+trapmf:	.type	func
+	ld.w	d0,[a10]
+.L625:
+	cmp.f	d15,d4,d5
+	and	d15,#6
+	ne	d15,d15,#0
+.L1225:
+	jeq	d15,#0,.L10
+.L1226:
+	cmp.f	d15,d4,d6
+	extr.u	d15,d15,#0,#1
+	jeq	d15,#0,.L11
+.L1227:
+	sub.f	d15,d4,d5
+.L1228:
+	sub.f	d0,d6,d5
+.L626:
+	div.f	d2,d15,d0
+.L1229:
+	j	.L12
+.L11:
+.L10:
+	cmp.f	d15,d4,d6
+	and	d15,#6
+	ne	d15,d15,#0
+.L1230:
+	jeq	d15,#0,.L13
+.L1231:
+	cmp.f	d15,d4,d7
+	extr.u	d15,d15,#0,#1
+	jeq	d15,#0,.L14
+.L1232:
+	movh	d2,#16256
+.L1233:
+	j	.L15
+.L14:
+.L13:
+	cmp.f	d15,d4,d7
+	and	d15,#6
+	ne	d15,d15,#0
+.L1234:
+	jeq	d15,#0,.L16
+.L1235:
+	cmp.f	d15,d4,d0
+	and	d15,#3
+	ne	d15,d15,#0
+	jeq	d15,#0,.L17
+.L1236:
+	sub.f	d15,d0,d4
+.L1237:
+	sub.f	d0,d0,d7
+.L627:
+	div.f	d2,d15,d0
+.L1238:
+	j	.L18
+.L17:
+.L16:
+	mov	d2,#0
+.L1239:
+	j	.L19
+.L19:
+.L18:
+.L15:
+.L12:
+	ret
+.L529:
+	
+__trapmf_function_end:
+	.size	trapmf,__trapmf_function_end-trapmf
+.L296:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.trimf',code,cluster('trimf')
+	.sect	'.text.fuzzyPID.trimf'
+	.align	2
+	
+	.global	trimf
+; Function trimf
+.L139:
+trimf:	.type	func
+	sub.a	a10,#8
+.L628:
+	st.w	[a10],d7
+.L1244:
+	mov	d7,d6
+.L630:
+	call	trapmf
+.L629:
+	j	.L20
+.L20:
+	ret
+.L535:
+	
+__trimf_function_end:
+	.size	trimf,__trimf_function_end-trimf
+.L301:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.zmf',code,cluster('zmf')
+	.sect	'.text.fuzzyPID.zmf'
+	.align	2
+	
+	.global	zmf
+; Function zmf
+.L141:
+zmf:	.type	func
+	cmp.f	d15,d4,d5
+	and	d15,#3
+	ne	d15,d15,#0
+.L1249:
+	jeq	d15,#0,.L21
+.L1250:
+	movh	d2,#16256
+.L1251:
+	j	.L22
+.L21:
+	cmp.f	d15,d4,d5
+	and	d15,#6
+	ne	d15,d15,#0
+.L1252:
+	jeq	d15,#0,.L23
+.L1253:
+	add.f	d15,d5,d6
+.L1254:
+	movh	d0,#16384
+.L1255:
+	div.f	d15,d15,d0
+.L1256:
+	cmp.f	d15,d4,d15
+	and	d15,#3
+	ne	d15,d15,#0
+	jeq	d15,#0,.L24
+.L1257:
+	movh	d15,#16256
+.L1258:
+	sub.f	d0,d4,d5
+	sub.f	d1,d6,d5
+	div.f	d4,d0,d1
+.L633:
+	movh	d5,#16384
+.L631:
+	call	_powprecisef
+.L632:
+	movh	d0,#16384
+.L1259:
+	msub.f	d2,d15,d2,d0
+.L1260:
+	j	.L25
+.L24:
+.L23:
+	add.f	d15,d5,d6
+.L1261:
+	movh	d0,#16384
+.L1262:
+	div.f	d15,d15,d0
+.L1263:
+	cmp.f	d15,d4,d15
+	and	d15,#6
+	ne	d15,d15,#0
+.L1264:
+	jeq	d15,#0,.L26
+.L1265:
+	cmp.f	d15,d4,d6
+	extr.u	d15,d15,#0,#1
+	jeq	d15,#0,.L27
+.L1266:
+	sub.f	d15,d4,d6
+	sub.f	d0,d6,d5
+	div.f	d4,d15,d0
+.L636:
+	movh	d5,#16384
+.L634:
+	call	_powprecisef
+.L635:
+	movh	d15,#16384
+.L1267:
+	mul.f	d2,d2,d15
+.L1268:
+	j	.L28
+.L27:
+.L26:
+	mov	d2,#0
+.L1269:
+	j	.L29
+.L29:
+.L28:
+.L25:
+.L22:
+	ret
+.L540:
+	
+__zmf_function_end:
+	.size	zmf,__zmf_function_end-zmf
+.L306:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.mf',code,cluster('mf')
+	.sect	'.text.fuzzyPID.mf'
+	.align	2
+	
+	.global	mf
+; Function mf
+.L143:
+mf:	.type	func
+	sub.a	a10,#8
+.L637:
+	mov	d15,#0
+	jeq	d15,d5,.L30
+.L1274:
+	mov	d15,#1
+	jeq	d15,d5,.L31
+.L1275:
+	mov	d15,#2
+	jeq	d15,d5,.L32
+.L1276:
+	mov	d15,#3
+	jeq	d15,d5,.L33
+.L1277:
+	mov	d15,#5
+	jeq	d15,d5,.L34
+	j	.L35
+.L30:
+	ld.w	d15,[a4]
+.L1278:
+	itof	d5,d15
+.L638:
+	ld.w	d15,[a4]4
+.L1279:
+	itof	d6,d15
+	call	gaussmf
+.L639:
+	j	.L36
+.L31:
+	ld.w	d15,[a4]
+.L1280:
+	itof	d5,d15
+.L640:
+	ld.w	d15,[a4]4
+.L1281:
+	itof	d6,d15
+.L1282:
+	ld.w	d15,[a4]8
+.L1283:
+	itof	d7,d15
+	call	gbellmf
+.L641:
+	j	.L37
+.L32:
+	ld.w	d15,[a4]
+.L1284:
+	itof	d5,d15
+.L642:
+	ld.w	d15,[a4]8
+.L1285:
+	itof	d6,d15
+	call	sigmf
+.L643:
+	j	.L38
+.L33:
+	ld.w	d15,[a4]12
+.L1286:
+	itof	d15,d15
+	st.w	[a10],d15
+.L1287:
+	ld.w	d15,[a4]
+.L1288:
+	itof	d5,d15
+.L644:
+	ld.w	d15,[a4]4
+.L1289:
+	itof	d6,d15
+.L1290:
+	ld.w	d15,[a4]8
+.L1291:
+	itof	d7,d15
+	call	trapmf
+.L645:
+	j	.L39
+.L34:
+	ld.w	d15,[a4]
+.L1292:
+	itof	d5,d15
+.L646:
+	ld.w	d15,[a4]4
+.L1293:
+	itof	d6,d15
+	call	zmf
+.L647:
+	j	.L40
+.L35:
+	ld.w	d15,[a4]
+.L1294:
+	itof	d5,d15
+.L648:
+	ld.w	d15,[a4]4
+.L1295:
+	itof	d6,d15
+.L1296:
+	ld.w	d15,[a4]8
+.L1297:
+	itof	d7,d15
+	call	trimf
+.L649:
+	j	.L41
+.L41:
+.L40:
+.L39:
+.L38:
+.L37:
+.L36:
+	ret
+.L544:
+	
+__mf_function_end:
+	.size	mf,__mf_function_end-mf
+.L311:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.or',code,cluster('or')
+	.sect	'.text.fuzzyPID.or'
+	.align	2
+	
+	.global	or
+; Function or
+.L145:
+or:	.type	func
+	jne	d6,#1,.L42
+.L1302:
+	add.f	d15,d4,d5
+.L1303:
+	msub.f	d2,d15,d4,d5
+.L1304:
+	j	.L43
+.L42:
+	jne	d6,#2,.L44
+.L1305:
+	movh	d15,#16256
+.L1306:
+	add.f	d5,d4,d5
+.L651:
+	mov	d4,d15
+.L650:
+	call	fminf
+.L652:
+	j	.L45
+.L44:
+	call	fmaxf
+.L653:
+	j	.L46
+.L46:
+.L45:
+.L43:
+	ret
+.L548:
+	
+__or_function_end:
+	.size	or,__or_function_end-or
+.L316:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.and',code,cluster('and')
+	.sect	'.text.fuzzyPID.and'
+	.align	2
+	
+	.global	and
+; Function and
+.L147:
+and:	.type	func
+	jne	d6,#1,.L47
+.L1311:
+	mul.f	d2,d4,d5
+.L1312:
+	j	.L48
+.L47:
+	jne	d6,#2,.L49
+.L1313:
+	mov	d15,#0
+.L1314:
+	add.f	d0,d4,d5
+.L1315:
+	movh	d1,#16256
+.L1316:
+	sub.f	d5,d0,d1
+.L655:
+	mov	d4,d15
+.L654:
+	call	fmaxf
+.L656:
+	j	.L50
+.L49:
+	call	fminf
+.L657:
+	j	.L51
+.L51:
+.L50:
+.L48:
+	ret
+.L552:
+	
+__and_function_end:
+	.size	and,__and_function_end-and
+.L321:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.equilibrium',code,cluster('equilibrium')
+	.sect	'.text.fuzzyPID.equilibrium'
+	.align	2
+	
+	.global	equilibrium
+; Function equilibrium
+.L149:
+equilibrium:	.type	func
+	mov	d15,d4
+.L661:
+	mov	e8,d6,d5
+.L663:
+	mul.f	d4,d15,d8
+.L658:
+	movh	d0,#16256
+.L664:
+	sub.f	d5,d0,d9
+.L659:
+	call	_powprecisef
+.L660:
+	mov	d10,d2
+.L1321:
+	movh	d0,#16256
+	movh	d1,#16256
+	sub.f	d15,d1,d15
+.L662:
+	movh	d1,#16256
+.L665:
+	sub.f	d1,d1,d8
+.L666:
+	msub.f	d4,d0,d15,d1
+.L667:
+	mov	d5,d9
+.L668:
+	call	_powprecisef
+.L669:
+	mul.f	d2,d10,d2
+.L1322:
+	j	.L52
+.L52:
+	ret
+.L556:
+	
+__equilibrium_function_end:
+	.size	equilibrium,__equilibrium_function_end-equilibrium
+.L326:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.fo',code,cluster('fo')
+	.sect	'.text.fuzzyPID.fo'
+	.align	2
+	
+	.global	fo
+; Function fo
+.L151:
+fo:	.type	func
+	jge.u	d6,#3,.L53
+.L1327:
+	call	and
+.L670:
+	j	.L54
+.L53:
+	jge.u	d6,#6,.L55
+.L1328:
+	add	d6,#-3
+.L672:
+	call	or
+.L671:
+	j	.L56
+.L55:
+	movh	d6,#16128
+.L674:
+	call	equilibrium
+.L673:
+	j	.L57
+.L57:
+.L56:
+.L54:
+	ret
+.L560:
+	
+__fo_function_end:
+	.size	fo,__fo_function_end-fo
+.L331:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.moc',code,cluster('moc')
+	.sect	'.text.fuzzyPID.moc'
+	.align	2
+	
+	.global	moc
+; Function moc
+.L153:
+moc:	.type	func
+	mov.aa	a12,a4
+.L676:
+	mov.aa	a13,a5
+.L677:
+	mov.aa	a14,a6
+.L678:
+	mov.aa	a15,a7
+.L679:
+	mov	d8,#0
+.L680:
+	ld.w	d15,[a15]4
+.L1333:
+	mul	d4,d15,#4
+	call	malloc
+.L675:
+	mov.aa	a4,a2
+.L573:
+	mov	d0,#0
+.L682:
+	j	.L58
+.L59:
+	mul	d15,d0,#4
+	addsc.a	a2,a4,d15,#0
+.L1334:
+	mov	d15,#0
+.L1335:
+	st.w	[a2],d15
+.L1336:
+	add	d0,#1
+.L58:
+	ld.w	d15,[a15]4
+.L1337:
+	jlt.u	d0,d15,.L59
+.L574:
+	mov	d0,#0
+.L683:
+	j	.L60
+.L61:
+	mov	d1,#0
+.L684:
+	j	.L62
+.L63:
+	ld.w	d15,[a14]4
+.L1338:
+	madd	d15,d1,d0,d15
+.L1339:
+	mul	d15,d15,#4
+	addsc.a	a2,a12,d15,#0
+	ld.w	d15,[a2]
+.L1340:
+	add.f	d8,d8,d15
+.L1341:
+	add	d1,#1
+.L62:
+	ld.w	d15,[a14]4
+.L1342:
+	jlt.u	d1,d15,.L63
+.L578:
+	add	d0,#1
+.L60:
+	ld.w	d15,[a14]
+.L1343:
+	jlt.u	d0,d15,.L61
+.L576:
+	mov	d3,#0
+.L685:
+	j	.L64
+.L65:
+	mov	d4,#0
+.L686:
+	j	.L66
+.L67:
+	mov	d5,#0
+.L687:
+	j	.L68
+.L69:
+	mul	d15,d3,#4
+	addsc.a	a5,a4,d15,#0
+.L1344:
+	ld.w	d15,[a14]4
+.L1345:
+	madd	d0,d5,d4,d15
+.L1346:
+	mul	d15,d0,#4
+	addsc.a	a2,a12,d15,#0
+	ld.w	d6,[a2]
+.L1347:
+	mul	d0,d3,#7
+.L1348:
+	mul	d0,d0,#7
+.L1349:
+	mul	d15,d4,#4
+	addsc.a	a2,a13,d15,#0
+	ld.w	d1,[a2]
+.L1350:
+	mov	d2,#7
+.L1351:
+	madd	d0,d0,d1,d2
+.L1352:
+	ld.w	d1,[a14]
+.L1353:
+	add	d1,d5
+.L1354:
+	mul	d15,d1,#4
+	addsc.a	a2,a13,d15,#0
+	ld.w	d15,[a2]
+.L1355:
+	add	d0,d15
+.L1356:
+	mul	d15,d0,#4
+.L1357:
+	ld.a	a2,[a15]24
+.L1358:
+	addsc.a	a2,a2,d15,#0
+	ld.w	d15,[a2]
+	itof	d0,d15
+.L1359:
+	mul	d15,d3,#4
+	addsc.a	a2,a4,d15,#0
+	ld.w	d15,[a2]
+.L1360:
+	madd.f	d15,d15,d6,d0
+	st.w	[a5],d15
+.L1361:
+	add	d5,#1
+.L68:
+	ld.w	d15,[a14]4
+.L1362:
+	jlt.u	d5,d15,.L69
+.L584:
+	add	d4,#1
+.L66:
+	ld.w	d15,[a14]
+.L1363:
+	jlt.u	d4,d15,.L67
+.L582:
+	add	d3,#1
+.L64:
+	ld.w	d15,[a15]4
+.L1364:
+	jlt.u	d3,d15,.L65
+.L580:
+	mov	d0,#0
+.L688:
+	j	.L70
+.L71:
+	mul	d15,d0,#4
+.L1365:
+	ld.a	a2,[a15]28
+.L1366:
+	addsc.a	a2,a2,d15,#0
+.L1367:
+	mul	d15,d0,#4
+	addsc.a	a5,a4,d15,#0
+	ld.w	d15,[a5]
+.L1368:
+	div.f	d15,d15,d8
+.L1369:
+	st.w	[a2],d15
+.L1370:
+	add	d0,#1
+.L70:
+	ld.w	d15,[a15]4
+.L1371:
+	jlt.u	d0,d15,.L71
+.L586:
+	call	free
+.L681:
+	ret
+.L564:
+	
+__moc_function_end:
+	.size	moc,__moc_function_end-moc
+.L336:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.df',code,cluster('df')
+	.sect	'.text.fuzzyPID.df'
+	.align	2
+	
+	.global	df
+; Function df
+.L155:
+df:	.type	func
+	mov.aa	a15,a4
+.L690:
+	mov.aa	a12,a5
+.L691:
+	mov.aa	a13,a6
+.L692:
+	mov.aa	a14,a7
+.L693:
+	jne	d4,#0,.L72
+.L1376:
+	mov.aa	a4,a15
+	mov.aa	a5,a12
+	mov.aa	a6,a13
+	mov.aa	a7,a14
+	call	moc
+.L689:
+	j	.L73
+.L72:
+	movh.a	a4,#@his(.1.str)
+.L695:
+	lea	a4,[a4]@los(.1.str)
+	call	printf
+.L694:
+	mov.aa	a4,a15
+.L696:
+	mov.aa	a5,a12
+.L697:
+	mov.aa	a6,a13
+.L698:
+	mov.aa	a7,a14
+.L699:
+	call	moc
+.L73:
+	ret
+.L588:
+	
+__df_function_end:
+	.size	df,__df_function_end-df
+.L341:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.fuzzy_control',code,cluster('fuzzy_control')
+	.sect	'.text.fuzzyPID.fuzzy_control'
+	.align	2
+	
+	.global	fuzzy_control
+; Function fuzzy_control
+.L157:
+fuzzy_control:	.type	func
+	sub.a	a10,#120
+.L700:
+	mov	d10,d4
+.L701:
+	mov	d12,d5
+.L702:
+	mov.aa	a12,a4
+.L703:
+	movh.a	a15,#@his(.2.ini)
+	lea	a15,[a15]@los(.2.ini)
+	ld.w	d1,[a15]4
+	ld.w	d0,[a15]
+.L880:
+	st.w	[a10]116,d1
+	st.w	[a10]112,d0
+.L388:
+	mov	d9,#0
+.L392:
+	mov	d8,#0
+.L705:
+	j	.L74
+.L75:
+	ld.a	a2,[a12]12
+.L881:
+	ld.w	d5,[a2]
+.L882:
+	mul	d15,d8,#4
+.L883:
+	mul	d15,d15,#4
+.L884:
+	ld.a	a2,[a12]16
+.L885:
+	addsc.a	a4,a2,d15,#0
+	mov	d4,d10
+.L707:
+	call	mf
+.L708:
+	mov	d11,d2
+.L710:
+	mov	d4,d11
+.L709:
+	call	__f_ftod
+.L711:
+	mov	e4,d3,d2
+.L886:
+	movh.a	a15,#@his(.3.cnt)
+	lea	a15,[a15]@los(.3.cnt)
+	ld.d	e6,[a15]0
+.L887:
+	call	__d_fgt
+.L888:
+	jeq	d2,#0,.L76
+.L889:
+	mul	d15,d9,#4
+	addsc.a	a15,a10,d15,#0
+.L890:
+	st.w	[a15],d11
+.L891:
+	mul	d15,d9,#4
+	addsc.a	a15,a10,d15,#0
+.L892:
+	st.w	[a15]56,d8
+.L893:
+	add	d9,#1
+.L76:
+	add	d8,#1
+.L74:
+	jlt	d8,#7,.L75
+.L393:
+	st.w	[a10]112,d9
+.L396:
+	mov	d8,#0
+.L706:
+	j	.L77
+.L78:
+	ld.a	a15,[a12]12
+.L894:
+	ld.w	d5,[a15]4
+.L895:
+	mul	d0,d8,#4
+.L896:
+	mul	d15,d0,#4
+.L897:
+	ld.a	a15,[a12]16
+.L898:
+	addsc.a	a4,a15,d15,#0
+	mov	d4,d12
+.L713:
+	call	mf
+.L714:
+	mov	d10,d2
+.L716:
+	mov	d4,d10
+.L715:
+	call	__f_ftod
+.L717:
+	mov	e4,d3,d2
+.L899:
+	movh.a	a15,#@his(.3.cnt)
+	lea	a15,[a15]@los(.3.cnt)
+	ld.d	e6,[a15]0
+.L900:
+	call	__d_fgt
+.L901:
+	jeq	d2,#0,.L79
+.L902:
+	mul	d15,d9,#4
+	addsc.a	a15,a10,d15,#0
+.L903:
+	st.w	[a15],d10
+.L904:
+	mul	d15,d9,#4
+	addsc.a	a15,a10,d15,#0
+.L905:
+	st.w	[a15]56,d8
+.L906:
+	add	d9,#1
+.L79:
+	add	d8,#1
+.L77:
+	jlt	d8,#7,.L78
+.L397:
+	ld.w	d15,[a10]112
+.L907:
+	sub	d9,d15
+.L704:
+	st.w	[a10]116,d9
+.L389:
+	ld.w	d15,[a10]112
+.L908:
+	jeq	d15,#0,.L80
+.L909:
+	ld.w	d15,[a10]116
+.L910:
+	jne	d15,#0,.L81
+.L80:
+	mov	d0,#0
+.L718:
+	j	.L82
+.L83:
+	mul	d15,d0,#4
+.L911:
+	ld.a	a15,[a12]28
+.L912:
+	addsc.a	a15,a15,d15,#0
+.L913:
+	mov	d15,#0
+.L914:
+	st.w	[a15],d15
+.L915:
+	add	d0,#1
+.L82:
+	ld.w	d15,[a12]4
+.L916:
+	jlt.u	d0,d15,.L83
+.L400:
+	j	.L84
+.L81:
+	ld.w	d15,[a10]112
+.L917:
+	ld.w	d0,[a10]116
+.L918:
+	mul	d15,d0
+.L919:
+	mul	d4,d15,#4
+	call	malloc
+.L719:
+	mov.aa	a13,a2
+.L404:
+	mov	d8,#0
+.L712:
+	j	.L85
+.L86:
+	mov	d9,#0
+.L720:
+	j	.L87
+.L88:
+	ld.w	d15,[a10]116
+.L920:
+	madd	d0,d9,d8,d15
+.L921:
+	mul	d15,d0,#4
+	addsc.a	a14,a13,d15,#0
+.L922:
+	mul	d15,d8,#4
+	addsc.a	a15,a10,d15,#0
+	ld.w	d4,[a15]
+.L923:
+	ld.w	d15,[a10]112
+.L924:
+	add	d0,d15,d9
+.L925:
+	mul	d15,d0,#4
+	addsc.a	a15,a10,d15,#0
+	ld.w	d5,[a15]
+.L926:
+	ld.w	d6,[a12]8
+	call	fo
+.L927:
+	st.w	[a14],d2
+.L928:
+	add	d9,#1
+.L87:
+	ld.w	d15,[a10]116
+.L929:
+	jlt.u	d9,d15,.L88
+.L407:
+	add	d8,#1
+.L85:
+	ld.w	d15,[a10]112
+.L930:
+	jlt.u	d8,d15,.L86
+.L405:
+	lea	a5,[a10]56
+.L931:
+	lea	a6,[a10]112
+.L932:
+	mov	d4,#0
+	mov.aa	a4,a13
+.L721:
+	mov.aa	a7,a12
+.L723:
+	call	df
+.L722:
+	mov.aa	a4,a13
+.L724:
+	call	free
+.L84:
+	ret
+.L377:
+	
+__fuzzy_control_function_end:
+	.size	fuzzy_control,__fuzzy_control_function_end-fuzzy_control
+.L206:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.raw_fuzzy_pid_init',code,cluster('raw_fuzzy_pid_init')
+	.sect	'.text.fuzzyPID.raw_fuzzy_pid_init'
+	.align	2
+	
+	.global	raw_fuzzy_pid_init
+; Function raw_fuzzy_pid_init
+.L159:
+raw_fuzzy_pid_init:	.type	func
+	mov	d8,d4
+.L727:
+	mov	d13,d5
+.L728:
+	mov	d9,d6
+.L729:
+	mov	d10,d7
+.L730:
+	ld.w	d14,[a10]12
+.L731:
+	ld.w	d15,[a10]16
+.L732:
+	ld.w	d11,[a10]20
+.L734:
+	ld.w	d12,[a10]24
+.L735:
+	mov.aa	a12,a4
+.L736:
+	mov.aa	a13,a5
+.L737:
+	mov	d4,#92
+.L726:
+	call	malloc
+.L725:
+	mov.aa	a15,a2
+.L739:
+	st.w	[a15],d8
+.L972:
+	st.w	[a15]4,d13
+.L973:
+	st.w	[a15]8,d9
+.L974:
+	st.w	[a15]12,d15
+.L975:
+	st.w	[a15]16,d11
+.L976:
+	st.w	[a15]20,d12
+.L977:
+	mov	d15,#0
+.L733:
+	st.w	[a15]24,d15
+.L978:
+	mov	d15,#0
+.L979:
+	st.w	[a15]28,d15
+.L980:
+	mov	d15,#0
+.L981:
+	st.w	[a15]32,d15
+.L982:
+	ld.w	d15,[a10]8
+.L740:
+	st.w	[a15]36,d15
+.L983:
+	st.w	[a15]40,d14
+.L445:
+	mov	d15,#1
+.L741:
+	mov	d4,d13
+.L743:
+	call	__f_ftod
+.L738:
+	mov	e4,d3,d2
+.L984:
+	movh.a	a2,#@his(.3.cnt)
+	lea	a2,[a2]@los(.3.cnt)
+	ld.d	e6,[a2]0
+.L985:
+	call	__d_fgt
+.L986:
+	jeq	d2,#0,.L89
+.L987:
+	add	d15,#1
+.L988:
+	mov	d4,d9
+.L744:
+	call	__f_ftod
+.L745:
+	mov	e4,d3,d2
+.L989:
+	movh.a	a2,#@his(.3.cnt)
+	lea	a2,[a2]@los(.3.cnt)
+	ld.d	e6,[a2]0
+.L990:
+	call	__d_fgt
+.L991:
+	jeq	d2,#0,.L90
+.L992:
+	add	d15,#1
+.L90:
+.L89:
+	mov	d4,#2
+.L993:
+	mov	d5,d15
+.L746:
+	call	fuzzy_init
+.L747:
+	st.a	[a15]88,a2
+.L994:
+	ld.a	a4,[a15]88
+.L995:
+	ld.w	d4,[a10]28
+.L748:
+	ld.w	d5,[a10]32
+.L750:
+	ld.w	d6,[a10]36
+.L751:
+	mov.aa	a5,a12
+.L752:
+	mov.aa	a6,a13
+.L753:
+	call	fuzzy_params_init
+.L749:
+	mov	d15,#0
+.L742:
+	st.w	[a15]44,d15
+.L996:
+	mov	d15,#0
+.L997:
+	st.w	[a15]48,d15
+.L998:
+	mov	d15,#0
+.L999:
+	st.w	[a15]52,d15
+.L1000:
+	st.w	[a15]56,d10
+.L1001:
+	ld.w	d15,[a10]
+.L754:
+	st.w	[a15]60,d15
+.L1002:
+	ld.w	d15,[a10]4
+.L755:
+	st.w	[a15]64,d15
+.L1003:
+	ld.w	d15,[a10]48
+.L756:
+	st.w	[a15]80,d15
+.L1004:
+	ld.w	d15,[a10]44
+.L757:
+	st.w	[a15]76,d15
+.L1005:
+	ld.w	d15,[a10]40
+.L758:
+	st.w	[a15]72,d15
+.L1006:
+	mov.aa	a2,a15
+.L759:
+	j	.L91
+.L91:
+	ret
+.L424:
+	
+__raw_fuzzy_pid_init_function_end:
+	.size	raw_fuzzy_pid_init,__raw_fuzzy_pid_init_function_end-raw_fuzzy_pid_init
+.L216:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.fuzzy_pid_init',code,cluster('fuzzy_pid_init')
+	.sect	'.text.fuzzyPID.fuzzy_pid_init'
+	.align	2
+	
+	.global	fuzzy_pid_init
+; Function fuzzy_pid_init
+.L161:
+fuzzy_pid_init:	.type	func
+	sub.a	a10,#56
+.L760:
+	ld.w	d15,[a4]16
+	st.w	[a10],d15
+.L1026:
+	ld.w	d15,[a4]20
+	st.w	[a10]4,d15
+.L1027:
+	movh	d15,#17096
+	st.w	[a10]8,d15
+.L1028:
+	movh	d15,#17096
+	st.w	[a10]12,d15
+.L1029:
+	ld.w	d15,[a4]
+.L1030:
+	div.f	d15,d15,d4
+	st.w	[a10]16,d15
+.L1031:
+	ld.w	d15,[a4]4
+.L1032:
+	div.f	d15,d15,d4
+	st.w	[a10]20,d15
+.L1033:
+	ld.w	d15,[a4]8
+.L1034:
+	div.f	d15,d15,d4
+	st.w	[a10]24,d15
+.L1035:
+	st.w	[a10]28,d5
+.L1036:
+	st.w	[a10]32,d6
+.L1037:
+	st.w	[a10]36,d7
+.L1038:
+	mov	d15,#0
+	st.w	[a10]40,d15
+.L1039:
+	mov	d15,#500
+	st.w	[a10]44,d15
+.L1040:
+	mov	d15,#1000
+	st.w	[a10]48,d15
+.L1041:
+	ld.w	d4,[a4]
+.L761:
+	ld.w	d5,[a4]4
+.L765:
+	ld.w	d6,[a4]8
+.L763:
+	ld.w	d7,[a4]12
+.L762:
+	mov.aa	a4,a5
+.L766:
+	mov.aa	a5,a6
+.L764:
+	call	raw_fuzzy_pid_init
+.L767:
+	j	.L92
+.L92:
+	ret
+.L449:
+	
+__fuzzy_pid_init_function_end:
+	.size	fuzzy_pid_init,__fuzzy_pid_init_function_end-fuzzy_pid_init
+.L226:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.raw_pid_init',code,cluster('raw_pid_init')
+	.sect	'.text.fuzzyPID.raw_pid_init'
+	.align	2
+	
+	.global	raw_pid_init
+; Function raw_pid_init
+.L163:
+raw_pid_init:	.type	func
+	mov	d8,d4
+.L770:
+	mov	d15,d5
+.L771:
+	mov	d9,d6
+.L773:
+	mov	d10,d7
+.L774:
+	ld.w	d11,[a10]12
+.L775:
+	ld.w	d12,[a10]16
+.L776:
+	ld.w	d13,[a10]24
+.L777:
+	ld.w	d14,[a10]28
+.L778:
+	mov	d4,#92
+.L769:
+	call	malloc
+.L768:
+	st.w	[a2],d8
+.L937:
+	st.w	[a2]4,d15
+.L938:
+	st.w	[a2]8,d9
+.L939:
+	mov	d15,#0
+.L772:
+	st.w	[a2]12,d15
+.L940:
+	mov	d15,#0
+.L941:
+	st.w	[a2]16,d15
+.L942:
+	mov	d15,#0
+.L943:
+	st.w	[a2]20,d15
+.L944:
+	mov	d15,#0
+.L945:
+	st.w	[a2]24,d15
+.L946:
+	mov	d15,#0
+.L947:
+	st.w	[a2]28,d15
+.L948:
+	mov	d15,#0
+.L949:
+	st.w	[a2]32,d15
+.L950:
+	st.w	[a2]36,d11
+.L951:
+	st.w	[a2]40,d12
+.L952:
+	mov.a	a15,#0
+.L953:
+	st.a	[a2]88,a15
+.L954:
+	mov	d15,#0
+.L955:
+	st.w	[a2]44,d15
+.L956:
+	mov	d15,#0
+.L957:
+	st.w	[a2]48,d15
+.L958:
+	mov	d15,#0
+.L959:
+	st.w	[a2]52,d15
+.L960:
+	st.w	[a2]56,d10
+.L961:
+	ld.w	d15,[a10]
+.L779:
+	st.w	[a2]60,d15
+.L962:
+	ld.w	d15,[a10]4
+.L780:
+	st.w	[a2]64,d15
+.L963:
+	st.w	[a2]80,d14
+.L964:
+	st.w	[a2]76,d13
+.L965:
+	ld.w	d15,[a10]20
+.L781:
+	st.w	[a2]72,d15
+.L966:
+	ld.w	d15,[a10]8
+.L782:
+	st.w	[a2]84,d15
+.L967:
+	j	.L93
+.L93:
+	ret
+.L410:
+	
+__raw_pid_init_function_end:
+	.size	raw_pid_init,__raw_pid_init_function_end-raw_pid_init
+.L211:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.pid_init',code,cluster('pid_init')
+	.sect	'.text.fuzzyPID.pid_init'
+	.align	2
+	
+	.global	pid_init
+; Function pid_init
+.L165:
+pid_init:	.type	func
+	sub.a	a10,#32
+.L783:
+	ld.w	d15,[a4]16
+	st.w	[a10],d15
+.L1011:
+	ld.w	d15,[a4]20
+	st.w	[a10]4,d15
+.L1012:
+	ld.w	d15,[a4]24
+	st.w	[a10]8,d15
+.L1013:
+	movh	d15,#17096
+	st.w	[a10]12,d15
+.L1014:
+	movh	d15,#17096
+	st.w	[a10]16,d15
+.L1015:
+	mov	d15,#0
+	st.w	[a10]20,d15
+.L1016:
+	mov	d15,#500
+	st.w	[a10]24,d15
+.L1017:
+	mov	d15,#1000
+	st.w	[a10]28,d15
+.L1018:
+	ld.w	d4,[a4]
+.L1019:
+	ld.w	d5,[a4]4
+.L1020:
+	ld.w	d6,[a4]8
+.L1021:
+	ld.w	d7,[a4]12
+	call	raw_pid_init
+.L784:
+	j	.L94
+.L94:
+	ret
+.L447:
+	
+__pid_init_function_end:
+	.size	pid_init,__pid_init_function_end-pid_init
+.L221:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.round_user',code,cluster('round_user')
+	.sect	'.text.fuzzyPID.round_user'
+	.align	2
+	
+	.global	round_user
+; Function round_user
+.L167:
+round_user:	.type	func
+	mov	d8,d4
+.L786:
+	mov	d4,d8
+	call	__f_ftod
+.L785:
+	mov	e4,d3,d2
+.L1381:
+	mov	d6,#0
+	mov	d7,#0
+	addih	d7,d7,#16420
+.L1382:
+	call	__d_mul_precise
+	mov	e4,d3,d2
+.L1383:
+	call	__d_dtoi
+.L1384:
+	mov	d15,#10
+.L1385:
+	div	e0,d2,d15
+.L1386:
+	jlt	d1,#5,.L95
+.L1387:
+	movh	d15,#16256
+.L1388:
+	add.f	d15,d8,d15
+	ftoiz	d2,d15
+.L1389:
+	j	.L96
+.L95:
+	ftoiz	d2,d8
+.L1390:
+	j	.L97
+.L97:
+.L96:
+	ret
+.L594:
+	
+__round_user_function_end:
+	.size	round_user,__round_user_function_end-round_user
+.L346:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.limit',code,cluster('limit')
+	.sect	'.text.fuzzyPID.limit'
+	.align	2
+	
+	.global	limit
+; Function limit
+.L169:
+limit:	.type	func
+	jge	d5,d4,.L98
+.L1395:
+	mov	d2,d5
+.L787:
+	j	.L99
+.L98:
+	jge	d4,d6,.L100
+.L1396:
+	mov	d2,d6
+.L788:
+	j	.L101
+.L100:
+	mov	d2,d4
+.L789:
+	j	.L102
+.L102:
+.L101:
+.L99:
+	ret
+.L596:
+	
+__limit_function_end:
+	.size	limit,__limit_function_end-limit
+.L351:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.fuzzy_pid_control',code,cluster('fuzzy_pid_control')
+	.sect	'.text.fuzzyPID.fuzzy_pid_control'
+	.align	2
+	
+	.global	fuzzy_pid_control
+; Function fuzzy_pid_control
+.L171:
+fuzzy_pid_control:	.type	func
+	mov	d8,d5
+.L793:
+	mov.aa	a15,a4
+.L794:
+	ld.w	d15,[a15]48
+.L1097:
+	st.w	[a15]44,d15
+.L1098:
+	sub.f	d15,d8,d4
+.L1099:
+	st.w	[a15]48,d15
+.L489:
+	sub.f	d0,d8,d4
+.L1100:
+	ld.w	d15,[a15]44
+.L1101:
+	sub.f	d0,d0,d15
+.L795:
+	sub.f	d1,d8,d4
+.L1102:
+	ld.w	d15,[a15]36
+.L1103:
+	div.f	d15,d1,d15
+.L1104:
+	movh	d1,#16448
+.L1105:
+	mul.f	d4,d15,d1
+.L792:
+	ld.w	d15,[a15]40
+.L1106:
+	div.f	d15,d0,d15
+.L1107:
+	movh	d0,#16448
+.L796:
+	mul.f	d5,d15,d0
+.L790:
+	ld.a	a4,[a15]88
+.L791:
+	call	fuzzy_control
+.L1108:
+	ld.a	a2,[a15]88
+.L1109:
+	ld.a	a2,[a2]28
+.L1110:
+	ld.w	d15,[a2]
+.L1111:
+	movh	d0,#16448
+.L1112:
+	div.f	d0,d15,d0
+.L1113:
+	ld.w	d15,[a15]12
+.L1114:
+	ld.w	d1,[a15]
+.L1115:
+	madd.f	d15,d1,d0,d15
+.L1116:
+	st.w	[a15]24,d15
+.L1117:
+	ld.a	a2,[a15]88
+.L1118:
+	ld.w	d15,[a2]4
+.L1119:
+	jlt.u	d15,#2,.L103
+.L1120:
+	ld.a	a2,[a15]88
+.L1121:
+	ld.a	a2,[a2]28
+.L1122:
+	ld.w	d15,[a2]4
+.L1123:
+	movh	d0,#16448
+.L1124:
+	div.f	d0,d15,d0
+.L1125:
+	ld.w	d15,[a15]16
+.L1126:
+	mul.f	d15,d0,d15
+.L1127:
+	st.w	[a15]28,d15
+.L1128:
+	j	.L104
+.L103:
+	mov	d15,#0
+.L1129:
+	st.w	[a15]28,d15
+.L104:
+	ld.a	a2,[a15]88
+.L1130:
+	ld.w	d15,[a2]4
+.L1131:
+	jlt.u	d15,#3,.L105
+.L1132:
+	ld.a	a2,[a15]88
+.L1133:
+	ld.a	a2,[a2]28
+.L1134:
+	ld.w	d15,[a2]8
+.L1135:
+	movh	d0,#16448
+.L1136:
+	div.f	d0,d15,d0
+.L1137:
+	ld.w	d15,[a15]20
+.L1138:
+	mul.f	d15,d0,d15
+.L1139:
+	st.w	[a15]32,d15
+.L1140:
+	j	.L106
+.L105:
+	mov	d15,#0
+.L1141:
+	st.w	[a15]28,d15
+.L106:
+	ld.w	d15,[a15]4
+.L1142:
+	ld.w	d0,[a15]28
+.L1143:
+	add.f	d0,d15,d0
+.L1144:
+	ld.w	d15,[a15]48
+.L1145:
+	ld.w	d1,[a15]52
+.L1146:
+	madd.f	d15,d1,d0,d15
+	st.w	[a15]52,d15
+.L1147:
+	ld.w	d15,[a15]8
+.L1148:
+	ld.w	d0,[a15]32
+.L1149:
+	add.f	d0,d15,d0
+.L1150:
+	ld.w	d15,[a15]48
+.L1151:
+	ld.w	d1,[a15]44
+.L1152:
+	sub.f	d1,d15,d1
+.L1153:
+	ld.w	d2,[a15]
+.L1154:
+	ld.w	d15,[a15]24
+.L1155:
+	add.f	d2,d2,d15
+.L1156:
+	ld.w	d15,[a15]48
+.L1157:
+	ld.w	d3,[a15]52
+.L1158:
+	madd.f	d15,d3,d2,d15
+.L1159:
+	madd.f	d15,d15,d0,d1
+.L1160:
+	st.w	[a15]68,d15
+.L1161:
+	ld.w	d15,[a15]64
+.L1162:
+	ld.w	d0,[a15]68
+.L1163:
+	madd.f	d15,d0,d15,d8
+	st.w	[a15]68,d15
+.L1164:
+	ld.w	d2,[a15]68
+.L1165:
+	j	.L107
+.L107:
+	ret
+.L485:
+	
+__fuzzy_pid_control_function_end:
+	.size	fuzzy_pid_control,__fuzzy_pid_control_function_end-fuzzy_pid_control
+.L246:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.pid_control',code,cluster('pid_control')
+	.sect	'.text.fuzzyPID.pid_control'
+	.align	2
+	
+	.global	pid_control
+; Function pid_control
+.L173:
+pid_control:	.type	func
+	mov	d8,d5
+.L799:
+	mov.aa	a15,a4
+.L800:
+	ld.w	d15,[a15]48
+.L1059:
+	st.w	[a15]44,d15
+.L1060:
+	sub.f	d15,d8,d4
+.L1061:
+	st.w	[a15]48,d15
+.L1062:
+	ld.w	d0,[a15]4
+.L1063:
+	sub.f	d1,d8,d4
+.L1064:
+	ld.w	d15,[a15]52
+.L1065:
+	madd.f	d15,d15,d0,d1
+	st.w	[a15]52,d15
+.L483:
+	movh	d9,#16256
+.L801:
+	ld.w	d4,[a15]84
+.L798:
+	call	__f_ftod
+.L797:
+	mov	e4,d3,d2
+.L1066:
+	movh.a	a2,#@his(.3.cnt)
+	lea	a2,[a2]@los(.3.cnt)
+	ld.d	e6,[a2]0
+.L1067:
+	call	__d_fgt
+.L1068:
+	jeq	d2,#0,.L108
+.L1069:
+	movh	d15,#16256
+.L1070:
+	ld.w	d0,[a15]84
+.L1071:
+	sub.f	d0,d15,d0
+.L1072:
+	ld.w	d15,[a15]48
+.L1073:
+	mul.f	d0,d0,d15
+.L1074:
+	ld.w	d15,[a15]36
+.L1075:
+	div.f	d15,d0,d15
+.L1076:
+	ld.w	d0,[a15]84
+.L1077:
+	add.f	d9,d15,d0
+.L108:
+	ld.w	d0,[a15]8
+.L1078:
+	ld.w	d1,[a15]48
+.L1079:
+	ld.w	d15,[a15]44
+.L1080:
+	sub.f	d1,d1,d15
+.L1081:
+	ld.w	d15,[a15]
+.L1082:
+	mul.f	d2,d15,d9
+.L1083:
+	ld.w	d3,[a15]48
+.L1084:
+	ld.w	d15,[a15]52
+.L1085:
+	madd.f	d15,d15,d2,d3
+.L1086:
+	madd.f	d15,d15,d0,d1
+.L1087:
+	st.w	[a15]68,d15
+.L1088:
+	ld.w	d15,[a15]64
+.L1089:
+	ld.w	d0,[a15]68
+.L1090:
+	madd.f	d15,d0,d15,d8
+	st.w	[a15]68,d15
+.L1091:
+	ld.w	d2,[a15]68
+.L1092:
+	j	.L109
+.L109:
+	ret
+.L479:
+	
+__pid_control_function_end:
+	.size	pid_control,__pid_control_function_end-pid_control
+.L241:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.delete_pid',code,cluster('delete_pid')
+	.sect	'.text.fuzzyPID.delete_pid'
+	.align	2
+	
+	.global	delete_pid
+; Function delete_pid
+.L175:
+delete_pid:	.type	func
+	mov.aa	a15,a4
+.L803:
+	ld.w	d15,[a15]88
+.L1193:
+	jeq	d15,#0,.L110
+.L1194:
+	ld.a	a4,[a15]88
+.L802:
+	call	delete_fuzzy
+.L110:
+	mov.aa	a4,a15
+.L804:
+	call	free
+.L805:
+	ret
+.L506:
+	
+__delete_pid_function_end:
+	.size	delete_pid,__delete_pid_function_end-delete_pid
+.L266:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.delete_pid_vector',code,cluster('delete_pid_vector')
+	.sect	'.text.fuzzyPID.delete_pid_vector'
+	.align	2
+	
+	.global	delete_pid_vector
+; Function delete_pid_vector
+.L177:
+delete_pid_vector:	.type	func
+	mov.aa	a15,a4
+.L806:
+	mov	d8,d4
+.L511:
+	mov	d9,#0
+.L807:
+	j	.L111
+.L112:
+	mul	d15,d9,#4
+	addsc.a	a2,a15,d15,#0
+	ld.a	a4,[a2]
+	call	delete_pid
+.L1199:
+	add	d9,#1
+.L111:
+	jlt.u	d9,d8,.L112
+.L512:
+	mov.aa	a4,a15
+.L808:
+	call	free
+.L809:
+	ret
+.L508:
+	
+__delete_pid_vector_function_end:
+	.size	delete_pid_vector,__delete_pid_vector_function_end-delete_pid_vector
+.L271:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.pid_vector_init',code,cluster('pid_vector_init')
+	.sect	'.text.fuzzyPID.pid_vector_init'
+	.align	2
+	
+	.global	pid_vector_init
+; Function pid_vector_init
+.L179:
+pid_vector_init:	.type	func
+	mov.aa	a15,a4
+.L812:
+	mov	d8,d4
+.L813:
+	mul	d4,d8,#4
+.L810:
+	call	malloc
+.L811:
+	mov.aa	a12,a2
+.L463:
+	mov	d9,#0
+.L814:
+	j	.L113
+.L114:
+	mul	d15,d9,#4
+	addsc.a	a13,a12,d15,#0
+.L1046:
+	mul	d15,d9,#28
+	addsc.a	a4,a15,d15,#0
+	call	pid_init
+.L1047:
+	st.a	[a13],a2
+.L1048:
+	add	d9,#1
+.L113:
+	jlt.u	d9,d8,.L114
+.L464:
+	mov.aa	a2,a12
+.L815:
+	j	.L115
+.L115:
+	ret
+.L458:
+	
+__pid_vector_init_function_end:
+	.size	pid_vector_init,__pid_vector_init_function_end-pid_vector_init
+.L231:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.fuzzy_pid_vector_init',code,cluster('fuzzy_pid_vector_init')
+	.sect	'.text.fuzzyPID.fuzzy_pid_vector_init'
+	.align	2
+	
+	.global	fuzzy_pid_vector_init
+; Function fuzzy_pid_vector_init
+.L181:
+fuzzy_pid_vector_init:	.type	func
+	sub.a	a10,#8
+.L816:
+	st.a	[a10],a4
+.L819:
+	mov	e8,d5,d4
+	mov	e10,d7,d6
+	mov.aa	a15,a5
+.L820:
+	mov.aa	a12,a6
+.L821:
+	ld.w	d12,[a10]8
+.L822:
+	mul	d4,d12,#4
+.L817:
+	call	malloc
+.L818:
+	mov.aa	a13,a2
+.L476:
+	mov	d13,#0
+.L823:
+	j	.L116
+.L117:
+	mul	d15,d13,#4
+	addsc.a	a14,a13,d15,#0
+.L1053:
+	mul	d15,d13,#28
+	ld.a	a2,[a10]
+.L824:
+	addsc.a	a4,a2,d15,#0
+.L826:
+	mov	e4,d9,d8
+.L827:
+	mov	e6,d11,d10
+.L828:
+	mov.aa	a5,a15
+.L829:
+	mov.aa	a6,a12
+.L830:
+	call	fuzzy_pid_init
+.L825:
+	st.a	[a14],a2
+.L1054:
+	add	d13,#1
+.L116:
+	jlt.u	d13,d12,.L117
+.L477:
+	mov.aa	a2,a13
+.L831:
+	j	.L118
+.L118:
+	ret
+.L466:
+	
+__fuzzy_pid_vector_init_function_end:
+	.size	fuzzy_pid_vector_init,__fuzzy_pid_vector_init_function_end-fuzzy_pid_vector_init
+.L236:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.direct_control',code,cluster('direct_control')
+	.sect	'.text.fuzzyPID.direct_control'
+	.align	2
+	
+	.global	direct_control
+; Function direct_control
+.L183:
+direct_control:	.type	func
+	jne	d6,#1,.L119
+.L1170:
+	add	d2,d4,d5
+.L1171:
+	j	.L120
+.L119:
+	sub	d2,d4,d5
+.L1172:
+	j	.L121
+.L121:
+.L120:
+	ret
+.L491:
+	
+__direct_control_function_end:
+	.size	direct_control,__direct_control_function_end-direct_control
+.L251:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.fuzzy_pid_motor_pwd_output',code,cluster('fuzzy_pid_motor_pwd_output')
+	.sect	'.text.fuzzyPID.fuzzy_pid_motor_pwd_output'
+	.align	2
+	
+	.global	fuzzy_pid_motor_pwd_output
+; Function fuzzy_pid_motor_pwd_output
+.L185:
+fuzzy_pid_motor_pwd_output:	.type	func
+	mov	d15,d6
+.L833:
+	mov.aa	a15,a4
+.L834:
+	mov.aa	a4,a15
+	call	fuzzy_pid_control
+.L832:
+	ld.w	d4,[a15]76
+.L1185:
+	ftoiz	d5,d2
+.L1186:
+	mov	d6,d15
+.L835:
+	call	direct_control
+.L836:
+	ld.w	d5,[a15]80
+.L1187:
+	ld.w	d6,[a15]72
+	mov	d4,d2
+	call	limit
+.L1188:
+	j	.L122
+.L122:
+	ret
+.L501:
+	
+__fuzzy_pid_motor_pwd_output_function_end:
+	.size	fuzzy_pid_motor_pwd_output,__fuzzy_pid_motor_pwd_output_function_end-fuzzy_pid_motor_pwd_output
+.L261:
+	; End of function
+	
+	.sdecl	'.text.fuzzyPID.pid_motor_pwd_output',code,cluster('pid_motor_pwd_output')
+	.sect	'.text.fuzzyPID.pid_motor_pwd_output'
+	.align	2
+	
+	.global	pid_motor_pwd_output
+; Function pid_motor_pwd_output
+.L187:
+pid_motor_pwd_output:	.type	func
+	mov	d15,d6
+.L838:
+	mov.aa	a15,a4
+.L839:
+	mov.aa	a4,a15
+	call	pid_control
+.L837:
+	ld.w	d4,[a15]76
+.L1177:
+	ftoiz	d5,d2
+.L1178:
+	mov	d6,d15
+.L840:
+	call	direct_control
+.L841:
+	ld.w	d5,[a15]80
+.L1179:
+	ld.w	d6,[a15]72
+	mov	d4,d2
+	call	limit
+.L1180:
+	j	.L123
+.L123:
+	ret
+.L496:
+	
+__pid_motor_pwd_output_function_end:
+	.size	pid_motor_pwd_output,__pid_motor_pwd_output_function_end-pid_motor_pwd_output
+.L256:
+	; End of function
+	
+	.sdecl	'.data.fuzzyPID.rule_base',data,cluster('rule_base')
+	.sect	'.data.fuzzyPID.rule_base'
+	.global	rule_base
+	.align	2
+rule_base:	.type	object
+	.size	rule_base,588
+	.word	3,3,2,2
+	.word	1
+	.space	8
+	.word	3,3,2,1
+	.word	1
+	.space	4
+	.word	-1,2,2,2
+	.word	1
+	.space	4
+	.word	-1,-1,2,2
+	.word	1
+	.space	4
+	.word	-1,-2,-2,1
+	.word	1
+	.space	4
+	.word	-1,-1,-2,-2
+	.word	1
+	.space	4
+	.word	-1,-2,-2,-2
+	.word	-3
+	.space	8
+	.word	-2,-2,-2,-3,-3,-3,-3,-2
+	.word	-2,-1
+	.space	8
+	.word	-3,-3,-2,-1
+	.word	-1
+	.space	8
+	.word	-3,-2,-1,-1
+	.space	4
+	.word	1,1,-2,-2
+	.word	-1
+	.space	4
+	.word	1,2,2,-2
+	.word	-1
+	.space	4
+	.word	1,1,2,3
+	.space	8
+	.word	1,1,2,3
+	.word	3
+	.space	8
+	.word	1,2,2,3,3,1,-1,-3
+	.word	-3,-3,-2,1,1,-1,-3,-2
+	.word	-2,-1
+	.space	8
+	.word	-1,-2,-2,-1
+	.word	-1
+	.space	8
+	.word	-1,-1,-1,-1
+	.word	-1
+	.space	32
+	.word	3,1,1,1,1,1,3,3
+	.word	2,2,2,1
+	.word	1,3
+	.sdecl	'.data.fuzzyPID.mf_params',data,cluster('mf_params')
+	.sect	'.data.fuzzyPID.mf_params'
+	.global	mf_params
+	.align	2
+mf_params:	.type	object
+	.size	mf_params,112
+	.word	-3,-3,-2
+	.space	4
+	.word	-3,-2,-1
+	.space	4
+	.word	-2,-1
+	.space	8
+	.word	-1
+	.space	4
+	.word	1
+	.space	8
+	.word	1,2
+	.space	4
+	.word	1,2,3
+	.space	4
+	.word	2,3,3
+	.space	4
+	.sdecl	'.data.fuzzyPID.fuzzy_pid_params',data,cluster('fuzzy_pid_params')
+	.sect	'.data.fuzzyPID.fuzzy_pid_params'
+	.global	fuzzy_pid_params
+	.align	2
+fuzzy_pid_params:	.type	object
+	.size	fuzzy_pid_params,28
+	.word	1065602779
+	.space	4
+	.word	1070344440,1092616192
+	.space	4
+	.word	1096810496,1065353216
+	.sdecl	'.rodata.fuzzyPID..1.str',data,rom
+	.sect	'.rodata.fuzzyPID..1.str'
+.1.str:	.type	object
+	.size	.1.str,33
+	.byte	87,97,114,105,110,103,58,32
+	.byte	78,111,32,115,117,99,104,32
+	.byte	111,102,32,100,101,102,117,122
+	.byte	122,105,102,105,101,114,33,10
+	.space	1
+	.sdecl	'.rodata.fuzzyPID..2.ini',data,rom
+	.sect	'.rodata.fuzzyPID..2.ini'
+	.align	2
+.2.ini:	.type	object
+	.size	.2.ini,8
+	.space	8
+	.calls	'fuzzy_control','__f_ftod'
+	.calls	'fuzzy_control','__d_fgt'
+	.calls	'raw_fuzzy_pid_init','__f_ftod'
+	.calls	'raw_fuzzy_pid_init','__d_fgt'
+	.calls	'round_user','__f_ftod'
+	.calls	'round_user','__d_mul_precise'
+	.calls	'round_user','__d_dtoi'
+	.calls	'pid_control','__f_ftod'
+	.calls	'pid_control','__d_fgt'
+	.calls	'fuzzy_init','malloc'
+	.calls	'delete_fuzzy','free'
+	.calls	'gaussmf','_powprecisef'
+	.calls	'gaussmf','expf'
+	.calls	'gbellmf','_powprecisef'
+	.calls	'sigmf','expf'
+	.calls	'trimf','trapmf'
+	.calls	'zmf','_powprecisef'
+	.calls	'mf','gaussmf'
+	.calls	'mf','gbellmf'
+	.calls	'mf','sigmf'
+	.calls	'mf','trapmf'
+	.calls	'mf','zmf'
+	.calls	'mf','trimf'
+	.calls	'or','fminf'
+	.calls	'or','fmaxf'
+	.calls	'and','fmaxf'
+	.calls	'and','fminf'
+	.calls	'equilibrium','_powprecisef'
+	.calls	'fo','and'
+	.calls	'fo','or'
+	.calls	'fo','equilibrium'
+	.calls	'df','moc'
+	.calls	'df','printf'
+	.calls	'fuzzy_control','mf'
+	.calls	'fuzzy_control','fo'
+	.calls	'fuzzy_control','df'
+	.calls	'raw_fuzzy_pid_init','malloc'
+	.calls	'raw_fuzzy_pid_init','fuzzy_init'
+	.calls	'raw_fuzzy_pid_init','fuzzy_params_init'
+	.calls	'fuzzy_pid_init','raw_fuzzy_pid_init'
+	.calls	'raw_pid_init','malloc'
+	.calls	'pid_init','raw_pid_init'
+	.calls	'fuzzy_pid_control','fuzzy_control'
+	.calls	'delete_pid','delete_fuzzy'
+	.calls	'delete_pid','free'
+	.calls	'delete_pid_vector','delete_pid'
+	.calls	'delete_pid_vector','free'
+	.calls	'pid_vector_init','malloc'
+	.calls	'pid_vector_init','pid_init'
+	.calls	'fuzzy_pid_vector_init','malloc'
+	.calls	'fuzzy_pid_vector_init','fuzzy_pid_init'
+	.calls	'fuzzy_pid_motor_pwd_output','fuzzy_pid_control'
+	.calls	'fuzzy_pid_motor_pwd_output','direct_control'
+	.calls	'fuzzy_pid_motor_pwd_output','limit'
+	.calls	'pid_motor_pwd_output','pid_control'
+	.calls	'pid_motor_pwd_output','direct_control'
+	.calls	'pid_motor_pwd_output','limit'
+	.calls	'fuzzy_init','',0
+	.calls	'delete_fuzzy','',0
+	.calls	'fuzzy_params_init','',0
+	.calls	'gaussmf','',0
+	.calls	'gbellmf','',0
+	.calls	'sigmf','',0
+	.calls	'trapmf','',0
+	.calls	'trimf','',8
+	.calls	'zmf','',0
+	.calls	'mf','',8
+	.calls	'or','',0
+	.calls	'and','',0
+	.calls	'equilibrium','',0
+	.calls	'fo','',0
+	.calls	'moc','',0
+	.calls	'df','',0
+	.calls	'fuzzy_control','',120
+	.calls	'raw_fuzzy_pid_init','',0
+	.calls	'fuzzy_pid_init','',56
+	.calls	'raw_pid_init','',0
+	.calls	'pid_init','',32
+	.calls	'round_user','',0
+	.calls	'limit','',0
+	.calls	'fuzzy_pid_control','',0
+	.calls	'pid_control','',0
+	.calls	'delete_pid','',0
+	.calls	'delete_pid_vector','',0
+	.calls	'pid_vector_init','',0
+	.calls	'fuzzy_pid_vector_init','',8
+	.calls	'direct_control','',0
+	.calls	'fuzzy_pid_motor_pwd_output','',0
+	.extern	expf
+	.extern	_powprecisef
+	.extern	fmaxf
+	.extern	fminf
+	.extern	malloc
+	.extern	free
+	.extern	printf
+	.extern	__printf_noarg
+	.extern	__f_ftod
+	.extern	__d_fgt
+	.extern	__d_mul_precise
+	.extern	__d_dtoi
+	.calls	'pid_motor_pwd_output','',0
+	.sdecl	'.debug_info',debug
+	.sect	'.debug_info'
+.L189:
+	.word	1447
+	.half	3
+	.word	.L190
+	.byte	4
+.L188:
+	.byte	1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L191
+.L378:
+	.byte	2
+	.byte	'float',0,4,4,3
+	.byte	'__fabsf',0
+	.word	175
+	.byte	1,1,1,1,4
+	.byte	'f',0
+	.word	175
+	.byte	0,5
+	.byte	'void',0,6
+	.word	209
+	.byte	7
+	.byte	'__free',0,1,1,1,1,8
+	.word	215
+	.byte	0,9
+	.word	215
+.L360:
+	.byte	2
+	.byte	'unsigned int',0,4,7,3
+	.byte	'__alloc',0
+	.word	238
+	.byte	1,1,1,1,8
+	.word	243
+	.byte	0,10
+	.byte	'expf',0,1,128,1,25
+	.word	175
+	.byte	1,1,1,1,11,1,128,1,43
+	.word	175
+	.byte	0,10
+	.byte	'_powprecisef',0,1,184,1,25
+	.word	175
+	.byte	1,1,1,1,11,1,184,1,43
+	.word	175
+	.byte	11,1,184,1,50
+	.word	175
+	.byte	0,10
+	.byte	'fmaxf',0,1,134,2,25
+	.word	175
+	.byte	1,1,1,1,11,1,134,2,43
+	.word	175
+	.byte	11,1,134,2,50
+	.word	175
+	.byte	0,10
+	.byte	'fminf',0,1,137,2,25
+	.word	175
+	.byte	1,1,1,1,11,1,137,2,43
+	.word	175
+	.byte	11,1,137,2,50
+	.word	175
+	.byte	0,10
+	.byte	'malloc',0,2,78,33
+	.word	215
+	.byte	1,1,1,1,11,2,78,44
+	.word	243
+	.byte	0,12
+	.byte	'free',0,2,80,33,1,1,1,1,11,2,80,49
+	.word	215
+	.byte	0
+.L390:
+	.byte	2
+	.byte	'int',0,4,5
+.L494:
+	.byte	2
+	.byte	'char',0,1,6,13
+	.word	488
+	.byte	6
+	.word	496
+	.byte	14
+	.word	501
+	.byte	10
+	.byte	'printf',0,3,143,1,16
+	.word	481
+	.byte	1,1,1,1,11,3,143,1,38
+	.word	506
+	.byte	15,3,143,1,50,0,6
+	.word	243
+.L369:
+	.byte	6
+	.word	481
+.L402:
+	.byte	6
+	.word	175
+	.byte	16
+	.byte	'fuzzy',0,4,34,8,32,17
+	.byte	'input_num',0
+	.word	243
+	.byte	4,2,35,0,17
+	.byte	'output_num',0
+	.word	243
+	.byte	4,2,35,4,17
+	.byte	'fo_type',0
+	.word	243
+	.byte	4,2,35,8,17
+	.byte	'mf_type',0
+	.word	546
+	.byte	4,2,35,12,17
+	.byte	'mf_params',0
+	.word	551
+	.byte	4,2,35,16,17
+	.byte	'df_type',0
+	.word	243
+	.byte	4,2,35,20,17
+	.byte	'rule_base',0
+	.word	551
+	.byte	4,2,35,24,17
+	.byte	'output',0
+	.word	556
+	.byte	4,2,35,28,0
+.L358:
+	.byte	6
+	.word	561
+	.byte	18,28
+	.word	481
+	.byte	19,6,0
+.L371:
+	.byte	6
+	.word	722
+.L382:
+	.byte	18,56
+	.word	175
+	.byte	19,13,0
+.L384:
+	.byte	18,56
+	.word	243
+	.byte	19,13,0
+.L386:
+	.byte	18,8
+	.word	243
+	.byte	19,1,0,16
+	.byte	'PID',0,4,45,8,92,17
+	.byte	'kp',0
+	.word	175
+	.byte	4,2,35,0,17
+	.byte	'ki',0
+	.word	175
+	.byte	4,2,35,4,17
+	.byte	'kd',0
+	.word	175
+	.byte	4,2,35,8,17
+	.byte	'delta_kp_max',0
+	.word	175
+	.byte	4,2,35,12,17
+	.byte	'delta_ki_max',0
+	.word	175
+	.byte	4,2,35,16,17
+	.byte	'delta_kd_max',0
+	.word	175
+	.byte	4,2,35,20,17
+	.byte	'delta_kp',0
+	.word	175
+	.byte	4,2,35,24,17
+	.byte	'delta_ki',0
+	.word	175
+	.byte	4,2,35,28,17
+	.byte	'delta_kd',0
+	.word	175
+	.byte	4,2,35,32,17
+	.byte	'error_max',0
+	.word	175
+	.byte	4,2,35,36,17
+	.byte	'delta_error_max',0
+	.word	175
+	.byte	4,2,35,40,17
+	.byte	'last_error',0
+	.word	175
+	.byte	4,2,35,44,17
+	.byte	'current_error',0
+	.word	175
+	.byte	4,2,35,48,17
+	.byte	'intergral',0
+	.word	175
+	.byte	4,2,35,52,17
+	.byte	'intergral_limit',0
+	.word	175
+	.byte	4,2,35,56,17
+	.byte	'dead_zone',0
+	.word	175
+	.byte	4,2,35,60,17
+	.byte	'feed_forward',0
+	.word	175
+	.byte	4,2,35,64,17
+	.byte	'output',0
+	.word	175
+	.byte	4,2,35,68,17
+	.byte	'output_min_value',0
+	.word	481
+	.byte	4,2,35,72,17
+	.byte	'output_middle_value',0
+	.word	481
+	.byte	4,2,35,76,17
+	.byte	'output_max_value',0
+	.word	481
+	.byte	4,2,35,80,17
+	.byte	'linear_adaptive_kp',0
+	.word	175
+	.byte	4,2,35,84,17
+	.byte	'fuzzy_struct',0
+	.word	717
+	.byte	4,2,35,88,0
+.L409:
+	.byte	6
+	.word	763
+.L457:
+	.byte	6
+	.word	1248
+	.byte	18,28
+	.word	175
+	.byte	19,6,0
+.L459:
+	.byte	6
+	.word	1258
+	.byte	13
+	.word	175
+.L565:
+	.byte	6
+	.word	1272
+	.byte	13
+	.word	243
+.L567:
+	.byte	6
+	.word	1282
+	.byte	2
+	.byte	'short int',0,2,5,20
+	.byte	'__wchar_t',0,5,1,1
+	.word	1292
+	.byte	20
+	.byte	'__size_t',0,5,1,1
+	.word	243
+	.byte	21,1,6
+	.word	1340
+	.byte	20
+	.byte	'__codeptr',0,5,1,1
+	.word	1342
+	.byte	20
+	.byte	'size_t',0,2,29,25
+	.word	243
+	.byte	2
+	.byte	'unsigned short int',0,2,7,20
+	.byte	'_iob_flag_t',0,3,82,25
+	.word	1380
+.L600:
+	.byte	18,204,4
+	.word	722
+	.byte	19,20,0
+.L601:
+	.byte	18,112
+	.word	481
+	.byte	19,27,0
+.L602:
+	.byte	18,28
+	.word	1258
+	.byte	19,0,0,0
+	.sdecl	'.debug_abbrev',debug
+	.sect	'.debug_abbrev'
+.L190:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,16,6,0,0,2,36,0,3,8,11,15,62,15,0,0,3,46,1,3,8,73,19,54,15,39,12
+	.byte	63,12,60,12,0,0,4,5,0,3,8,73,19,0,0,5,59,0,3,8,0,0,6,15,0,73,19,0,0,7,46,1,3,8,54,15,39,12,63,12,60,12
+	.byte	0,0,8,5,0,73,19,0,0,9,53,0,73,19,0,0,10,46,1,3,8,58,15,59,15,57,15,73,19,54,15,39,12,63,12,60,12,0,0,11
+	.byte	5,0,58,15,59,15,57,15,73,19,0,0,12,46,1,3,8,58,15,59,15,57,15,54,15,39,12,63,12,60,12,0,0,13,38,0,73,19
+	.byte	0,0,14,55,0,73,19,0,0,15,24,0,58,15,59,15,57,15,0,0,16,19,1,3,8,58,15,59,15,57,15,11,15,0,0,17,13,0,3
+	.byte	8,73,19,11,15,56,9,0,0,18,1,1,11,15,73,19,0,0,19,33,0,47,15,0,0,20,22,0,3,8,58,15,59,15,57,15,73,19,0
+	.byte	0,21,21,0,54,15,0,0,0
+	.sdecl	'.debug_line',debug
+	.sect	'.debug_line'
+.L191:
+	.word	.L843-.L842
+.L842:
+	.half	3
+	.word	.L845-.L844
+.L844:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1
+	.byte	'D:\\AURIX\\AURIX-Studio-1.10.2\\tools\\Compilers\\Tasking_1.1r8\\ctc\\include\\',0,0
+	.byte	'math.h',0,1,0,0
+	.byte	'stdlib.h',0,1,0,0
+	.byte	'stdio.h',0,1,0,0
+	.byte	'..\\libraries\\API\\fuzzyPID.h',0,0,0,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L845:
+.L843:
+	.sdecl	'.debug_info',debug,cluster('fuzzy_init')
+	.sect	'.debug_info'
+.L192:
+	.word	296
+	.half	3
+	.word	.L193
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L195,.L194
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'fuzzy_init',0,1,46,15
+	.word	.L358
+	.byte	1,1,1
+	.word	.L125,.L359,.L124
+	.byte	4
+	.byte	'input_num',0,1,46,39
+	.word	.L360,.L361
+	.byte	4
+	.byte	'output_num',0,1,46,63
+	.word	.L360,.L362
+	.byte	5
+	.word	.L125,.L359
+	.byte	6
+	.byte	'fuzzy_struct',0,1,47,19
+	.word	.L358,.L363
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('fuzzy_init')
+	.sect	'.debug_abbrev'
+.L193:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('fuzzy_init')
+	.sect	'.debug_line'
+.L194:
+	.word	.L847-.L846
+.L846:
+	.half	3
+	.word	.L849-.L848
+.L848:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L849:
+	.byte	5,15,7,0,5,2
+	.word	.L125
+	.byte	3,45,1,5,58,9
+	.half	.L607-.L125
+	.byte	3,1,1,5,32,9
+	.half	.L604-.L607
+	.byte	1,5,29,9
+	.half	.L609-.L604
+	.byte	3,1,1,5,30,9
+	.half	.L850-.L609
+	.byte	3,1,1,5,64,9
+	.half	.L851-.L850
+	.byte	3,1,1,5,78,9
+	.half	.L606-.L851
+	.byte	1,5,27,9
+	.half	.L608-.L606
+	.byte	1,5,56,9
+	.half	.L852-.L608
+	.byte	3,5,1,5,26,9
+	.half	.L853-.L852
+	.byte	1,5,5,9
+	.half	.L854-.L853
+	.byte	3,1,1,5,1,9
+	.half	.L2-.L854
+	.byte	3,1,1,7,9
+	.half	.L196-.L2
+	.byte	0,1,1
+.L847:
+	.sdecl	'.debug_ranges',debug,cluster('fuzzy_init')
+	.sect	'.debug_ranges'
+.L195:
+	.word	-1,.L125,0,.L196-.L125,0,0
+	.sdecl	'.debug_info',debug,cluster('fuzzy_params_init')
+	.sect	'.debug_info'
+.L197:
+	.word	406
+	.half	3
+	.word	.L198
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L200,.L199
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'fuzzy_params_init',0,1,65,6,1,1,1
+	.word	.L129,.L364,.L128
+	.byte	4
+	.byte	'fuzzy_struct',0,1,65,38
+	.word	.L358,.L365
+	.byte	4
+	.byte	'mf_type',0,1,65,65
+	.word	.L360,.L366
+	.byte	4
+	.byte	'fo_type',0,1,65,87
+	.word	.L360,.L367
+	.byte	4
+	.byte	'df_type',0,1,65,109
+	.word	.L360,.L368
+	.byte	4
+	.byte	'mf_params',0,1,66,28
+	.word	.L369,.L370
+	.byte	4
+	.byte	'rule_base',0,1,66,45
+	.word	.L371,.L372
+	.byte	5
+	.word	.L129,.L364
+	.byte	5
+	.word	.L129,.L373
+	.byte	6
+	.byte	'i',0,1,67,23
+	.word	.L360,.L374
+	.byte	0,5
+	.word	.L373,.L375
+	.byte	6
+	.byte	'i',0,1,71,23
+	.word	.L360,.L376
+	.byte	0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('fuzzy_params_init')
+	.sect	'.debug_abbrev'
+.L198:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
+	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('fuzzy_params_init')
+	.sect	'.debug_line'
+.L199:
+	.word	.L856-.L855
+.L855:
+	.half	3
+	.word	.L858-.L857
+.L857:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L858:
+	.byte	5,25,7,0,5,2
+	.word	.L129
+	.byte	3,194,0,1,5,84,9
+	.half	.L615-.L129
+	.byte	1,5,30,9
+	.half	.L4-.L615
+	.byte	3,1,1,5,21,9
+	.half	.L859-.L4
+	.byte	1,5,30,9
+	.half	.L860-.L859
+	.byte	1,5,34,9
+	.half	.L861-.L860
+	.byte	1,5,86,9
+	.half	.L862-.L861
+	.byte	3,127,1,5,46,9
+	.half	.L3-.L862
+	.byte	1,5,72,9
+	.half	.L863-.L3
+	.byte	1,5,58,9
+	.half	.L864-.L863
+	.byte	1,5,84,9
+	.half	.L865-.L864
+	.byte	1,5,25,7,9
+	.half	.L373-.L865
+	.byte	3,4,1,5,58,9
+	.half	.L616-.L373
+	.byte	1,5,29,9
+	.half	.L6-.L616
+	.byte	3,1,1,5,21,9
+	.half	.L866-.L6
+	.byte	1,5,29,9
+	.half	.L867-.L866
+	.byte	1,5,35,9
+	.half	.L868-.L867
+	.byte	1,5,33,9
+	.half	.L869-.L868
+	.byte	1,5,60,9
+	.half	.L870-.L869
+	.byte	3,127,1,5,46,9
+	.half	.L5-.L870
+	.byte	1,5,58,9
+	.half	.L871-.L5
+	.byte	1,5,29,7,9
+	.half	.L375-.L871
+	.byte	3,15,1,9
+	.half	.L872-.L375
+	.byte	3,1,1,5,27,9
+	.half	.L873-.L872
+	.byte	3,3,1,9
+	.half	.L874-.L873
+	.byte	3,1,1,5,1,9
+	.half	.L875-.L874
+	.byte	3,1,1,7,9
+	.half	.L201-.L875
+	.byte	0,1,1
+.L856:
+	.sdecl	'.debug_ranges',debug,cluster('fuzzy_params_init')
+	.sect	'.debug_ranges'
+.L200:
+	.word	-1,.L129,0,.L201-.L129,0,0
+	.sdecl	'.debug_info',debug,cluster('fuzzy_control')
+	.sect	'.debug_info'
+.L202:
+	.word	591
+	.half	3
+	.word	.L203
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L205,.L204
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'fuzzy_control',0,1,241,1,6,1,1,1
+	.word	.L157,.L377,.L156
+	.byte	4
+	.byte	'e',0,1,241,1,26
+	.word	.L378,.L379
+	.byte	4
+	.byte	'de',0,1,241,1,35
+	.word	.L378,.L380
+	.byte	4
+	.byte	'fuzzy_struct',0,1,241,1,53
+	.word	.L358,.L381
+	.byte	5
+	.word	.L157,.L377
+	.byte	6
+	.byte	'membership',0,1,242,1,11
+	.word	.L382,.L383
+	.byte	6
+	.byte	'index',0,1,243,1,18
+	.word	.L384,.L385
+	.byte	6
+	.byte	'count',0,1,244,1,18
+	.word	.L386,.L387
+	.byte	5
+	.word	.L388,.L389
+	.byte	6
+	.byte	'j',0,1,247,1,13
+	.word	.L390,.L391
+	.byte	5
+	.word	.L392,.L393
+	.byte	6
+	.byte	'i',0,1,248,1,18
+	.word	.L390,.L394
+	.byte	5
+	.word	.L75,.L76
+	.byte	6
+	.byte	'temp',0,1,249,1,19
+	.word	.L378,.L395
+	.byte	0,0,5
+	.word	.L396,.L397
+	.byte	6
+	.byte	'i',0,1,130,2,18
+	.word	.L390,.L398
+	.byte	5
+	.word	.L78,.L79
+	.byte	6
+	.byte	'temp',0,1,131,2,19
+	.word	.L378,.L399
+	.byte	0,0,0,5
+	.word	.L80,.L400
+	.byte	6
+	.byte	'l',0,1,159,2,27
+	.word	.L360,.L401
+	.byte	0,5
+	.word	.L81,.L377
+	.byte	6
+	.byte	'joint_membership',0,1,166,2,11
+	.word	.L402,.L403
+	.byte	5
+	.word	.L404,.L405
+	.byte	6
+	.byte	'i',0,1,168,2,14
+	.word	.L390,.L406
+	.byte	5
+	.word	.L86,.L407
+	.byte	6
+	.byte	'j',0,1,169,2,18
+	.word	.L390,.L408
+	.byte	0,0,0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('fuzzy_control')
+	.sect	'.debug_abbrev'
+.L203:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
+	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('fuzzy_control')
+	.sect	'.debug_line'
+.L204:
+	.word	.L877-.L876
+.L876:
+	.half	3
+	.word	.L879-.L878
+.L878:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L879:
+	.byte	5,6,7,0,5,2
+	.word	.L157
+	.byte	3,240,1,1,5,29,9
+	.half	.L703-.L157
+	.byte	3,3,1,5,27,9
+	.half	.L880-.L703
+	.byte	1,5,15,9
+	.half	.L388-.L880
+	.byte	3,3,1,5,20,9
+	.half	.L392-.L388
+	.byte	3,1,1,5,39,9
+	.half	.L705-.L392
+	.byte	1,5,44,9
+	.half	.L75-.L705
+	.byte	3,1,1,5,53,9
+	.half	.L881-.L75
+	.byte	1,5,86,9
+	.half	.L882-.L881
+	.byte	1,5,82,9
+	.half	.L883-.L882
+	.byte	1,5,70,9
+	.half	.L884-.L883
+	.byte	1,5,82,9
+	.half	.L885-.L884
+	.byte	1,5,24,9
+	.half	.L708-.L885
+	.byte	1,5,17,9
+	.half	.L710-.L708
+	.byte	3,1,1,5,24,9
+	.half	.L886-.L710
+	.byte	1,5,22,9
+	.half	.L887-.L886
+	.byte	1,5,13,9
+	.half	.L888-.L887
+	.byte	1,5,27,7,9
+	.half	.L889-.L888
+	.byte	3,1,1,5,31,9
+	.half	.L890-.L889
+	.byte	1,5,22,9
+	.half	.L891-.L890
+	.byte	3,1,1,5,28,9
+	.half	.L892-.L891
+	.byte	1,5,24,9
+	.half	.L893-.L892
+	.byte	1,5,41,9
+	.half	.L76-.L893
+	.byte	3,124,1,5,39,9
+	.half	.L74-.L76
+	.byte	1,5,18,7,9
+	.half	.L393-.L74
+	.byte	3,8,1,5,20,9
+	.half	.L396-.L393
+	.byte	3,2,1,5,39,9
+	.half	.L706-.L396
+	.byte	1,5,45,9
+	.half	.L78-.L706
+	.byte	3,1,1,5,54,9
+	.half	.L894-.L78
+	.byte	1,5,87,9
+	.half	.L895-.L894
+	.byte	1,5,83,9
+	.half	.L896-.L895
+	.byte	1,5,71,9
+	.half	.L897-.L896
+	.byte	1,5,83,9
+	.half	.L898-.L897
+	.byte	1,5,24,9
+	.half	.L714-.L898
+	.byte	1,5,17,9
+	.half	.L716-.L714
+	.byte	3,1,1,5,24,9
+	.half	.L899-.L716
+	.byte	1,5,22,9
+	.half	.L900-.L899
+	.byte	1,5,13,9
+	.half	.L901-.L900
+	.byte	1,5,27,7,9
+	.half	.L902-.L901
+	.byte	3,1,1,5,31,9
+	.half	.L903-.L902
+	.byte	1,5,22,9
+	.half	.L904-.L903
+	.byte	3,1,1,5,28,9
+	.half	.L905-.L904
+	.byte	1,5,24,9
+	.half	.L906-.L905
+	.byte	1,5,41,9
+	.half	.L79-.L906
+	.byte	3,124,1,5,39,9
+	.half	.L77-.L79
+	.byte	1,5,29,7,9
+	.half	.L397-.L77
+	.byte	3,8,1,5,22,9
+	.half	.L907-.L397
+	.byte	1,5,18,9
+	.half	.L704-.L907
+	.byte	1,5,14,9
+	.half	.L389-.L704
+	.byte	3,20,1,5,9,9
+	.half	.L908-.L389
+	.byte	1,5,31,7,9
+	.half	.L909-.L908
+	.byte	1,5,35,9
+	.half	.L910-.L909
+	.byte	1,5,29,7,9
+	.half	.L80-.L910
+	.byte	3,1,1,5,62,9
+	.half	.L718-.L80
+	.byte	1,5,33,9
+	.half	.L83-.L718
+	.byte	3,1,1,5,25,9
+	.half	.L911-.L83
+	.byte	1,5,33,9
+	.half	.L912-.L911
+	.byte	1,5,39,9
+	.half	.L913-.L912
+	.byte	1,5,37,9
+	.half	.L914-.L913
+	.byte	1,5,64,9
+	.half	.L915-.L914
+	.byte	3,127,1,5,50,9
+	.half	.L82-.L915
+	.byte	1,5,62,9
+	.half	.L916-.L82
+	.byte	1,5,9,7,9
+	.half	.L400-.L916
+	.byte	3,3,1,5,33,9
+	.half	.L81-.L400
+	.byte	3,4,1,5,44,9
+	.half	.L917-.L81
+	.byte	1,5,37,9
+	.half	.L918-.L917
+	.byte	1,5,47,9
+	.half	.L919-.L918
+	.byte	1,5,16,9
+	.half	.L404-.L919
+	.byte	3,2,1,5,33,9
+	.half	.L712-.L404
+	.byte	1,5,20,9
+	.half	.L86-.L712
+	.byte	3,1,1,5,37,9
+	.half	.L720-.L86
+	.byte	1,5,39,9
+	.half	.L88-.L720
+	.byte	3,1,1,5,43,9
+	.half	.L920-.L88
+	.byte	1,5,29,9
+	.half	.L921-.L920
+	.byte	1,5,63,9
+	.half	.L922-.L921
+	.byte	1,5,84,9
+	.half	.L923-.L922
+	.byte	1,5,88,9
+	.half	.L924-.L923
+	.byte	1,5,78,9
+	.half	.L925-.L924
+	.byte	1,5,106,9
+	.half	.L926-.L925
+	.byte	1,5,48,9
+	.half	.L927-.L926
+	.byte	1,5,39,9
+	.half	.L928-.L927
+	.byte	3,127,1,5,34,9
+	.half	.L87-.L928
+	.byte	1,5,37,9
+	.half	.L929-.L87
+	.byte	1,5,35,7,9
+	.half	.L407-.L929
+	.byte	3,127,1,5,30,9
+	.half	.L85-.L407
+	.byte	1,5,33,9
+	.half	.L930-.L85
+	.byte	1,5,26,7,9
+	.half	.L405-.L930
+	.byte	3,6,1,5,33,9
+	.half	.L931-.L405
+	.byte	1,5,54,9
+	.half	.L932-.L931
+	.byte	1,5,1,9
+	.half	.L722-.L932
+	.byte	3,1,1,9
+	.half	.L206-.L722
+	.byte	0,1,1
+.L877:
+	.sdecl	'.debug_ranges',debug,cluster('fuzzy_control')
+	.sect	'.debug_ranges'
+.L205:
+	.word	-1,.L157,0,.L206-.L157,0,0
+	.sdecl	'.debug_info',debug,cluster('raw_pid_init')
+	.sect	'.debug_info'
+.L207:
+	.word	548
+	.half	3
+	.word	.L208
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L210,.L209
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'raw_pid_init',0,1,232,2,13
+	.word	.L409
+	.byte	1,1,1
+	.word	.L163,.L410,.L162
+	.byte	4
+	.byte	'kp',0,1,232,2,32
+	.word	.L378,.L411
+	.byte	4
+	.byte	'ki',0,1,232,2,42
+	.word	.L378,.L412
+	.byte	4
+	.byte	'kd',0,1,232,2,52
+	.word	.L378,.L413
+	.byte	4
+	.byte	'integral_limit',0,1,232,2,62
+	.word	.L378,.L414
+	.byte	4
+	.byte	'dead_zone',0,1,232,2,84
+	.word	.L378,.L415
+	.byte	4
+	.byte	'feed_forward',0,1,233,2,32
+	.word	.L378,.L416
+	.byte	4
+	.byte	'linear_adaptive_kp',0,1,233,2,52
+	.word	.L378,.L417
+	.byte	4
+	.byte	'error_max',0,1,233,2,78
+	.word	.L378,.L418
+	.byte	4
+	.byte	'delta_error_max',0,1,233,2,95
+	.word	.L378,.L419
+	.byte	4
+	.byte	'output_min_value',0,1,234,2,30
+	.word	.L390,.L420
+	.byte	4
+	.byte	'output_middle_value',0,1,234,2,52
+	.word	.L390,.L421
+	.byte	4
+	.byte	'output_max_value',0,1,234,2,77
+	.word	.L390,.L422
+	.byte	5
+	.word	.L163,.L410
+	.byte	6
+	.byte	'pid',0,1,235,2,17
+	.word	.L409,.L423
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('raw_pid_init')
+	.sect	'.debug_abbrev'
+.L208:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('raw_pid_init')
+	.sect	'.debug_line'
+.L209:
+	.word	.L934-.L933
+.L933:
+	.half	3
+	.word	.L936-.L935
+.L935:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L936:
+	.byte	5,13,7,0,5,2
+	.word	.L163
+	.byte	3,231,2,1,5,45,9
+	.half	.L778-.L163
+	.byte	3,3,1,5,13,9
+	.half	.L768-.L778
+	.byte	3,1,1,9
+	.half	.L937-.L768
+	.byte	3,1,1,9
+	.half	.L938-.L937
+	.byte	3,1,1,5,25,9
+	.half	.L939-.L938
+	.byte	3,2,1,5,23,9
+	.half	.L772-.L939
+	.byte	1,5,25,9
+	.half	.L940-.L772
+	.byte	3,1,1,5,23,9
+	.half	.L941-.L940
+	.byte	1,5,25,9
+	.half	.L942-.L941
+	.byte	3,1,1,5,23,9
+	.half	.L943-.L942
+	.byte	1,5,21,9
+	.half	.L944-.L943
+	.byte	3,2,1,5,19,9
+	.half	.L945-.L944
+	.byte	1,5,21,9
+	.half	.L946-.L945
+	.byte	3,1,1,5,19,9
+	.half	.L947-.L946
+	.byte	1,5,21,9
+	.half	.L948-.L947
+	.byte	3,1,1,5,19,9
+	.half	.L949-.L948
+	.byte	1,5,20,9
+	.half	.L950-.L949
+	.byte	3,2,1,5,26,9
+	.half	.L951-.L950
+	.byte	3,1,1,5,25,9
+	.half	.L952-.L951
+	.byte	3,2,1,5,23,9
+	.half	.L953-.L952
+	.byte	1,9
+	.half	.L954-.L953
+	.byte	3,2,1,5,21,9
+	.half	.L955-.L954
+	.byte	1,5,26,9
+	.half	.L956-.L955
+	.byte	3,1,1,5,24,9
+	.half	.L957-.L956
+	.byte	1,5,22,9
+	.half	.L958-.L957
+	.byte	3,2,1,5,20,9
+	.half	.L959-.L958
+	.byte	1,5,26,9
+	.half	.L960-.L959
+	.byte	3,1,1,5,20,9
+	.half	.L961-.L960
+	.byte	3,2,1,5,23,9
+	.half	.L962-.L961
+	.byte	3,1,1,5,27,9
+	.half	.L963-.L962
+	.byte	3,2,1,5,30,9
+	.half	.L964-.L963
+	.byte	3,1,1,5,27,9
+	.half	.L965-.L964
+	.byte	3,1,1,5,29,9
+	.half	.L966-.L965
+	.byte	3,2,1,5,5,9
+	.half	.L967-.L966
+	.byte	3,1,1,5,1,9
+	.half	.L93-.L967
+	.byte	3,1,1,7,9
+	.half	.L211-.L93
+	.byte	0,1,1
+.L934:
+	.sdecl	'.debug_ranges',debug,cluster('raw_pid_init')
+	.sect	'.debug_ranges'
+.L210:
+	.word	-1,.L163,0,.L211-.L163,0,0
+	.sdecl	'.debug_info',debug,cluster('raw_fuzzy_pid_init')
+	.sect	'.debug_info'
+.L212:
+	.word	745
+	.half	3
+	.word	.L213
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L215,.L214
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'raw_fuzzy_pid_init',0,1,177,2,13
+	.word	.L409
+	.byte	1,1,1
+	.word	.L159,.L424,.L158
+	.byte	4
+	.byte	'kp',0,1,177,2,38
+	.word	.L378,.L425
+	.byte	4
+	.byte	'ki',0,1,177,2,48
+	.word	.L378,.L426
+	.byte	4
+	.byte	'kd',0,1,177,2,58
+	.word	.L378,.L427
+	.byte	4
+	.byte	'integral_limit',0,1,177,2,68
+	.word	.L378,.L428
+	.byte	4
+	.byte	'dead_zone',0,1,177,2,90
+	.word	.L378,.L429
+	.byte	4
+	.byte	'feed_forward',0,1,178,2,38
+	.word	.L378,.L430
+	.byte	4
+	.byte	'error_max',0,1,178,2,58
+	.word	.L378,.L431
+	.byte	4
+	.byte	'delta_error_max',0,1,178,2,75
+	.word	.L378,.L432
+	.byte	4
+	.byte	'delta_kp_max',0,1,178,2,98
+	.word	.L378,.L433
+	.byte	4
+	.byte	'delta_ki_max',0,1,179,2,38
+	.word	.L378,.L434
+	.byte	4
+	.byte	'delta_kd_max',0,1,179,2,58
+	.word	.L378,.L435
+	.byte	4
+	.byte	'mf_type',0,1,179,2,85
+	.word	.L360,.L436
+	.byte	4
+	.byte	'fo_type',0,1,179,2,107
+	.word	.L360,.L437
+	.byte	4
+	.byte	'df_type',0,1,180,2,45
+	.word	.L360,.L438
+	.byte	4
+	.byte	'mf_params',0,1,180,2,58
+	.word	.L369,.L439
+	.byte	4
+	.byte	'rule_base',0,1,180,2,75
+	.word	.L371,.L440
+	.byte	4
+	.byte	'output_min_value',0,1,181,2,36
+	.word	.L390,.L441
+	.byte	4
+	.byte	'output_middle_value',0,1,181,2,58
+	.word	.L390,.L442
+	.byte	4
+	.byte	'output_max_value',0,1,181,2,83
+	.word	.L390,.L443
+	.byte	5
+	.word	.L159,.L424
+	.byte	6
+	.byte	'pid',0,1,182,2,17
+	.word	.L409,.L444
+	.byte	5
+	.word	.L445,.L424
+	.byte	6
+	.byte	'output_count',0,1,198,2,9
+	.word	.L390,.L446
+	.byte	0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('raw_fuzzy_pid_init')
+	.sect	'.debug_abbrev'
+.L213:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('raw_fuzzy_pid_init')
+	.sect	'.debug_line'
+.L214:
+	.word	.L969-.L968
+.L968:
+	.half	3
+	.word	.L971-.L970
+.L970:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L971:
+	.byte	5,13,7,0,5,2
+	.word	.L159
+	.byte	3,176,2,1,5,45,9
+	.half	.L737-.L159
+	.byte	3,5,1,5,21,9
+	.half	.L725-.L737
+	.byte	1,5,13,9
+	.half	.L739-.L725
+	.byte	3,1,1,9
+	.half	.L972-.L739
+	.byte	3,1,1,9
+	.half	.L973-.L972
+	.byte	3,1,1,5,23,9
+	.half	.L974-.L973
+	.byte	3,2,1,9
+	.half	.L975-.L974
+	.byte	3,1,1,9
+	.half	.L976-.L975
+	.byte	3,1,1,5,21,9
+	.half	.L977-.L976
+	.byte	3,2,1,5,19,9
+	.half	.L733-.L977
+	.byte	1,5,21,9
+	.half	.L978-.L733
+	.byte	3,1,1,5,19,9
+	.half	.L979-.L978
+	.byte	1,5,21,9
+	.half	.L980-.L979
+	.byte	3,1,1,5,19,9
+	.half	.L981-.L980
+	.byte	1,5,20,9
+	.half	.L982-.L981
+	.byte	3,2,1,5,26,9
+	.half	.L983-.L982
+	.byte	3,1,1,5,22,9
+	.half	.L445-.L983
+	.byte	3,2,1,5,9,9
+	.half	.L741-.L445
+	.byte	3,1,1,5,14,9
+	.half	.L984-.L741
+	.byte	1,5,12,9
+	.half	.L985-.L984
+	.byte	1,5,5,9
+	.half	.L986-.L985
+	.byte	1,5,22,7,9
+	.half	.L987-.L986
+	.byte	3,1,1,5,13,9
+	.half	.L988-.L987
+	.byte	3,1,1,5,18,9
+	.half	.L989-.L988
+	.byte	1,5,16,9
+	.half	.L990-.L989
+	.byte	1,5,9,9
+	.half	.L991-.L990
+	.byte	1,5,26,7,9
+	.half	.L992-.L991
+	.byte	3,1,1,5,36,9
+	.half	.L89-.L992
+	.byte	3,3,1,5,39,9
+	.half	.L993-.L89
+	.byte	1,5,23,9
+	.half	.L747-.L993
+	.byte	1,5,26,9
+	.half	.L994-.L747
+	.byte	3,1,1,5,80,9
+	.half	.L995-.L994
+	.byte	1,5,23,9
+	.half	.L749-.L995
+	.byte	3,2,1,5,21,9
+	.half	.L742-.L749
+	.byte	1,5,26,9
+	.half	.L996-.L742
+	.byte	3,1,1,5,24,9
+	.half	.L997-.L996
+	.byte	1,5,22,9
+	.half	.L998-.L997
+	.byte	3,2,1,5,20,9
+	.half	.L999-.L998
+	.byte	1,5,26,9
+	.half	.L1000-.L999
+	.byte	3,1,1,5,20,9
+	.half	.L1001-.L1000
+	.byte	3,2,1,5,23,9
+	.half	.L1002-.L1001
+	.byte	3,1,1,5,29,9
+	.half	.L1003-.L1002
+	.byte	3,2,1,5,27,9
+	.half	.L756-.L1003
+	.byte	1,5,30,9
+	.half	.L1004-.L756
+	.byte	3,1,1,5,27,9
+	.half	.L1005-.L1004
+	.byte	3,1,1,5,5,9
+	.half	.L1006-.L1005
+	.byte	3,2,1,5,1,9
+	.half	.L91-.L1006
+	.byte	3,1,1,7,9
+	.half	.L216-.L91
+	.byte	0,1,1
+.L969:
+	.sdecl	'.debug_ranges',debug,cluster('raw_fuzzy_pid_init')
+	.sect	'.debug_ranges'
+.L215:
+	.word	-1,.L159,0,.L216-.L159,0,0
+	.sdecl	'.debug_info',debug,cluster('pid_init')
+	.sect	'.debug_info'
+.L217:
+	.word	244
+	.half	3
+	.word	.L218
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L220,.L219
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'pid_init',0,1,142,3,13
+	.word	.L409
+	.byte	1,1,1
+	.word	.L165,.L447,.L164
+	.byte	4
+	.byte	'params',0,1,142,3,29
+	.word	.L402,.L448
+	.byte	5
+	.word	.L165,.L447
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('pid_init')
+	.sect	'.debug_abbrev'
+.L218:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('pid_init')
+	.sect	'.debug_line'
+.L219:
+	.word	.L1008-.L1007
+.L1007:
+	.half	3
+	.word	.L1010-.L1009
+.L1009:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L1010:
+	.byte	5,13,7,0,5,2
+	.word	.L165
+	.byte	3,141,3,1,5,75,9
+	.half	.L783-.L165
+	.byte	3,1,1,5,86,9
+	.half	.L1011-.L783
+	.byte	1,5,97,9
+	.half	.L1012-.L1011
+	.byte	1,5,102,9
+	.half	.L1013-.L1012
+	.byte	1,5,25,9
+	.half	.L1014-.L1013
+	.byte	3,1,1,5,42,9
+	.half	.L1015-.L1014
+	.byte	1,5,58,9
+	.half	.L1016-.L1015
+	.byte	1,5,77,9
+	.half	.L1017-.L1016
+	.byte	1,5,31,9
+	.half	.L1018-.L1017
+	.byte	3,127,1,5,42,9
+	.half	.L1019-.L1018
+	.byte	1,5,53,9
+	.half	.L1020-.L1019
+	.byte	1,5,64,9
+	.half	.L1021-.L1020
+	.byte	1,5,5,9
+	.half	.L784-.L1021
+	.byte	1,5,1,9
+	.half	.L94-.L784
+	.byte	3,2,1,7,9
+	.half	.L221-.L94
+	.byte	0,1,1
+.L1008:
+	.sdecl	'.debug_ranges',debug,cluster('pid_init')
+	.sect	'.debug_ranges'
+.L220:
+	.word	-1,.L165,0,.L221-.L165,0,0
+	.sdecl	'.debug_info',debug,cluster('fuzzy_pid_init')
+	.sect	'.debug_info'
+.L222:
+	.word	380
+	.half	3
+	.word	.L223
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L225,.L224
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'fuzzy_pid_init',0,1,224,2,13
+	.word	.L409
+	.byte	1,1,1
+	.word	.L161,.L449,.L160
+	.byte	4
+	.byte	'params',0,1,224,2,35
+	.word	.L402,.L450
+	.byte	4
+	.byte	'delta_k',0,1,224,2,49
+	.word	.L378,.L451
+	.byte	4
+	.byte	'mf_type',0,1,224,2,71
+	.word	.L360,.L452
+	.byte	4
+	.byte	'fo_type',0,1,224,2,93
+	.word	.L360,.L453
+	.byte	4
+	.byte	'df_type',0,1,225,2,41
+	.word	.L360,.L454
+	.byte	4
+	.byte	'mf_params',0,1,225,2,54
+	.word	.L369,.L455
+	.byte	4
+	.byte	'rule_base',0,1,225,2,71
+	.word	.L371,.L456
+	.byte	5
+	.word	.L161,.L449
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('fuzzy_pid_init')
+	.sect	'.debug_abbrev'
+.L223:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('fuzzy_pid_init')
+	.sect	'.debug_line'
+.L224:
+	.word	.L1023-.L1022
+.L1022:
+	.half	3
+	.word	.L1025-.L1024
+.L1024:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L1025:
+	.byte	5,13,7,0,5,2
+	.word	.L161
+	.byte	3,223,2,1,5,81,9
+	.half	.L760-.L161
+	.byte	3,2,1,5,92,9
+	.half	.L1026-.L760
+	.byte	1,5,97,9
+	.half	.L1027-.L1026
+	.byte	1,5,31,9
+	.half	.L1028-.L1027
+	.byte	3,1,1,5,54,9
+	.half	.L1029-.L1028
+	.byte	1,5,58,9
+	.half	.L1030-.L1029
+	.byte	1,5,75,9
+	.half	.L1031-.L1030
+	.byte	1,5,79,9
+	.half	.L1032-.L1031
+	.byte	1,5,96,9
+	.half	.L1033-.L1032
+	.byte	1,5,100,9
+	.half	.L1034-.L1033
+	.byte	1,5,111,9
+	.half	.L1035-.L1034
+	.byte	1,5,31,9
+	.half	.L1036-.L1035
+	.byte	3,1,1,5,40,9
+	.half	.L1037-.L1036
+	.byte	1,5,42,9
+	.half	.L1038-.L1037
+	.byte	3,1,1,5,58,9
+	.half	.L1039-.L1038
+	.byte	1,5,77,9
+	.half	.L1040-.L1039
+	.byte	1,5,37,9
+	.half	.L1041-.L1040
+	.byte	3,125,1,5,48,9
+	.half	.L761-.L1041
+	.byte	1,5,59,9
+	.half	.L765-.L761
+	.byte	1,5,70,9
+	.half	.L763-.L765
+	.byte	1,5,31,9
+	.half	.L762-.L763
+	.byte	3,3,1,5,5,9
+	.half	.L767-.L762
+	.byte	3,125,1,5,1,9
+	.half	.L92-.L767
+	.byte	3,4,1,7,9
+	.half	.L226-.L92
+	.byte	0,1,1
+.L1023:
+	.sdecl	'.debug_ranges',debug,cluster('fuzzy_pid_init')
+	.sect	'.debug_ranges'
+.L225:
+	.word	-1,.L161,0,.L226-.L161,0,0
+	.sdecl	'.debug_info',debug,cluster('pid_vector_init')
+	.sect	'.debug_info'
+.L227:
+	.word	313
+	.half	3
+	.word	.L228
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L230,.L229
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'pid_vector_init',0,1,140,4,14
+	.word	.L457
+	.byte	1,1,1
+	.word	.L179,.L458,.L178
+	.byte	4
+	.byte	'params',0,1,140,4,36
+	.word	.L459,.L460
+	.byte	4
+	.byte	'count',0,1,140,4,77
+	.word	.L360,.L461
+	.byte	5
+	.word	.L179,.L458
+	.byte	6
+	.byte	'pid',0,1,141,4,18
+	.word	.L457,.L462
+	.byte	5
+	.word	.L463,.L464
+	.byte	6
+	.byte	'i',0,1,142,4,23
+	.word	.L360,.L465
+	.byte	0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('pid_vector_init')
+	.sect	'.debug_abbrev'
+.L228:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('pid_vector_init')
+	.sect	'.debug_line'
+.L229:
+	.word	.L1043-.L1042
+.L1042:
+	.half	3
+	.word	.L1045-.L1044
+.L1044:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L1045:
+	.byte	5,14,7,0,5,2
+	.word	.L179
+	.byte	3,139,4,1,5,68,9
+	.half	.L813-.L179
+	.byte	3,1,1,5,22,9
+	.half	.L811-.L813
+	.byte	1,5,25,9
+	.half	.L463-.L811
+	.byte	3,1,1,5,39,9
+	.half	.L814-.L463
+	.byte	1,5,12,9
+	.half	.L114-.L814
+	.byte	3,1,1,5,33,9
+	.half	.L1046-.L114
+	.byte	1,5,16,9
+	.half	.L1047-.L1046
+	.byte	1,5,41,9
+	.half	.L1048-.L1047
+	.byte	3,127,1,5,39,9
+	.half	.L113-.L1048
+	.byte	1,5,5,7,9
+	.half	.L464-.L113
+	.byte	3,3,1,5,1,9
+	.half	.L115-.L464
+	.byte	3,1,1,7,9
+	.half	.L231-.L115
+	.byte	0,1,1
+.L1043:
+	.sdecl	'.debug_ranges',debug,cluster('pid_vector_init')
+	.sect	'.debug_ranges'
+.L230:
+	.word	-1,.L179,0,.L231-.L179,0,0
+	.sdecl	'.debug_info',debug,cluster('fuzzy_pid_vector_init')
+	.sect	'.debug_info'
+.L232:
+	.word	449
+	.half	3
+	.word	.L233
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L235,.L234
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'fuzzy_pid_vector_init',0,1,149,4,1
+	.word	.L457
+	.byte	1,1,1
+	.word	.L181,.L466,.L180
+	.byte	4
+	.byte	'params',0,1,149,4,29
+	.word	.L459,.L467
+	.byte	4
+	.byte	'delta_k',0,1,149,4,63
+	.word	.L378,.L468
+	.byte	4
+	.byte	'mf_type',0,1,149,4,85
+	.word	.L360,.L469
+	.byte	4
+	.byte	'fo_type',0,1,149,4,107
+	.word	.L360,.L470
+	.byte	4
+	.byte	'df_type',0,1,150,4,36
+	.word	.L360,.L471
+	.byte	4
+	.byte	'mf_params',0,1,150,4,50
+	.word	.L369,.L472
+	.byte	4
+	.byte	'rule_base',0,1,150,4,65
+	.word	.L371,.L473
+	.byte	4
+	.byte	'count',0,1,151,4,36
+	.word	.L360,.L474
+	.byte	5
+	.word	.L181,.L466
+	.byte	6
+	.byte	'pid',0,1,152,4,18
+	.word	.L457,.L475
+	.byte	5
+	.word	.L476,.L477
+	.byte	6
+	.byte	'i',0,1,153,4,23
+	.word	.L360,.L478
+	.byte	0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('fuzzy_pid_vector_init')
+	.sect	'.debug_abbrev'
+.L233:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('fuzzy_pid_vector_init')
+	.sect	'.debug_line'
+.L234:
+	.word	.L1050-.L1049
+.L1049:
+	.half	3
+	.word	.L1052-.L1051
+.L1051:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L1052:
+	.byte	5,1,7,0,5,2
+	.word	.L181
+	.byte	3,148,4,1,5,68,9
+	.half	.L822-.L181
+	.byte	3,3,1,5,22,9
+	.half	.L818-.L822
+	.byte	1,5,25,9
+	.half	.L476-.L818
+	.byte	3,1,1,5,39,9
+	.half	.L823-.L476
+	.byte	1,5,12,9
+	.half	.L117-.L823
+	.byte	3,1,1,5,39,9
+	.half	.L1053-.L117
+	.byte	1,5,91,9
+	.half	.L826-.L1053
+	.byte	1,5,16,9
+	.half	.L825-.L826
+	.byte	1,5,41,9
+	.half	.L1054-.L825
+	.byte	3,127,1,5,39,9
+	.half	.L116-.L1054
+	.byte	1,5,5,7,9
+	.half	.L477-.L116
+	.byte	3,3,1,5,1,9
+	.half	.L118-.L477
+	.byte	3,1,1,7,9
+	.half	.L236-.L118
+	.byte	0,1,1
+.L1050:
+	.sdecl	'.debug_ranges',debug,cluster('fuzzy_pid_vector_init')
+	.sect	'.debug_ranges'
+.L235:
+	.word	-1,.L181,0,.L236-.L181,0,0
+	.sdecl	'.debug_info',debug,cluster('pid_control')
+	.sect	'.debug_info'
+.L237:
+	.word	323
+	.half	3
+	.word	.L238
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L240,.L239
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'pid_control',0,1,211,3,7
+	.word	.L378
+	.byte	1,1,1
+	.word	.L173,.L479,.L172
+	.byte	4
+	.byte	'real',0,1,211,3,25
+	.word	.L378,.L480
+	.byte	4
+	.byte	'idea',0,1,211,3,37
+	.word	.L378,.L481
+	.byte	4
+	.byte	'pid',0,1,211,3,55
+	.word	.L409,.L482
+	.byte	5
+	.word	.L173,.L479
+	.byte	5
+	.word	.L483,.L479
+	.byte	6
+	.byte	'linear_adaptive_kp',0,1,242,3,11
+	.word	.L378,.L484
+	.byte	0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('pid_control')
+	.sect	'.debug_abbrev'
+.L238:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('pid_control')
+	.sect	'.debug_line'
+.L239:
+	.word	.L1056-.L1055
+.L1055:
+	.half	3
+	.word	.L1058-.L1057
+.L1057:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L1058:
+	.byte	5,7,7,0,5,2
+	.word	.L173
+	.byte	3,210,3,1,5,26,9
+	.half	.L800-.L173
+	.byte	3,1,1,5,21,9
+	.half	.L1059-.L800
+	.byte	1,5,31,9
+	.half	.L1060-.L1059
+	.byte	3,1,1,5,24,9
+	.half	.L1061-.L1060
+	.byte	1,5,27,9
+	.half	.L1062-.L1061
+	.byte	3,19,1,5,38,9
+	.half	.L1063-.L1062
+	.byte	1,5,8,9
+	.half	.L1064-.L1063
+	.byte	1,5,20,9
+	.half	.L1065-.L1064
+	.byte	1,5,32,9
+	.half	.L483-.L1065
+	.byte	3,10,1,5,12,9
+	.half	.L801-.L483
+	.byte	3,1,1,5,35,9
+	.half	.L1066-.L801
+	.byte	1,5,33,9
+	.half	.L1067-.L1066
+	.byte	1,5,5,9
+	.half	.L1068-.L1067
+	.byte	1,5,18,7,9
+	.half	.L1069-.L1068
+	.byte	3,2,1,5,25,9
+	.half	.L1070-.L1069
+	.byte	1,5,20,9
+	.half	.L1071-.L1070
+	.byte	1,5,52,9
+	.half	.L1072-.L1071
+	.byte	1,5,47,9
+	.half	.L1073-.L1072
+	.byte	1,5,73,9
+	.half	.L1074-.L1073
+	.byte	1,5,68,9
+	.half	.L1075-.L1074
+	.byte	1,5,90,9
+	.half	.L1076-.L1075
+	.byte	1,5,85,9
+	.half	.L1077-.L1076
+	.byte	1,5,23,9
+	.half	.L108-.L1077
+	.byte	3,3,1,5,35,9
+	.half	.L1078-.L108
+	.byte	1,5,56,9
+	.half	.L1079-.L1078
+	.byte	1,5,51,9
+	.half	.L1080-.L1079
+	.byte	1,5,22,9
+	.half	.L1081-.L1080
+	.byte	3,127,1,5,27,9
+	.half	.L1082-.L1081
+	.byte	1,5,53,9
+	.half	.L1083-.L1082
+	.byte	1,5,74,9
+	.half	.L1084-.L1083
+	.byte	1,5,69,9
+	.half	.L1085-.L1084
+	.byte	1,5,86,9
+	.half	.L1086-.L1085
+	.byte	1,5,17,9
+	.half	.L1087-.L1086
+	.byte	1,5,23,9
+	.half	.L1088-.L1087
+	.byte	3,2,1,5,8,9
+	.half	.L1089-.L1088
+	.byte	1,5,17,9
+	.half	.L1090-.L1089
+	.byte	1,5,15,9
+	.half	.L1091-.L1090
+	.byte	3,1,1,5,5,9
+	.half	.L1092-.L1091
+	.byte	1,5,1,9
+	.half	.L109-.L1092
+	.byte	3,1,1,7,9
+	.half	.L241-.L109
+	.byte	0,1,1
+.L1056:
+	.sdecl	'.debug_ranges',debug,cluster('pid_control')
+	.sect	'.debug_ranges'
+.L240:
+	.word	-1,.L173,0,.L241-.L173,0,0
+	.sdecl	'.debug_info',debug,cluster('fuzzy_pid_control')
+	.sect	'.debug_info'
+.L242:
+	.word	322
+	.half	3
+	.word	.L243
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L245,.L244
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'fuzzy_pid_control',0,1,162,3,7
+	.word	.L378
+	.byte	1,1,1
+	.word	.L171,.L485,.L170
+	.byte	4
+	.byte	'real',0,1,162,3,31
+	.word	.L378,.L486
+	.byte	4
+	.byte	'idea',0,1,162,3,43
+	.word	.L378,.L487
+	.byte	4
+	.byte	'pid',0,1,162,3,61
+	.word	.L409,.L488
+	.byte	5
+	.word	.L171,.L485
+	.byte	5
+	.word	.L489,.L485
+	.byte	6
+	.byte	'delta_error',0,1,165,3,11
+	.word	.L378,.L490
+	.byte	0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('fuzzy_pid_control')
+	.sect	'.debug_abbrev'
+.L243:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('fuzzy_pid_control')
+	.sect	'.debug_line'
+.L244:
+	.word	.L1094-.L1093
+.L1093:
+	.half	3
+	.word	.L1096-.L1095
+.L1095:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L1096:
+	.byte	5,7,7,0,5,2
+	.word	.L171
+	.byte	3,161,3,1,5,26,9
+	.half	.L794-.L171
+	.byte	3,1,1,5,21,9
+	.half	.L1097-.L794
+	.byte	1,5,31,9
+	.half	.L1098-.L1097
+	.byte	3,1,1,5,24,9
+	.half	.L1099-.L1098
+	.byte	1,5,28,9
+	.half	.L489-.L1099
+	.byte	3,1,1,5,49,9
+	.half	.L1100-.L489
+	.byte	1,5,44,9
+	.half	.L1101-.L1100
+	.byte	1,5,22,9
+	.half	.L795-.L1101
+	.byte	3,13,1,5,43,9
+	.half	.L1102-.L795
+	.byte	1,5,38,9
+	.half	.L1103-.L1102
+	.byte	1,5,57,9
+	.half	.L1104-.L1103
+	.byte	1,5,55,9
+	.half	.L1105-.L1104
+	.byte	1,5,80,9
+	.half	.L792-.L1105
+	.byte	1,5,75,9
+	.half	.L1106-.L792
+	.byte	1,5,100,9
+	.half	.L1107-.L1106
+	.byte	1,5,98,9
+	.half	.L796-.L1107
+	.byte	1,5,22,9
+	.half	.L790-.L796
+	.byte	3,1,1,5,24,9
+	.half	.L1108-.L790
+	.byte	3,2,1,5,38,9
+	.half	.L1109-.L1108
+	.byte	1,5,46,9
+	.half	.L1110-.L1109
+	.byte	1,5,52,9
+	.half	.L1111-.L1110
+	.byte	1,5,50,9
+	.half	.L1112-.L1111
+	.byte	1,5,62,9
+	.half	.L1113-.L1112
+	.byte	1,5,82,9
+	.half	.L1114-.L1113
+	.byte	1,5,77,9
+	.half	.L1115-.L1114
+	.byte	1,5,19,9
+	.half	.L1116-.L1115
+	.byte	1,5,12,9
+	.half	.L1117-.L1116
+	.byte	3,2,1,5,26,9
+	.half	.L1118-.L1117
+	.byte	1,5,5,9
+	.half	.L1119-.L1118
+	.byte	1,5,28,7,9
+	.half	.L1120-.L1119
+	.byte	3,1,1,5,42,9
+	.half	.L1121-.L1120
+	.byte	1,5,50,9
+	.half	.L1122-.L1121
+	.byte	1,5,56,9
+	.half	.L1123-.L1122
+	.byte	1,5,54,9
+	.half	.L1124-.L1123
+	.byte	1,5,66,9
+	.half	.L1125-.L1124
+	.byte	1,5,61,9
+	.half	.L1126-.L1125
+	.byte	1,5,23,9
+	.half	.L1127-.L1126
+	.byte	1,5,80,9
+	.half	.L1128-.L1127
+	.byte	1,5,26,9
+	.half	.L103-.L1128
+	.byte	3,1,1,5,24,9
+	.half	.L1129-.L103
+	.byte	1,5,12,9
+	.half	.L104-.L1129
+	.byte	3,2,1,5,26,9
+	.half	.L1130-.L104
+	.byte	1,5,5,9
+	.half	.L1131-.L1130
+	.byte	1,5,28,7,9
+	.half	.L1132-.L1131
+	.byte	3,1,1,5,42,9
+	.half	.L1133-.L1132
+	.byte	1,5,50,9
+	.half	.L1134-.L1133
+	.byte	1,5,56,9
+	.half	.L1135-.L1134
+	.byte	1,5,54,9
+	.half	.L1136-.L1135
+	.byte	1,5,66,9
+	.half	.L1137-.L1136
+	.byte	1,5,61,9
+	.half	.L1138-.L1137
+	.byte	1,5,23,9
+	.half	.L1139-.L1138
+	.byte	1,5,80,9
+	.half	.L1140-.L1139
+	.byte	1,5,26,9
+	.half	.L105-.L1140
+	.byte	3,1,1,5,24,9
+	.half	.L1141-.L105
+	.byte	1,5,27,9
+	.half	.L106-.L1141
+	.byte	3,6,1,5,37,9
+	.half	.L1142-.L106
+	.byte	1,5,32,9
+	.half	.L1143-.L1142
+	.byte	1,5,54,9
+	.half	.L1144-.L1143
+	.byte	1,5,8,9
+	.half	.L1145-.L1144
+	.byte	1,5,20,9
+	.half	.L1146-.L1145
+	.byte	1,5,23,9
+	.half	.L1147-.L1146
+	.byte	3,10,1,5,33,9
+	.half	.L1148-.L1147
+	.byte	1,5,28,9
+	.half	.L1149-.L1148
+	.byte	1,5,51,9
+	.half	.L1150-.L1149
+	.byte	1,5,72,9
+	.half	.L1151-.L1150
+	.byte	1,5,67,9
+	.half	.L1152-.L1151
+	.byte	1,5,23,9
+	.half	.L1153-.L1152
+	.byte	3,127,1,5,33,9
+	.half	.L1154-.L1153
+	.byte	1,5,28,9
+	.half	.L1155-.L1154
+	.byte	1,5,50,9
+	.half	.L1156-.L1155
+	.byte	1,5,71,9
+	.half	.L1157-.L1156
+	.byte	1,5,66,9
+	.half	.L1158-.L1157
+	.byte	1,5,83,9
+	.half	.L1159-.L1158
+	.byte	1,5,17,9
+	.half	.L1160-.L1159
+	.byte	1,5,23,9
+	.half	.L1161-.L1160
+	.byte	3,2,1,5,8,9
+	.half	.L1162-.L1161
+	.byte	1,5,17,9
+	.half	.L1163-.L1162
+	.byte	1,5,15,9
+	.half	.L1164-.L1163
+	.byte	3,1,1,5,5,9
+	.half	.L1165-.L1164
+	.byte	1,5,1,9
+	.half	.L107-.L1165
+	.byte	3,1,1,7,9
+	.half	.L246-.L107
+	.byte	0,1,1
+.L1094:
+	.sdecl	'.debug_ranges',debug,cluster('fuzzy_pid_control')
+	.sect	'.debug_ranges'
+.L245:
+	.word	-1,.L171,0,.L246-.L171,0,0
+	.sdecl	'.debug_info',debug,cluster('direct_control')
+	.sect	'.debug_info'
+.L247:
+	.word	300
+	.half	3
+	.word	.L248
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L250,.L249
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'direct_control',0,1,159,4,5
+	.word	.L390
+	.byte	1,1,1
+	.word	.L183,.L491,.L182
+	.byte	4
+	.byte	'zero_value',0,1,159,4,24
+	.word	.L390,.L492
+	.byte	4
+	.byte	'offset_value',0,1,159,4,40
+	.word	.L390,.L493
+	.byte	4
+	.byte	'direct',0,1,159,4,59
+	.word	.L494,.L495
+	.byte	5
+	.word	.L183,.L491
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('direct_control')
+	.sect	'.debug_abbrev'
+.L248:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('direct_control')
+	.sect	'.debug_line'
+.L249:
+	.word	.L1167-.L1166
+.L1166:
+	.half	3
+	.word	.L1169-.L1168
+.L1168:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L1169:
+	.byte	5,5,7,0,5,2
+	.word	.L183
+	.byte	3,159,4,1,5,27,7,9
+	.half	.L1170-.L183
+	.byte	3,1,1,5,9,9
+	.half	.L1171-.L1170
+	.byte	1,5,27,9
+	.half	.L119-.L1171
+	.byte	3,2,1,5,9,9
+	.half	.L1172-.L119
+	.byte	1,5,1,9
+	.half	.L120-.L1172
+	.byte	3,2,1,7,9
+	.half	.L251-.L120
+	.byte	0,1,1
+.L1167:
+	.sdecl	'.debug_ranges',debug,cluster('direct_control')
+	.sect	'.debug_ranges'
+.L250:
+	.word	-1,.L183,0,.L251-.L183,0,0
+	.sdecl	'.debug_info',debug,cluster('pid_motor_pwd_output')
+	.sect	'.debug_info'
+.L252:
+	.word	309
+	.half	3
+	.word	.L253
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L255,.L254
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'pid_motor_pwd_output',0,1,172,4,5
+	.word	.L390
+	.byte	1,1,1
+	.word	.L187,.L496,.L186
+	.byte	4
+	.byte	'real',0,1,172,4,32
+	.word	.L378,.L497
+	.byte	4
+	.byte	'idea',0,1,172,4,44
+	.word	.L378,.L498
+	.byte	4
+	.byte	'direct',0,1,172,4,55
+	.word	.L494,.L499
+	.byte	4
+	.byte	'pid',0,1,172,4,75
+	.word	.L409,.L500
+	.byte	5
+	.word	.L187,.L496
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('pid_motor_pwd_output')
+	.sect	'.debug_abbrev'
+.L253:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('pid_motor_pwd_output')
+	.sect	'.debug_line'
+.L254:
+	.word	.L1174-.L1173
+.L1173:
+	.half	3
+	.word	.L1176-.L1175
+.L1175:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L1176:
+	.byte	5,5,7,0,5,2
+	.word	.L187
+	.byte	3,171,4,1,5,83,9
+	.half	.L839-.L187
+	.byte	3,1,1,5,36,9
+	.half	.L837-.L839
+	.byte	1,5,70,9
+	.half	.L1177-.L837
+	.byte	1,5,89,9
+	.half	.L1178-.L1177
+	.byte	1,5,101,9
+	.half	.L841-.L1178
+	.byte	1,5,21,9
+	.half	.L1179-.L841
+	.byte	3,1,1,5,5,9
+	.half	.L1180-.L1179
+	.byte	3,127,1,5,1,9
+	.half	.L123-.L1180
+	.byte	3,2,1,7,9
+	.half	.L256-.L123
+	.byte	0,1,1
+.L1174:
+	.sdecl	'.debug_ranges',debug,cluster('pid_motor_pwd_output')
+	.sect	'.debug_ranges'
+.L255:
+	.word	-1,.L187,0,.L256-.L187,0,0
+	.sdecl	'.debug_info',debug,cluster('fuzzy_pid_motor_pwd_output')
+	.sect	'.debug_info'
+.L257:
+	.word	315
+	.half	3
+	.word	.L258
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L260,.L259
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'fuzzy_pid_motor_pwd_output',0,1,167,4,5
+	.word	.L390
+	.byte	1,1,1
+	.word	.L185,.L501,.L184
+	.byte	4
+	.byte	'real',0,1,167,4,38
+	.word	.L378,.L502
+	.byte	4
+	.byte	'idea',0,1,167,4,50
+	.word	.L378,.L503
+	.byte	4
+	.byte	'direct',0,1,167,4,61
+	.word	.L494,.L504
+	.byte	4
+	.byte	'pid',0,1,167,4,81
+	.word	.L409,.L505
+	.byte	5
+	.word	.L185,.L501
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('fuzzy_pid_motor_pwd_output')
+	.sect	'.debug_abbrev'
+.L258:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('fuzzy_pid_motor_pwd_output')
+	.sect	'.debug_line'
+.L259:
+	.word	.L1182-.L1181
+.L1181:
+	.half	3
+	.word	.L1184-.L1183
+.L1183:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L1184:
+	.byte	5,5,7,0,5,2
+	.word	.L185
+	.byte	3,166,4,1,5,89,9
+	.half	.L834-.L185
+	.byte	3,1,1,5,36,9
+	.half	.L832-.L834
+	.byte	1,5,76,9
+	.half	.L1185-.L832
+	.byte	1,5,95,9
+	.half	.L1186-.L1185
+	.byte	1,5,21,9
+	.half	.L836-.L1186
+	.byte	3,1,1,5,44,9
+	.half	.L1187-.L836
+	.byte	1,5,5,9
+	.half	.L1188-.L1187
+	.byte	3,127,1,5,1,9
+	.half	.L122-.L1188
+	.byte	3,2,1,7,9
+	.half	.L261-.L122
+	.byte	0,1,1
+.L1182:
+	.sdecl	'.debug_ranges',debug,cluster('fuzzy_pid_motor_pwd_output')
+	.sect	'.debug_ranges'
+.L260:
+	.word	-1,.L185,0,.L261-.L185,0,0
+	.sdecl	'.debug_info',debug,cluster('delete_pid')
+	.sect	'.debug_info'
+.L262:
+	.word	239
+	.half	3
+	.word	.L263
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L265,.L264
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'delete_pid',0,1,254,3,6,1,1,1
+	.word	.L175,.L506,.L174
+	.byte	4
+	.byte	'pid',0,1,254,3,29
+	.word	.L409,.L507
+	.byte	5
+	.word	.L175,.L506
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('delete_pid')
+	.sect	'.debug_abbrev'
+.L263:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('delete_pid')
+	.sect	'.debug_line'
+.L264:
+	.word	.L1190-.L1189
+.L1189:
+	.half	3
+	.word	.L1192-.L1191
+.L1191:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L1192:
+	.byte	5,6,7,0,5,2
+	.word	.L175
+	.byte	3,253,3,1,5,12,9
+	.half	.L803-.L175
+	.byte	3,1,1,5,5,9
+	.half	.L1193-.L803
+	.byte	1,5,25,7,9
+	.half	.L1194-.L1193
+	.byte	3,1,1,5,10,9
+	.half	.L110-.L1194
+	.byte	3,2,1,5,1,9
+	.half	.L805-.L110
+	.byte	3,1,1,7,9
+	.half	.L266-.L805
+	.byte	0,1,1
+.L1190:
+	.sdecl	'.debug_ranges',debug,cluster('delete_pid')
+	.sect	'.debug_ranges'
+.L265:
+	.word	-1,.L175,0,.L266-.L175,0,0
+	.sdecl	'.debug_info',debug,cluster('delete_pid_vector')
+	.sect	'.debug_info'
+.L267:
+	.word	298
+	.half	3
+	.word	.L268
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L270,.L269
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'delete_pid_vector',0,1,133,4,6,1,1,1
+	.word	.L177,.L508,.L176
+	.byte	4
+	.byte	'pid_vector',0,1,133,4,37
+	.word	.L457,.L509
+	.byte	4
+	.byte	'count',0,1,133,4,62
+	.word	.L360,.L510
+	.byte	5
+	.word	.L177,.L508
+	.byte	5
+	.word	.L511,.L512
+	.byte	6
+	.byte	'i',0,1,134,4,23
+	.word	.L360,.L513
+	.byte	0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('delete_pid_vector')
+	.sect	'.debug_abbrev'
+.L268:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
+	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('delete_pid_vector')
+	.sect	'.debug_line'
+.L269:
+	.word	.L1196-.L1195
+.L1195:
+	.half	3
+	.word	.L1198-.L1197
+.L1197:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L1198:
+	.byte	5,6,7,0,5,2
+	.word	.L177
+	.byte	3,132,4,1,5,25,9
+	.half	.L511-.L177
+	.byte	3,1,1,5,39,9
+	.half	.L807-.L511
+	.byte	1,5,30,9
+	.half	.L112-.L807
+	.byte	3,1,1,5,41,9
+	.half	.L1199-.L112
+	.byte	3,127,1,5,39,9
+	.half	.L111-.L1199
+	.byte	1,5,10,7,9
+	.half	.L512-.L111
+	.byte	3,3,1,5,1,9
+	.half	.L809-.L512
+	.byte	3,1,1,7,9
+	.half	.L271-.L809
+	.byte	0,1,1
+.L1196:
+	.sdecl	'.debug_ranges',debug,cluster('delete_pid_vector')
+	.sect	'.debug_ranges'
+.L270:
+	.word	-1,.L177,0,.L271-.L177,0,0
+	.sdecl	'.debug_info',debug,cluster('delete_fuzzy')
+	.sect	'.debug_info'
+.L272:
+	.word	248
+	.half	3
+	.word	.L273
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L275,.L274
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'delete_fuzzy',0,1,59,6,1,1,1
+	.word	.L127,.L514,.L126
+	.byte	4
+	.byte	'fuzzy_struct',0,1,59,33
+	.word	.L358,.L515
+	.byte	5
+	.word	.L127,.L514
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('delete_fuzzy')
+	.sect	'.debug_abbrev'
+.L273:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('delete_fuzzy')
+	.sect	'.debug_line'
+.L274:
+	.word	.L1201-.L1200
+.L1200:
+	.half	3
+	.word	.L1203-.L1202
+.L1202:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L1203:
+	.byte	5,6,7,0,5,2
+	.word	.L127
+	.byte	3,58,1,5,22,9
+	.half	.L612-.L127
+	.byte	3,1,1,9
+	.half	.L1204-.L612
+	.byte	3,1,1,5,10,9
+	.half	.L1205-.L1204
+	.byte	3,1,1,5,1,9
+	.half	.L614-.L1205
+	.byte	3,1,1,7,9
+	.half	.L276-.L614
+	.byte	0,1,1
+.L1201:
+	.sdecl	'.debug_ranges',debug,cluster('delete_fuzzy')
+	.sect	'.debug_ranges'
+.L275:
+	.word	-1,.L127,0,.L276-.L127,0,0
+	.sdecl	'.debug_info',debug,cluster('gaussmf')
+	.sect	'.debug_info'
+.L277:
+	.word	268
+	.half	3
+	.word	.L278
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L280,.L279
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'gaussmf',0,1,97,7
+	.word	.L378
+	.byte	1,1,1
+	.word	.L131,.L516,.L130
+	.byte	4
+	.byte	'x',0,1,97,21
+	.word	.L378,.L517
+	.byte	4
+	.byte	'sigma',0,1,97,30
+	.word	.L378,.L518
+	.byte	4
+	.byte	'c',0,1,97,43
+	.word	.L378,.L519
+	.byte	5
+	.word	.L131,.L516
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('gaussmf')
+	.sect	'.debug_abbrev'
+.L278:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('gaussmf')
+	.sect	'.debug_line'
+.L279:
+	.word	.L1207-.L1206
+.L1206:
+	.half	3
+	.word	.L1209-.L1208
+.L1208:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L1209:
+	.byte	5,18,7,0,5,2
+	.word	.L131
+	.byte	3,225,0,1,5,17,9
+	.half	.L617-.L131
+	.byte	1,5,5,9
+	.half	.L1210-.L617
+	.byte	1,5,1,9
+	.half	.L7-.L1210
+	.byte	3,1,1,7,9
+	.half	.L281-.L7
+	.byte	0,1,1
+.L1207:
+	.sdecl	'.debug_ranges',debug,cluster('gaussmf')
+	.sect	'.debug_ranges'
+.L280:
+	.word	-1,.L131,0,.L281-.L131,0,0
+	.sdecl	'.debug_info',debug,cluster('gbellmf')
+	.sect	'.debug_info'
+.L282:
+	.word	278
+	.half	3
+	.word	.L283
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L285,.L284
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'gbellmf',0,1,102,7
+	.word	.L378
+	.byte	1,1,1
+	.word	.L133,.L520,.L132
+	.byte	4
+	.byte	'x',0,1,102,21
+	.word	.L378,.L521
+	.byte	4
+	.byte	'a',0,1,102,30
+	.word	.L378,.L522
+	.byte	4
+	.byte	'b',0,1,102,39
+	.word	.L378,.L523
+	.byte	4
+	.byte	'c',0,1,102,48
+	.word	.L378,.L524
+	.byte	5
+	.word	.L133,.L520
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('gbellmf')
+	.sect	'.debug_abbrev'
+.L283:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('gbellmf')
+	.sect	'.debug_line'
+.L284:
+	.word	.L1212-.L1211
+.L1211:
+	.half	3
+	.word	.L1214-.L1213
+.L1213:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L1214:
+	.byte	5,12,7,0,5,2
+	.word	.L133
+	.byte	3,230,0,1,5,5,9
+	.half	.L1215-.L133
+	.byte	1,5,1,9
+	.half	.L8-.L1215
+	.byte	3,1,1,7,9
+	.half	.L286-.L8
+	.byte	0,1,1
+.L1212:
+	.sdecl	'.debug_ranges',debug,cluster('gbellmf')
+	.sect	'.debug_ranges'
+.L285:
+	.word	-1,.L133,0,.L286-.L133,0,0
+	.sdecl	'.debug_info',debug,cluster('sigmf')
+	.sect	'.debug_info'
+.L287:
+	.word	262
+	.half	3
+	.word	.L288
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L290,.L289
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'sigmf',0,1,107,7
+	.word	.L378
+	.byte	1,1,1
+	.word	.L135,.L525,.L134
+	.byte	4
+	.byte	'x',0,1,107,19
+	.word	.L378,.L526
+	.byte	4
+	.byte	'a',0,1,107,28
+	.word	.L378,.L527
+	.byte	4
+	.byte	'c',0,1,107,37
+	.word	.L378,.L528
+	.byte	5
+	.word	.L135,.L525
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('sigmf')
+	.sect	'.debug_abbrev'
+.L288:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('sigmf')
+	.sect	'.debug_line'
+.L289:
+	.word	.L1217-.L1216
+.L1216:
+	.half	3
+	.word	.L1219-.L1218
+.L1218:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L1219:
+	.byte	5,12,7,0,5,2
+	.word	.L135
+	.byte	3,235,0,1,5,5,9
+	.half	.L1220-.L135
+	.byte	1,5,1,9
+	.half	.L9-.L1220
+	.byte	3,1,1,7,9
+	.half	.L291-.L9
+	.byte	0,1,1
+.L1217:
+	.sdecl	'.debug_ranges',debug,cluster('sigmf')
+	.sect	'.debug_ranges'
+.L290:
+	.word	-1,.L135,0,.L291-.L135,0,0
+	.sdecl	'.debug_info',debug,cluster('trapmf')
+	.sect	'.debug_info'
+.L292:
+	.word	291
+	.half	3
+	.word	.L293
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L295,.L294
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'trapmf',0,1,112,7
+	.word	.L378
+	.byte	1,1,1
+	.word	.L137,.L529,.L136
+	.byte	4
+	.byte	'x',0,1,112,20
+	.word	.L378,.L530
+	.byte	4
+	.byte	'a',0,1,112,29
+	.word	.L378,.L531
+	.byte	4
+	.byte	'b',0,1,112,38
+	.word	.L378,.L532
+	.byte	4
+	.byte	'c',0,1,112,47
+	.word	.L378,.L533
+	.byte	4
+	.byte	'd',0,1,112,56
+	.word	.L378,.L534
+	.byte	5
+	.word	.L137,.L529
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('trapmf')
+	.sect	'.debug_abbrev'
+.L293:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('trapmf')
+	.sect	'.debug_line'
+.L294:
+	.word	.L1222-.L1221
+.L1221:
+	.half	3
+	.word	.L1224-.L1223
+.L1223:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L1224:
+	.byte	5,7,7,0,5,2
+	.word	.L137
+	.byte	3,239,0,1,5,11,9
+	.half	.L625-.L137
+	.byte	3,1,1,5,9,9
+	.half	.L1225-.L625
+	.byte	1,5,21,7,9
+	.half	.L1226-.L1225
+	.byte	1,5,19,9
+	.half	.L1227-.L1226
+	.byte	3,1,1,5,29,9
+	.half	.L1228-.L1227
+	.byte	1,5,24,9
+	.half	.L626-.L1228
+	.byte	1,5,9,9
+	.half	.L1229-.L626
+	.byte	1,5,16,9
+	.half	.L10-.L1229
+	.byte	3,1,1,5,14,9
+	.half	.L1230-.L10
+	.byte	1,5,26,7,9
+	.half	.L1231-.L1230
+	.byte	1,5,16,9
+	.half	.L1232-.L1231
+	.byte	3,1,1,5,9,9
+	.half	.L1233-.L1232
+	.byte	1,5,16,9
+	.half	.L13-.L1233
+	.byte	3,1,1,5,14,9
+	.half	.L1234-.L13
+	.byte	1,5,26,7,9
+	.half	.L1235-.L1234
+	.byte	1,5,19,9
+	.half	.L1236-.L1235
+	.byte	3,1,1,5,29,9
+	.half	.L1237-.L1236
+	.byte	1,5,24,9
+	.half	.L627-.L1237
+	.byte	1,5,9,9
+	.half	.L1238-.L627
+	.byte	1,5,17,9
+	.half	.L16-.L1238
+	.byte	3,1,1,5,10,9
+	.half	.L1239-.L16
+	.byte	1,5,1,9
+	.half	.L12-.L1239
+	.byte	3,1,1,7,9
+	.half	.L296-.L12
+	.byte	0,1,1
+.L1222:
+	.sdecl	'.debug_ranges',debug,cluster('trapmf')
+	.sect	'.debug_ranges'
+.L295:
+	.word	-1,.L137,0,.L296-.L137,0,0
+	.sdecl	'.debug_info',debug,cluster('trimf')
+	.sect	'.debug_info'
+.L297:
+	.word	276
+	.half	3
+	.word	.L298
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L300,.L299
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'trimf',0,1,123,7
+	.word	.L378
+	.byte	1,1,1
+	.word	.L139,.L535,.L138
+	.byte	4
+	.byte	'x',0,1,123,19
+	.word	.L378,.L536
+	.byte	4
+	.byte	'a',0,1,123,28
+	.word	.L378,.L537
+	.byte	4
+	.byte	'b',0,1,123,37
+	.word	.L378,.L538
+	.byte	4
+	.byte	'c',0,1,123,46
+	.word	.L378,.L539
+	.byte	5
+	.word	.L139,.L535
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('trimf')
+	.sect	'.debug_abbrev'
+.L298:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('trimf')
+	.sect	'.debug_line'
+.L299:
+	.word	.L1241-.L1240
+.L1240:
+	.half	3
+	.word	.L1243-.L1242
+.L1242:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L1243:
+	.byte	5,7,7,0,5,2
+	.word	.L139
+	.byte	3,250,0,1,5,31,9
+	.half	.L628-.L139
+	.byte	3,1,1,5,28,9
+	.half	.L1244-.L628
+	.byte	1,5,5,9
+	.half	.L629-.L1244
+	.byte	1,5,1,9
+	.half	.L20-.L629
+	.byte	3,1,1,7,9
+	.half	.L301-.L20
+	.byte	0,1,1
+.L1241:
+	.sdecl	'.debug_ranges',debug,cluster('trimf')
+	.sect	'.debug_ranges'
+.L300:
+	.word	-1,.L139,0,.L301-.L139,0,0
+	.sdecl	'.debug_info',debug,cluster('zmf')
+	.sect	'.debug_info'
+.L302:
+	.word	264
+	.half	3
+	.word	.L303
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L305,.L304
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'zmf',0,1,128,1,7
+	.word	.L378
+	.byte	1,1,1
+	.word	.L141,.L540,.L140
+	.byte	4
+	.byte	'x',0,1,128,1,17
+	.word	.L378,.L541
+	.byte	4
+	.byte	'a',0,1,128,1,26
+	.word	.L378,.L542
+	.byte	4
+	.byte	'b',0,1,128,1,35
+	.word	.L378,.L543
+	.byte	5
+	.word	.L141,.L540
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('zmf')
+	.sect	'.debug_abbrev'
+.L303:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('zmf')
+	.sect	'.debug_line'
+.L304:
+	.word	.L1246-.L1245
+.L1245:
+	.half	3
+	.word	.L1248-.L1247
+.L1247:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L1248:
+	.byte	5,11,7,0,5,2
+	.word	.L141
+	.byte	3,128,1,1,5,5,9
+	.half	.L1249-.L141
+	.byte	1,5,16,7,9
+	.half	.L1250-.L1249
+	.byte	3,1,1,5,9,9
+	.half	.L1251-.L1250
+	.byte	1,5,16,9
+	.half	.L21-.L1251
+	.byte	3,1,1,5,14,9
+	.half	.L1252-.L21
+	.byte	1,5,32,7,9
+	.half	.L1253-.L1252
+	.byte	1,5,39,9
+	.half	.L1254-.L1253
+	.byte	1,5,37,9
+	.half	.L1255-.L1254
+	.byte	1,5,26,9
+	.half	.L1256-.L1255
+	.byte	1,5,16,9
+	.half	.L1257-.L1256
+	.byte	3,1,1,5,30,9
+	.half	.L1258-.L1257
+	.byte	1,5,23,9
+	.half	.L632-.L1258
+	.byte	1,5,21,9
+	.half	.L1259-.L632
+	.byte	1,5,9,9
+	.half	.L1260-.L1259
+	.byte	1,5,22,9
+	.half	.L23-.L1260
+	.byte	3,1,1,5,29,9
+	.half	.L1261-.L23
+	.byte	1,5,27,9
+	.half	.L1262-.L1261
+	.byte	1,5,16,9
+	.half	.L1263-.L1262
+	.byte	1,5,14,9
+	.half	.L1264-.L1263
+	.byte	1,5,39,7,9
+	.half	.L1265-.L1264
+	.byte	1,5,23,9
+	.half	.L1266-.L1265
+	.byte	3,1,1,5,16,9
+	.half	.L635-.L1266
+	.byte	1,5,21,9
+	.half	.L1267-.L635
+	.byte	1,5,9,9
+	.half	.L1268-.L1267
+	.byte	1,5,17,9
+	.half	.L26-.L1268
+	.byte	3,1,1,5,10,9
+	.half	.L1269-.L26
+	.byte	1,5,1,9
+	.half	.L22-.L1269
+	.byte	3,1,1,7,9
+	.half	.L306-.L22
+	.byte	0,1,1
+.L1246:
+	.sdecl	'.debug_ranges',debug,cluster('zmf')
+	.sect	'.debug_ranges'
+.L305:
+	.word	-1,.L141,0,.L306-.L141,0,0
+	.sdecl	'.debug_info',debug,cluster('mf')
+	.sect	'.debug_info'
+.L307:
+	.word	274
+	.half	3
+	.word	.L308
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L310,.L309
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'mf',0,1,139,1,7
+	.word	.L378
+	.byte	1,1,1
+	.word	.L143,.L544,.L142
+	.byte	4
+	.byte	'x',0,1,139,1,16
+	.word	.L378,.L545
+	.byte	4
+	.byte	'mf_type',0,1,139,1,32
+	.word	.L360,.L546
+	.byte	4
+	.byte	'params',0,1,139,1,46
+	.word	.L369,.L547
+	.byte	5
+	.word	.L143,.L544
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('mf')
+	.sect	'.debug_abbrev'
+.L308:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('mf')
+	.sect	'.debug_line'
+.L309:
+	.word	.L1271-.L1270
+.L1270:
+	.half	3
+	.word	.L1273-.L1272
+.L1272:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L1273:
+	.byte	5,7,7,0,5,2
+	.word	.L143
+	.byte	3,138,1,1,5,14,9
+	.half	.L637-.L143
+	.byte	3,2,1,9
+	.half	.L1274-.L637
+	.byte	3,2,1,9
+	.half	.L1275-.L1274
+	.byte	3,2,1,9
+	.half	.L1276-.L1275
+	.byte	3,2,1,9
+	.half	.L1277-.L1276
+	.byte	3,2,1,5,51,9
+	.half	.L30-.L1277
+	.byte	3,121,1,5,38,9
+	.half	.L1278-.L30
+	.byte	1,5,69,9
+	.half	.L638-.L1278
+	.byte	1,5,56,9
+	.half	.L1279-.L638
+	.byte	1,5,13,9
+	.half	.L639-.L1279
+	.byte	1,5,51,9
+	.half	.L31-.L639
+	.byte	3,2,1,5,38,9
+	.half	.L1280-.L31
+	.byte	1,5,69,9
+	.half	.L640-.L1280
+	.byte	1,5,56,9
+	.half	.L1281-.L640
+	.byte	1,5,87,9
+	.half	.L1282-.L1281
+	.byte	1,5,74,9
+	.half	.L1283-.L1282
+	.byte	1,5,13,9
+	.half	.L641-.L1283
+	.byte	1,5,49,9
+	.half	.L32-.L641
+	.byte	3,2,1,5,36,9
+	.half	.L1284-.L32
+	.byte	1,5,67,9
+	.half	.L642-.L1284
+	.byte	1,5,54,9
+	.half	.L1285-.L642
+	.byte	1,5,13,9
+	.half	.L643-.L1285
+	.byte	1,5,104,9
+	.half	.L33-.L643
+	.byte	3,2,1,5,91,9
+	.half	.L1286-.L33
+	.byte	1,5,50,9
+	.half	.L1287-.L1286
+	.byte	1,5,37,9
+	.half	.L1288-.L1287
+	.byte	1,5,68,9
+	.half	.L644-.L1288
+	.byte	1,5,55,9
+	.half	.L1289-.L644
+	.byte	1,5,86,9
+	.half	.L1290-.L1289
+	.byte	1,5,73,9
+	.half	.L1291-.L1290
+	.byte	1,5,13,9
+	.half	.L645-.L1291
+	.byte	1,5,47,9
+	.half	.L34-.L645
+	.byte	3,2,1,5,34,9
+	.half	.L1292-.L34
+	.byte	1,5,65,9
+	.half	.L646-.L1292
+	.byte	1,5,52,9
+	.half	.L1293-.L646
+	.byte	1,5,13,9
+	.half	.L647-.L1293
+	.byte	1,5,49,9
+	.half	.L35-.L647
+	.byte	3,2,1,5,36,9
+	.half	.L1294-.L35
+	.byte	1,5,67,9
+	.half	.L648-.L1294
+	.byte	1,5,54,9
+	.half	.L1295-.L648
+	.byte	1,5,85,9
+	.half	.L1296-.L1295
+	.byte	1,5,72,9
+	.half	.L1297-.L1296
+	.byte	1,5,13,9
+	.half	.L649-.L1297
+	.byte	1,5,1,9
+	.half	.L36-.L649
+	.byte	3,2,1,7,9
+	.half	.L311-.L36
+	.byte	0,1,1
+.L1271:
+	.sdecl	'.debug_ranges',debug,cluster('mf')
+	.sect	'.debug_ranges'
+.L310:
+	.word	-1,.L143,0,.L311-.L143,0,0
+	.sdecl	'.debug_info',debug,cluster('or')
+	.sect	'.debug_info'
+.L312:
+	.word	266
+	.half	3
+	.word	.L313
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L315,.L314
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'or',0,1,157,1,7
+	.word	.L378
+	.byte	1,1,1
+	.word	.L145,.L548,.L144
+	.byte	4
+	.byte	'a',0,1,157,1,16
+	.word	.L378,.L549
+	.byte	4
+	.byte	'b',0,1,157,1,25
+	.word	.L378,.L550
+	.byte	4
+	.byte	'type',0,1,157,1,41
+	.word	.L360,.L551
+	.byte	5
+	.word	.L145,.L548
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('or')
+	.sect	'.debug_abbrev'
+.L313:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('or')
+	.sect	'.debug_line'
+.L314:
+	.word	.L1299-.L1298
+.L1298:
+	.half	3
+	.word	.L1301-.L1300
+.L1300:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L1301:
+	.byte	5,5,7,0,5,2
+	.word	.L145
+	.byte	3,157,1,1,5,18,7,9
+	.half	.L1302-.L145
+	.byte	3,1,1,5,22,9
+	.half	.L1303-.L1302
+	.byte	1,5,9,9
+	.half	.L1304-.L1303
+	.byte	1,5,12,9
+	.half	.L42-.L1304
+	.byte	3,1,1,5,22,7,9
+	.half	.L1305-.L42
+	.byte	3,1,1,5,27,9
+	.half	.L1306-.L1305
+	.byte	1,5,9,9
+	.half	.L652-.L1306
+	.byte	1,5,25,9
+	.half	.L44-.L652
+	.byte	3,2,1,5,9,9
+	.half	.L653-.L44
+	.byte	1,5,1,9
+	.half	.L43-.L653
+	.byte	3,2,1,7,9
+	.half	.L316-.L43
+	.byte	0,1,1
+.L1299:
+	.sdecl	'.debug_ranges',debug,cluster('or')
+	.sect	'.debug_ranges'
+.L315:
+	.word	-1,.L145,0,.L316-.L145,0,0
+	.sdecl	'.debug_info',debug,cluster('and')
+	.sect	'.debug_info'
+.L317:
+	.word	267
+	.half	3
+	.word	.L318
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L320,.L319
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'and',0,1,168,1,7
+	.word	.L378
+	.byte	1,1,1
+	.word	.L147,.L552,.L146
+	.byte	4
+	.byte	'a',0,1,168,1,17
+	.word	.L378,.L553
+	.byte	4
+	.byte	'b',0,1,168,1,26
+	.word	.L378,.L554
+	.byte	4
+	.byte	'type',0,1,168,1,42
+	.word	.L360,.L555
+	.byte	5
+	.word	.L147,.L552
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('and')
+	.sect	'.debug_abbrev'
+.L318:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('and')
+	.sect	'.debug_line'
+.L319:
+	.word	.L1308-.L1307
+.L1307:
+	.half	3
+	.word	.L1310-.L1309
+.L1309:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L1310:
+	.byte	5,5,7,0,5,2
+	.word	.L147
+	.byte	3,168,1,1,5,18,7,9
+	.half	.L1311-.L147
+	.byte	3,1,1,5,9,9
+	.half	.L1312-.L1311
+	.byte	1,5,12,9
+	.half	.L47-.L1312
+	.byte	3,1,1,5,22,7,9
+	.half	.L1313-.L47
+	.byte	3,1,1,5,27,9
+	.half	.L1314-.L1313
+	.byte	1,5,33,9
+	.half	.L1315-.L1314
+	.byte	1,5,31,9
+	.half	.L1316-.L1315
+	.byte	1,5,9,9
+	.half	.L656-.L1316
+	.byte	1,5,25,9
+	.half	.L49-.L656
+	.byte	3,2,1,5,9,9
+	.half	.L657-.L49
+	.byte	1,5,1,9
+	.half	.L48-.L657
+	.byte	3,2,1,7,9
+	.half	.L321-.L48
+	.byte	0,1,1
+.L1308:
+	.sdecl	'.debug_ranges',debug,cluster('and')
+	.sect	'.debug_ranges'
+.L320:
+	.word	-1,.L147,0,.L321-.L147,0,0
+	.sdecl	'.debug_info',debug,cluster('equilibrium')
+	.sect	'.debug_info'
+.L322:
+	.word	277
+	.half	3
+	.word	.L323
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L325,.L324
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'equilibrium',0,1,179,1,7
+	.word	.L378
+	.byte	1,1,1
+	.word	.L149,.L556,.L148
+	.byte	4
+	.byte	'a',0,1,179,1,25
+	.word	.L378,.L557
+	.byte	4
+	.byte	'b',0,1,179,1,34
+	.word	.L378,.L558
+	.byte	4
+	.byte	'params',0,1,179,1,43
+	.word	.L378,.L559
+	.byte	5
+	.word	.L149,.L556
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('equilibrium')
+	.sect	'.debug_abbrev'
+.L323:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('equilibrium')
+	.sect	'.debug_line'
+.L324:
+	.word	.L1318-.L1317
+.L1317:
+	.half	3
+	.word	.L1320-.L1319
+.L1319:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L1320:
+	.byte	5,7,7,0,5,2
+	.word	.L149
+	.byte	3,178,1,1,5,12,9
+	.half	.L663-.L149
+	.byte	3,1,1,5,36,9
+	.half	.L660-.L663
+	.byte	1,5,38,9
+	.half	.L1321-.L660
+	.byte	1,5,36,9
+	.half	.L669-.L1321
+	.byte	1,5,5,9
+	.half	.L1322-.L669
+	.byte	1,5,1,9
+	.half	.L52-.L1322
+	.byte	3,1,1,7,9
+	.half	.L326-.L52
+	.byte	0,1,1
+.L1318:
+	.sdecl	'.debug_ranges',debug,cluster('equilibrium')
+	.sect	'.debug_ranges'
+.L325:
+	.word	-1,.L149,0,.L326-.L149,0,0
+	.sdecl	'.debug_info',debug,cluster('fo')
+	.sect	'.debug_info'
+.L327:
+	.word	266
+	.half	3
+	.word	.L328
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L330,.L329
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'fo',0,1,184,1,7
+	.word	.L378
+	.byte	1,1,1
+	.word	.L151,.L560,.L150
+	.byte	4
+	.byte	'a',0,1,184,1,16
+	.word	.L378,.L561
+	.byte	4
+	.byte	'b',0,1,184,1,25
+	.word	.L378,.L562
+	.byte	4
+	.byte	'type',0,1,184,1,41
+	.word	.L360,.L563
+	.byte	5
+	.word	.L151,.L560
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('fo')
+	.sect	'.debug_abbrev'
+.L328:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('fo')
+	.sect	'.debug_line'
+.L329:
+	.word	.L1324-.L1323
+.L1323:
+	.half	3
+	.word	.L1326-.L1325
+.L1325:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L1326:
+	.byte	5,5,7,0,5,2
+	.word	.L151
+	.byte	3,184,1,1,5,26,7,9
+	.half	.L1327-.L151
+	.byte	3,1,1,5,9,9
+	.half	.L670-.L1327
+	.byte	1,5,12,9
+	.half	.L53-.L670
+	.byte	3,1,1,5,30,7,9
+	.half	.L1328-.L53
+	.byte	3,1,1,5,9,9
+	.half	.L671-.L1328
+	.byte	1,5,34,9
+	.half	.L55-.L671
+	.byte	3,2,1,5,9,9
+	.half	.L673-.L55
+	.byte	1,5,1,9
+	.half	.L54-.L673
+	.byte	3,2,1,7,9
+	.half	.L331-.L54
+	.byte	0,1,1
+.L1324:
+	.sdecl	'.debug_ranges',debug,cluster('fo')
+	.sect	'.debug_ranges'
+.L330:
+	.word	-1,.L151,0,.L331-.L151,0,0
+	.sdecl	'.debug_info',debug,cluster('moc')
+	.sect	'.debug_info'
+.L332:
+	.word	545
+	.half	3
+	.word	.L333
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L335,.L334
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'moc',0,1,195,1,6,1,1,1
+	.word	.L153,.L564,.L152
+	.byte	4
+	.byte	'joint_membership',0,1,195,1,23
+	.word	.L565,.L566
+	.byte	4
+	.byte	'index',0,1,195,1,61
+	.word	.L567,.L568
+	.byte	4
+	.byte	'count',0,1,195,1,88
+	.word	.L567,.L569
+	.byte	4
+	.byte	'fuzzy_struct',0,1,195,1,109
+	.word	.L358,.L570
+	.byte	5
+	.word	.L153,.L564
+	.byte	6
+	.byte	'denominator_count',0,1,197,1,11
+	.word	.L378,.L571
+	.byte	6
+	.byte	'numerator_count',0,1,198,1,11
+	.word	.L402,.L572
+	.byte	5
+	.word	.L573,.L574
+	.byte	6
+	.byte	'l',0,1,199,1,23
+	.word	.L360,.L575
+	.byte	0,5
+	.word	.L574,.L576
+	.byte	6
+	.byte	'i',0,1,203,1,14
+	.word	.L390,.L577
+	.byte	5
+	.word	.L61,.L578
+	.byte	6
+	.byte	'j',0,1,204,1,18
+	.word	.L390,.L579
+	.byte	0,0,5
+	.word	.L576,.L580
+	.byte	6
+	.byte	'k',0,1,209,1,23
+	.word	.L360,.L581
+	.byte	5
+	.word	.L65,.L582
+	.byte	6
+	.byte	'i',0,1,210,1,27
+	.word	.L360,.L583
+	.byte	5
+	.word	.L67,.L584
+	.byte	6
+	.byte	'j',0,1,211,1,31
+	.word	.L360,.L585
+	.byte	0,0,0,5
+	.word	.L580,.L586
+	.byte	6
+	.byte	'l',0,1,222,1,23
+	.word	.L360,.L587
+	.byte	0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('moc')
+	.sect	'.debug_abbrev'
+.L333:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
+	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('moc')
+	.sect	'.debug_line'
+.L334:
+	.word	.L1330-.L1329
+.L1329:
+	.half	3
+	.word	.L1332-.L1331
+.L1331:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L1332:
+	.byte	5,6,7,0,5,2
+	.word	.L153
+	.byte	3,194,1,1,5,29,9
+	.half	.L679-.L153
+	.byte	3,2,1,5,39,9
+	.half	.L680-.L679
+	.byte	3,1,1,5,51,9
+	.half	.L1333-.L680
+	.byte	1,5,25,9
+	.half	.L573-.L1333
+	.byte	3,1,1,5,58,9
+	.half	.L682-.L573
+	.byte	1,5,24,9
+	.half	.L59-.L682
+	.byte	3,1,1,5,30,9
+	.half	.L1334-.L59
+	.byte	1,5,28,9
+	.half	.L1335-.L1334
+	.byte	1,5,60,9
+	.half	.L1336-.L1335
+	.byte	3,127,1,5,46,9
+	.half	.L58-.L1336
+	.byte	1,5,58,9
+	.half	.L1337-.L58
+	.byte	1,5,16,7,9
+	.half	.L574-.L1337
+	.byte	3,4,1,5,33,9
+	.half	.L683-.L574
+	.byte	1,5,20,9
+	.half	.L61-.L683
+	.byte	3,1,1,5,37,9
+	.half	.L684-.L61
+	.byte	1,5,60,9
+	.half	.L63-.L684
+	.byte	3,1,1,5,64,9
+	.half	.L1338-.L63
+	.byte	1,5,50,9
+	.half	.L1339-.L1338
+	.byte	1,5,31,9
+	.half	.L1340-.L1339
+	.byte	1,5,39,9
+	.half	.L1341-.L1340
+	.byte	3,127,1,5,34,9
+	.half	.L62-.L1341
+	.byte	1,5,37,9
+	.half	.L1342-.L62
+	.byte	1,5,35,7,9
+	.half	.L578-.L1342
+	.byte	3,127,1,5,30,9
+	.half	.L60-.L578
+	.byte	1,5,33,9
+	.half	.L1343-.L60
+	.byte	1,5,25,7,9
+	.half	.L576-.L1343
+	.byte	3,6,1,5,58,9
+	.half	.L685-.L576
+	.byte	1,5,29,9
+	.half	.L65-.L685
+	.byte	3,1,1,5,46,9
+	.half	.L686-.L65
+	.byte	1,5,33,9
+	.half	.L67-.L686
+	.byte	3,1,1,5,50,9
+	.half	.L687-.L67
+	.byte	1,5,32,9
+	.half	.L69-.L687
+	.byte	3,1,1,5,65,9
+	.half	.L1344-.L69
+	.byte	1,5,69,9
+	.half	.L1345-.L1344
+	.byte	1,5,55,9
+	.half	.L1346-.L1345
+	.byte	1,5,65,9
+	.half	.L1347-.L1346
+	.byte	3,1,1,5,78,9
+	.half	.L1348-.L1347
+	.byte	1,5,98,9
+	.half	.L1349-.L1348
+	.byte	1,5,104,9
+	.half	.L1350-.L1349
+	.byte	1,5,91,9
+	.half	.L1351-.L1350
+	.byte	1,5,74,9
+	.half	.L1352-.L1351
+	.byte	3,1,1,5,78,9
+	.half	.L1353-.L1352
+	.byte	1,5,68,9
+	.half	.L1354-.L1353
+	.byte	1,5,115,9
+	.half	.L1355-.L1354
+	.byte	3,127,1,5,62,9
+	.half	.L1356-.L1355
+	.byte	1,5,51,9
+	.half	.L1357-.L1356
+	.byte	1,5,62,9
+	.half	.L1358-.L1357
+	.byte	1,5,32,9
+	.half	.L1359-.L1358
+	.byte	3,127,1,5,36,9
+	.half	.L1360-.L1359
+	.byte	1,5,52,9
+	.half	.L1361-.L1360
+	.byte	3,127,1,5,47,9
+	.half	.L68-.L1361
+	.byte	1,5,50,9
+	.half	.L1362-.L68
+	.byte	1,5,48,7,9
+	.half	.L584-.L1362
+	.byte	3,127,1,5,43,9
+	.half	.L66-.L584
+	.byte	1,5,46,9
+	.half	.L1363-.L66
+	.byte	1,5,60,7,9
+	.half	.L582-.L1363
+	.byte	3,127,1,5,46,9
+	.half	.L64-.L582
+	.byte	1,5,58,9
+	.half	.L1364-.L64
+	.byte	1,5,25,7,9
+	.half	.L580-.L1364
+	.byte	3,13,1,5,58,9
+	.half	.L688-.L580
+	.byte	1,5,29,9
+	.half	.L71-.L688
+	.byte	3,1,1,5,21,9
+	.half	.L1365-.L71
+	.byte	1,5,29,9
+	.half	.L1366-.L1365
+	.byte	1,5,50,9
+	.half	.L1367-.L1366
+	.byte	1,5,54,9
+	.half	.L1368-.L1367
+	.byte	1,5,33,9
+	.half	.L1369-.L1368
+	.byte	1,5,60,9
+	.half	.L1370-.L1369
+	.byte	3,127,1,5,46,9
+	.half	.L70-.L1370
+	.byte	1,5,58,9
+	.half	.L1371-.L70
+	.byte	1,5,1,7,9
+	.half	.L586-.L1371
+	.byte	3,6,1,9
+	.half	.L336-.L586
+	.byte	0,1,1
+.L1330:
+	.sdecl	'.debug_ranges',debug,cluster('moc')
+	.sect	'.debug_ranges'
+.L335:
+	.word	-1,.L153,0,.L336-.L153,0,0
+	.sdecl	'.debug_info',debug,cluster('df')
+	.sect	'.debug_info'
+.L337:
+	.word	330
+	.half	3
+	.word	.L338
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L340,.L339
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'df',0,1,231,1,6,1,1,1
+	.word	.L155,.L588,.L154
+	.byte	4
+	.byte	'joint_membership',0,1,231,1,22
+	.word	.L565,.L589
+	.byte	4
+	.byte	'output',0,1,231,1,60
+	.word	.L567,.L590
+	.byte	4
+	.byte	'count',0,1,231,1,88
+	.word	.L567,.L591
+	.byte	4
+	.byte	'fuzzy_struct',0,1,231,1,109
+	.word	.L358,.L592
+	.byte	4
+	.byte	'df_type',0,1,232,1,13
+	.word	.L390,.L593
+	.byte	5
+	.word	.L155,.L588
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('df')
+	.sect	'.debug_abbrev'
+.L338:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('df')
+	.sect	'.debug_line'
+.L339:
+	.word	.L1373-.L1372
+.L1372:
+	.half	3
+	.word	.L1375-.L1374
+.L1374:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L1375:
+	.byte	5,6,7,0,5,2
+	.word	.L155
+	.byte	3,230,1,1,5,5,9
+	.half	.L693-.L155
+	.byte	3,2,1,5,46,7,9
+	.half	.L1376-.L693
+	.byte	3,1,1,5,59,9
+	.half	.L689-.L1376
+	.byte	1,5,16,9
+	.half	.L72-.L689
+	.byte	3,2,1,5,46,9
+	.half	.L694-.L72
+	.byte	3,1,1,5,1,9
+	.half	.L73-.L694
+	.byte	3,2,1,7,9
+	.half	.L341-.L73
+	.byte	0,1,1
+.L1373:
+	.sdecl	'.debug_ranges',debug,cluster('df')
+	.sect	'.debug_ranges'
+.L340:
+	.word	-1,.L155,0,.L341-.L155,0,0
+	.sdecl	'.debug_info',debug,cluster('round_user')
+	.sect	'.debug_info'
+.L342:
+	.word	249
+	.half	3
+	.word	.L343
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L345,.L344
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'round_user',0,1,147,3,5
+	.word	.L390
+	.byte	1,1,1
+	.word	.L167,.L594,.L166
+	.byte	4
+	.byte	'parameter',0,1,147,3,22
+	.word	.L378,.L595
+	.byte	5
+	.word	.L167,.L594
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('round_user')
+	.sect	'.debug_abbrev'
+.L343:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('round_user')
+	.sect	'.debug_line'
+.L344:
+	.word	.L1378-.L1377
+.L1377:
+	.half	3
+	.word	.L1380-.L1379
+.L1379:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L1380:
+	.byte	5,5,7,0,5,2
+	.word	.L167
+	.byte	3,146,3,1,5,16,9
+	.half	.L786-.L167
+	.byte	3,1,1,5,28,9
+	.half	.L1381-.L786
+	.byte	1,5,26,9
+	.half	.L1382-.L1381
+	.byte	1,5,9,9
+	.half	.L1383-.L1382
+	.byte	1,5,36,9
+	.half	.L1384-.L1383
+	.byte	1,5,34,9
+	.half	.L1385-.L1384
+	.byte	1,5,5,9
+	.half	.L1386-.L1385
+	.byte	1,5,28,7,9
+	.half	.L1387-.L1386
+	.byte	3,1,1,5,26,9
+	.half	.L1388-.L1387
+	.byte	1,5,9,9
+	.half	.L1389-.L1388
+	.byte	1,5,16,9
+	.half	.L95-.L1389
+	.byte	3,2,1,5,9,9
+	.half	.L1390-.L95
+	.byte	1,5,1,9
+	.half	.L96-.L1390
+	.byte	3,1,1,7,9
+	.half	.L346-.L96
+	.byte	0,1,1
+.L1378:
+	.sdecl	'.debug_ranges',debug,cluster('round_user')
+	.sect	'.debug_ranges'
+.L345:
+	.word	-1,.L167,0,.L346-.L167,0,0
+	.sdecl	'.debug_info',debug,cluster('limit')
+	.sect	'.debug_info'
+.L347:
+	.word	286
+	.half	3
+	.word	.L348
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L350,.L349
+	.byte	2
+	.word	.L188
+	.byte	3
+	.byte	'limit',0,1,154,3,5
+	.word	.L390
+	.byte	1,1,1
+	.word	.L169,.L596,.L168
+	.byte	4
+	.byte	'value',0,1,154,3,15
+	.word	.L390,.L597
+	.byte	4
+	.byte	'max_limit',0,1,154,3,26
+	.word	.L390,.L598
+	.byte	4
+	.byte	'min_limit',0,1,154,3,41
+	.word	.L390,.L599
+	.byte	5
+	.word	.L169,.L596
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('limit')
+	.sect	'.debug_abbrev'
+.L348:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('limit')
+	.sect	'.debug_line'
+.L349:
+	.word	.L1392-.L1391
+.L1391:
+	.half	3
+	.word	.L1394-.L1393
+.L1393:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/fuzzyPID.c',0,0,0,0,0
+.L1394:
+	.byte	5,5,7,0,5,2
+	.word	.L169
+	.byte	3,154,3,1,5,9,7,9
+	.half	.L1395-.L169
+	.byte	3,1,1,5,5,9
+	.half	.L98-.L1395
+	.byte	3,1,1,5,9,7,9
+	.half	.L1396-.L98
+	.byte	3,1,1,5,5,9
+	.half	.L100-.L1396
+	.byte	3,1,1,5,1,9
+	.half	.L99-.L100
+	.byte	3,1,1,7,9
+	.half	.L351-.L99
+	.byte	0,1,1
+.L1392:
+	.sdecl	'.debug_ranges',debug,cluster('limit')
+	.sect	'.debug_ranges'
+.L350:
+	.word	-1,.L169,0,.L351-.L169,0,0
+	.sdecl	'.debug_info',debug,cluster('rule_base')
+	.sect	'.debug_info'
+.L352:
+	.word	198
+	.half	3
+	.word	.L353
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1,2
+	.word	.L188
+	.byte	3
+	.byte	'rule_base',0,5,3,6
+	.word	.L600
+	.byte	1,5,3
+	.word	rule_base
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('rule_base')
+	.sect	'.debug_abbrev'
+.L353:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('mf_params')
+	.sect	'.debug_info'
+.L354:
+	.word	198
+	.half	3
+	.word	.L355
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1,2
+	.word	.L188
+	.byte	3
+	.byte	'mf_params',0,5,29,6
+	.word	.L601
+	.byte	1,5,3
+	.word	mf_params
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('mf_params')
+	.sect	'.debug_abbrev'
+.L355:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('fuzzy_pid_params')
+	.sect	'.debug_info'
+.L356:
+	.word	205
+	.half	3
+	.word	.L357
+	.byte	4,1
+	.byte	'../libraries/API/fuzzyPID.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1,2
+	.word	.L188
+	.byte	3
+	.byte	'fuzzy_pid_params',0,5,37,8
+	.word	.L602
+	.byte	1,5,3
+	.word	fuzzy_pid_params
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('fuzzy_pid_params')
+	.sect	'.debug_abbrev'
+.L357:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_loc',debug,cluster('and')
+	.sect	'.debug_loc'
+.L553:
+	.word	-1,.L147,0,.L654-.L147
+	.half	1
+	.byte	84
+	.word	.L49-.L147,.L657-.L147
+	.half	1
+	.byte	84
+	.word	0,0
+.L146:
+	.word	-1,.L147,0,.L552-.L147
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L554:
+	.word	-1,.L147,0,.L655-.L147
+	.half	1
+	.byte	85
+	.word	.L49-.L147,.L657-.L147
+	.half	1
+	.byte	85
+	.word	0,0
+.L555:
+	.word	-1,.L147,0,.L656-.L147
+	.half	1
+	.byte	86
+	.word	.L49-.L147,.L657-.L147
+	.half	1
+	.byte	86
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('delete_fuzzy')
+	.sect	'.debug_loc'
+.L126:
+	.word	-1,.L127,0,.L514-.L127
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L515:
+	.word	-1,.L127,0,.L611-.L127
+	.half	1
+	.byte	100
+	.word	.L612-.L127,.L514-.L127
+	.half	1
+	.byte	111
+	.word	.L613-.L127,.L614-.L127
+	.half	1
+	.byte	100
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('delete_pid')
+	.sect	'.debug_loc'
+.L174:
+	.word	-1,.L175,0,.L506-.L175
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L507:
+	.word	-1,.L175,0,.L802-.L175
+	.half	1
+	.byte	100
+	.word	.L803-.L175,.L506-.L175
+	.half	1
+	.byte	111
+	.word	.L804-.L175,.L805-.L175
+	.half	1
+	.byte	100
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('delete_pid_vector')
+	.sect	'.debug_loc'
+.L510:
+	.word	-1,.L177,0,.L112-.L177
+	.half	1
+	.byte	84
+	.word	.L511-.L177,.L508-.L177
+	.half	1
+	.byte	88
+	.word	0,0
+.L176:
+	.word	-1,.L177,0,.L508-.L177
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L513:
+	.word	-1,.L177,.L807-.L177,.L508-.L177
+	.half	1
+	.byte	89
+	.word	0,0
+.L509:
+	.word	-1,.L177,0,.L112-.L177
+	.half	1
+	.byte	100
+	.word	.L806-.L177,.L508-.L177
+	.half	1
+	.byte	111
+	.word	.L808-.L177,.L809-.L177
+	.half	1
+	.byte	100
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('df')
+	.sect	'.debug_loc'
+.L591:
+	.word	-1,.L155,0,.L689-.L155
+	.half	1
+	.byte	102
+	.word	.L692-.L155,.L588-.L155
+	.half	1
+	.byte	109
+	.word	.L72-.L155,.L694-.L155
+	.half	1
+	.byte	102
+	.word	.L698-.L155,.L73-.L155
+	.half	1
+	.byte	102
+	.word	0,0
+.L154:
+	.word	-1,.L155,0,.L588-.L155
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L593:
+	.word	-1,.L155,0,.L689-.L155
+	.half	1
+	.byte	84
+	.word	.L72-.L155,.L694-.L155
+	.half	1
+	.byte	84
+	.word	0,0
+.L592:
+	.word	-1,.L155,0,.L689-.L155
+	.half	1
+	.byte	103
+	.word	.L693-.L155,.L588-.L155
+	.half	1
+	.byte	110
+	.word	.L72-.L155,.L694-.L155
+	.half	1
+	.byte	103
+	.word	.L699-.L155,.L73-.L155
+	.half	1
+	.byte	103
+	.word	0,0
+.L589:
+	.word	-1,.L155,0,.L689-.L155
+	.half	1
+	.byte	100
+	.word	.L690-.L155,.L588-.L155
+	.half	1
+	.byte	111
+	.word	.L72-.L155,.L695-.L155
+	.half	1
+	.byte	100
+	.word	.L696-.L155,.L73-.L155
+	.half	1
+	.byte	100
+	.word	0,0
+.L590:
+	.word	-1,.L155,0,.L689-.L155
+	.half	1
+	.byte	101
+	.word	.L691-.L155,.L588-.L155
+	.half	1
+	.byte	108
+	.word	.L72-.L155,.L694-.L155
+	.half	1
+	.byte	101
+	.word	.L697-.L155,.L73-.L155
+	.half	1
+	.byte	101
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('direct_control')
+	.sect	'.debug_loc'
+.L495:
+	.word	-1,.L183,0,.L491-.L183
+	.half	1
+	.byte	86
+	.word	0,0
+.L182:
+	.word	-1,.L183,0,.L491-.L183
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L493:
+	.word	-1,.L183,0,.L491-.L183
+	.half	1
+	.byte	85
+	.word	0,0
+.L492:
+	.word	-1,.L183,0,.L491-.L183
+	.half	1
+	.byte	84
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('equilibrium')
+	.sect	'.debug_loc'
+.L557:
+	.word	-1,.L149,0,.L658-.L149
+	.half	1
+	.byte	84
+	.word	.L661-.L149,.L662-.L149
+	.half	1
+	.byte	95
+	.word	0,0
+.L558:
+	.word	-1,.L149,0,.L659-.L149
+	.half	1
+	.byte	85
+	.word	.L663-.L149,.L658-.L149
+	.half	1
+	.byte	88
+	.word	.L665-.L149,.L666-.L149
+	.half	1
+	.byte	88
+	.word	0,0
+.L148:
+	.word	-1,.L149,0,.L556-.L149
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L559:
+	.word	-1,.L149,0,.L660-.L149
+	.half	1
+	.byte	86
+	.word	.L664-.L149,.L659-.L149
+	.half	1
+	.byte	89
+	.word	.L667-.L149,.L668-.L149
+	.half	1
+	.byte	89
+	.word	.L668-.L149,.L669-.L149
+	.half	1
+	.byte	85
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('fo')
+	.sect	'.debug_loc'
+.L561:
+	.word	-1,.L151,0,.L670-.L151
+	.half	1
+	.byte	84
+	.word	.L53-.L151,.L671-.L151
+	.half	1
+	.byte	84
+	.word	.L55-.L151,.L673-.L151
+	.half	1
+	.byte	84
+	.word	0,0
+.L562:
+	.word	-1,.L151,0,.L670-.L151
+	.half	1
+	.byte	85
+	.word	.L53-.L151,.L671-.L151
+	.half	1
+	.byte	85
+	.word	.L55-.L151,.L673-.L151
+	.half	1
+	.byte	85
+	.word	0,0
+.L150:
+	.word	-1,.L151,0,.L560-.L151
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L563:
+	.word	-1,.L151,0,.L670-.L151
+	.half	1
+	.byte	86
+	.word	.L53-.L151,.L672-.L151
+	.half	1
+	.byte	86
+	.word	.L55-.L151,.L674-.L151
+	.half	1
+	.byte	86
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('fuzzy_control')
+	.sect	'.debug_loc'
+.L387:
+	.word	-1,.L157,0,.L377-.L157
+	.half	2
+	.byte	145,120
+	.word	0,0
+.L380:
+	.word	-1,.L157,0,.L75-.L157
+	.half	1
+	.byte	85
+	.word	.L702-.L157,.L377-.L157
+	.half	1
+	.byte	92
+	.word	.L713-.L157,.L714-.L157
+	.half	1
+	.byte	84
+	.word	0,0
+.L379:
+	.word	-1,.L157,0,.L75-.L157
+	.half	1
+	.byte	84
+	.word	.L701-.L157,.L78-.L157
+	.half	1
+	.byte	90
+	.word	.L707-.L157,.L708-.L157
+	.half	1
+	.byte	84
+	.word	0,0
+.L156:
+	.word	-1,.L157,0,.L700-.L157
+	.half	2
+	.byte	138,0
+	.word	.L700-.L157,.L377-.L157
+	.half	3
+	.byte	138,248,0
+	.word	.L377-.L157,.L377-.L157
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L381:
+	.word	-1,.L157,0,.L75-.L157
+	.half	1
+	.byte	100
+	.word	.L703-.L157,.L377-.L157
+	.half	1
+	.byte	108
+	.word	.L723-.L157,.L722-.L157
+	.half	1
+	.byte	103
+	.word	0,0
+.L394:
+	.word	-1,.L157,.L705-.L157,.L706-.L157
+	.half	1
+	.byte	88
+	.word	0,0
+.L398:
+	.word	-1,.L157,.L706-.L157,.L712-.L157
+	.half	1
+	.byte	88
+	.word	0,0
+.L406:
+	.word	-1,.L157,.L712-.L157,.L84-.L157
+	.half	1
+	.byte	88
+	.word	0,0
+.L385:
+	.word	-1,.L157,0,.L377-.L157
+	.half	2
+	.byte	145,64
+	.word	0,0
+.L391:
+	.word	-1,.L157,.L392-.L157,.L704-.L157
+	.half	1
+	.byte	89
+	.word	0,0
+.L408:
+	.word	-1,.L157,.L720-.L157,.L85-.L157
+	.half	1
+	.byte	89
+	.word	0,0
+.L403:
+	.word	-1,.L157,.L719-.L157,.L86-.L157
+	.half	1
+	.byte	98
+	.word	.L404-.L157,.L84-.L157
+	.half	1
+	.byte	109
+	.word	.L721-.L157,.L722-.L157
+	.half	1
+	.byte	100
+	.word	.L724-.L157,.L84-.L157
+	.half	1
+	.byte	100
+	.word	0,0
+.L401:
+	.word	-1,.L157,.L718-.L157,.L81-.L157
+	.half	5
+	.byte	144,32,157,32,0
+	.word	0,0
+.L383:
+	.word	-1,.L157,0,.L377-.L157
+	.half	3
+	.byte	145,136,127
+	.word	0,0
+.L395:
+	.word	-1,.L157,.L708-.L157,.L709-.L157
+	.half	1
+	.byte	82
+	.word	.L710-.L157,.L74-.L157
+	.half	1
+	.byte	91
+	.word	.L709-.L157,.L711-.L157
+	.half	1
+	.byte	84
+	.word	0,0
+.L399:
+	.word	-1,.L157,.L714-.L157,.L715-.L157
+	.half	1
+	.byte	82
+	.word	.L716-.L157,.L77-.L157
+	.half	1
+	.byte	90
+	.word	.L715-.L157,.L717-.L157
+	.half	1
+	.byte	84
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('fuzzy_init')
+	.sect	'.debug_loc'
+.L124:
+	.word	-1,.L125,0,.L359-.L125
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L363:
+	.word	-1,.L125,.L604-.L125,.L608-.L125
+	.half	1
+	.byte	98
+	.word	.L609-.L125,.L359-.L125
+	.half	1
+	.byte	111
+	.word	.L610-.L125,.L359-.L125
+	.half	1
+	.byte	98
+	.word	0,0
+.L361:
+	.word	-1,.L125,0,.L603-.L125
+	.half	1
+	.byte	84
+	.word	.L605-.L125,.L606-.L125
+	.half	1
+	.byte	88
+	.word	0,0
+.L362:
+	.word	-1,.L125,0,.L604-.L125
+	.half	1
+	.byte	85
+	.word	.L607-.L125,.L359-.L125
+	.half	1
+	.byte	95
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('fuzzy_params_init')
+	.sect	'.debug_loc'
+.L368:
+	.word	-1,.L129,0,.L364-.L129
+	.half	1
+	.byte	86
+	.word	0,0
+.L367:
+	.word	-1,.L129,0,.L364-.L129
+	.half	1
+	.byte	85
+	.word	0,0
+.L128:
+	.word	-1,.L129,0,.L364-.L129
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L365:
+	.word	-1,.L129,0,.L364-.L129
+	.half	1
+	.byte	100
+	.word	0,0
+.L374:
+	.word	-1,.L129,.L615-.L129,.L364-.L129
+	.half	1
+	.byte	81
+	.word	0,0
+.L376:
+	.word	-1,.L129,.L616-.L129,.L364-.L129
+	.half	5
+	.byte	144,32,157,32,0
+	.word	0,0
+.L370:
+	.word	-1,.L129,0,.L364-.L129
+	.half	1
+	.byte	101
+	.word	0,0
+.L366:
+	.word	-1,.L129,0,.L364-.L129
+	.half	1
+	.byte	84
+	.word	0,0
+.L372:
+	.word	-1,.L129,0,.L364-.L129
+	.half	1
+	.byte	102
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('fuzzy_pid_control')
+	.sect	'.debug_loc'
+.L490:
+	.word	-1,.L171,.L795-.L171,.L796-.L171
+	.half	5
+	.byte	144,32,157,32,0
+	.word	0,0
+.L170:
+	.word	-1,.L171,0,.L485-.L171
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L487:
+	.word	-1,.L171,0,.L790-.L171
+	.half	1
+	.byte	85
+	.word	.L793-.L171,.L485-.L171
+	.half	1
+	.byte	88
+	.word	0,0
+.L488:
+	.word	-1,.L171,0,.L791-.L171
+	.half	1
+	.byte	100
+	.word	.L794-.L171,.L485-.L171
+	.half	1
+	.byte	111
+	.word	0,0
+.L486:
+	.word	-1,.L171,0,.L792-.L171
+	.half	1
+	.byte	84
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('fuzzy_pid_init')
+	.sect	'.debug_loc'
+.L451:
+	.word	-1,.L161,0,.L761-.L161
+	.half	1
+	.byte	84
+	.word	0,0
+.L454:
+	.word	-1,.L161,0,.L762-.L161
+	.half	1
+	.byte	87
+	.word	0,0
+.L453:
+	.word	-1,.L161,0,.L763-.L161
+	.half	1
+	.byte	86
+	.word	0,0
+.L160:
+	.word	-1,.L161,0,.L760-.L161
+	.half	2
+	.byte	138,0
+	.word	.L760-.L161,.L449-.L161
+	.half	2
+	.byte	138,56
+	.word	.L449-.L161,.L449-.L161
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L455:
+	.word	-1,.L161,0,.L764-.L161
+	.half	1
+	.byte	101
+	.word	.L766-.L161,.L767-.L161
+	.half	1
+	.byte	100
+	.word	0,0
+.L452:
+	.word	-1,.L161,0,.L765-.L161
+	.half	1
+	.byte	85
+	.word	0,0
+.L450:
+	.word	-1,.L161,0,.L766-.L161
+	.half	1
+	.byte	100
+	.word	0,0
+.L456:
+	.word	-1,.L161,0,.L767-.L161
+	.half	1
+	.byte	102
+	.word	.L764-.L161,.L767-.L161
+	.half	1
+	.byte	101
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('fuzzy_pid_motor_pwd_output')
+	.sect	'.debug_loc'
+.L504:
+	.word	-1,.L185,0,.L832-.L185
+	.half	1
+	.byte	86
+	.word	.L833-.L185,.L501-.L185
+	.half	1
+	.byte	95
+	.word	.L835-.L185,.L836-.L185
+	.half	1
+	.byte	86
+	.word	0,0
+.L184:
+	.word	-1,.L185,0,.L501-.L185
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L503:
+	.word	-1,.L185,0,.L832-.L185
+	.half	1
+	.byte	85
+	.word	0,0
+.L505:
+	.word	-1,.L185,0,.L832-.L185
+	.half	1
+	.byte	100
+	.word	.L834-.L185,.L501-.L185
+	.half	1
+	.byte	111
+	.word	0,0
+.L502:
+	.word	-1,.L185,0,.L832-.L185
+	.half	1
+	.byte	84
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('fuzzy_pid_vector_init')
+	.sect	'.debug_loc'
+.L474:
+	.word	-1,.L181,0,.L466-.L181
+	.half	2
+	.byte	145,0
+	.word	.L822-.L181,.L466-.L181
+	.half	1
+	.byte	92
+	.word	0,0
+.L468:
+	.word	-1,.L181,0,.L817-.L181
+	.half	1
+	.byte	84
+	.word	.L826-.L181,.L827-.L181
+	.half	1
+	.byte	88
+	.word	0,0
+.L471:
+	.word	-1,.L181,0,.L818-.L181
+	.half	1
+	.byte	87
+	.word	.L827-.L181,.L828-.L181
+	.half	1
+	.byte	91
+	.word	0,0
+.L470:
+	.word	-1,.L181,0,.L818-.L181
+	.half	1
+	.byte	86
+	.word	.L827-.L181,.L828-.L181
+	.half	1
+	.byte	90
+	.word	0,0
+.L180:
+	.word	-1,.L181,0,.L816-.L181
+	.half	2
+	.byte	138,0
+	.word	.L816-.L181,.L466-.L181
+	.half	2
+	.byte	138,8
+	.word	.L466-.L181,.L466-.L181
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L478:
+	.word	-1,.L181,.L823-.L181,.L466-.L181
+	.half	1
+	.byte	93
+	.word	0,0
+.L472:
+	.word	-1,.L181,0,.L818-.L181
+	.half	1
+	.byte	101
+	.word	.L820-.L181,.L466-.L181
+	.half	1
+	.byte	111
+	.word	.L829-.L181,.L825-.L181
+	.half	1
+	.byte	101
+	.word	0,0
+.L469:
+	.word	-1,.L181,0,.L818-.L181
+	.half	1
+	.byte	85
+	.word	.L826-.L181,.L827-.L181
+	.half	1
+	.byte	89
+	.word	0,0
+.L467:
+	.word	-1,.L181,0,.L818-.L181
+	.half	1
+	.byte	100
+	.word	.L819-.L181,.L466-.L181
+	.half	2
+	.byte	145,120
+	.word	.L824-.L181,.L825-.L181
+	.half	1
+	.byte	98
+	.word	0,0
+.L475:
+	.word	-1,.L181,.L818-.L181,.L117-.L181
+	.half	1
+	.byte	98
+	.word	.L476-.L181,.L466-.L181
+	.half	1
+	.byte	109
+	.word	.L831-.L181,.L466-.L181
+	.half	1
+	.byte	98
+	.word	0,0
+.L473:
+	.word	-1,.L181,0,.L818-.L181
+	.half	1
+	.byte	102
+	.word	.L821-.L181,.L466-.L181
+	.half	1
+	.byte	108
+	.word	.L830-.L181,.L825-.L181
+	.half	1
+	.byte	102
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('gaussmf')
+	.sect	'.debug_loc'
+.L519:
+	.word	-1,.L131,0,.L617-.L131
+	.half	1
+	.byte	86
+	.word	0,0
+.L130:
+	.word	-1,.L131,0,.L516-.L131
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L518:
+	.word	-1,.L131,0,.L618-.L131
+	.half	1
+	.byte	85
+	.word	0,0
+.L517:
+	.word	-1,.L131,0,.L619-.L131
+	.half	1
+	.byte	84
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('gbellmf')
+	.sect	'.debug_loc'
+.L522:
+	.word	-1,.L133,0,.L620-.L133
+	.half	1
+	.byte	85
+	.word	0,0
+.L523:
+	.word	-1,.L133,0,.L621-.L133
+	.half	1
+	.byte	86
+	.word	0,0
+.L524:
+	.word	-1,.L133,0,.L621-.L133
+	.half	1
+	.byte	87
+	.word	0,0
+.L132:
+	.word	-1,.L133,0,.L520-.L133
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L521:
+	.word	-1,.L133,0,.L622-.L133
+	.half	1
+	.byte	84
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('limit')
+	.sect	'.debug_loc'
+.L168:
+	.word	-1,.L169,0,.L596-.L169
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L598:
+	.word	-1,.L169,0,.L596-.L169
+	.half	1
+	.byte	85
+	.word	.L787-.L169,.L98-.L169
+	.half	1
+	.byte	82
+	.word	0,0
+.L599:
+	.word	-1,.L169,0,.L596-.L169
+	.half	1
+	.byte	86
+	.word	.L788-.L169,.L100-.L169
+	.half	1
+	.byte	82
+	.word	0,0
+.L597:
+	.word	-1,.L169,0,.L596-.L169
+	.half	1
+	.byte	84
+	.word	.L789-.L169,.L99-.L169
+	.half	1
+	.byte	82
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('mf')
+	.sect	'.debug_loc'
+.L142:
+	.word	-1,.L143,0,.L637-.L143
+	.half	2
+	.byte	138,0
+	.word	.L637-.L143,.L544-.L143
+	.half	2
+	.byte	138,8
+	.word	.L544-.L143,.L544-.L143
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L546:
+	.word	-1,.L143,0,.L638-.L143
+	.half	1
+	.byte	85
+	.word	.L31-.L143,.L640-.L143
+	.half	1
+	.byte	85
+	.word	.L32-.L143,.L642-.L143
+	.half	1
+	.byte	85
+	.word	.L33-.L143,.L644-.L143
+	.half	1
+	.byte	85
+	.word	.L34-.L143,.L646-.L143
+	.half	1
+	.byte	85
+	.word	.L35-.L143,.L648-.L143
+	.half	1
+	.byte	85
+	.word	0,0
+.L547:
+	.word	-1,.L143,0,.L639-.L143
+	.half	1
+	.byte	100
+	.word	.L31-.L143,.L641-.L143
+	.half	1
+	.byte	100
+	.word	.L32-.L143,.L643-.L143
+	.half	1
+	.byte	100
+	.word	.L33-.L143,.L645-.L143
+	.half	1
+	.byte	100
+	.word	.L34-.L143,.L647-.L143
+	.half	1
+	.byte	100
+	.word	.L35-.L143,.L649-.L143
+	.half	1
+	.byte	100
+	.word	0,0
+.L545:
+	.word	-1,.L143,0,.L639-.L143
+	.half	1
+	.byte	84
+	.word	.L31-.L143,.L641-.L143
+	.half	1
+	.byte	84
+	.word	.L32-.L143,.L643-.L143
+	.half	1
+	.byte	84
+	.word	.L33-.L143,.L645-.L143
+	.half	1
+	.byte	84
+	.word	.L34-.L143,.L647-.L143
+	.half	1
+	.byte	84
+	.word	.L35-.L143,.L649-.L143
+	.half	1
+	.byte	84
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('moc')
+	.sect	'.debug_loc'
+.L569:
+	.word	-1,.L153,0,.L675-.L153
+	.half	1
+	.byte	102
+	.word	.L678-.L153,.L564-.L153
+	.half	1
+	.byte	110
+	.word	0,0
+.L571:
+	.word	-1,.L153,.L680-.L153,.L564-.L153
+	.half	1
+	.byte	88
+	.word	0,0
+.L570:
+	.word	-1,.L153,0,.L675-.L153
+	.half	1
+	.byte	103
+	.word	.L679-.L153,.L564-.L153
+	.half	1
+	.byte	111
+	.word	0,0
+.L577:
+	.word	-1,.L153,.L683-.L153,.L65-.L153
+	.half	5
+	.byte	144,32,157,32,0
+	.word	0,0
+.L583:
+	.word	-1,.L153,.L686-.L153,.L64-.L153
+	.half	1
+	.byte	84
+	.word	0,0
+.L568:
+	.word	-1,.L153,0,.L675-.L153
+	.half	1
+	.byte	101
+	.word	.L677-.L153,.L564-.L153
+	.half	1
+	.byte	109
+	.word	0,0
+.L579:
+	.word	-1,.L153,.L684-.L153,.L60-.L153
+	.half	1
+	.byte	81
+	.word	0,0
+.L585:
+	.word	-1,.L153,.L687-.L153,.L66-.L153
+	.half	1
+	.byte	85
+	.word	0,0
+.L566:
+	.word	-1,.L153,0,.L675-.L153
+	.half	1
+	.byte	100
+	.word	.L676-.L153,.L564-.L153
+	.half	1
+	.byte	108
+	.word	0,0
+.L581:
+	.word	-1,.L153,.L685-.L153,.L681-.L153
+	.half	1
+	.byte	83
+	.word	0,0
+.L575:
+	.word	-1,.L153,.L682-.L153,.L683-.L153
+	.half	5
+	.byte	144,32,157,32,0
+	.word	0,0
+.L587:
+	.word	-1,.L153,.L688-.L153,.L681-.L153
+	.half	5
+	.byte	144,32,157,32,0
+	.word	0,0
+.L152:
+	.word	-1,.L153,0,.L564-.L153
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L572:
+	.word	-1,.L153,.L675-.L153,.L59-.L153
+	.half	1
+	.byte	98
+	.word	.L573-.L153,.L681-.L153
+	.half	1
+	.byte	100
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('or')
+	.sect	'.debug_loc'
+.L549:
+	.word	-1,.L145,0,.L650-.L145
+	.half	1
+	.byte	84
+	.word	.L44-.L145,.L653-.L145
+	.half	1
+	.byte	84
+	.word	0,0
+.L550:
+	.word	-1,.L145,0,.L651-.L145
+	.half	1
+	.byte	85
+	.word	.L44-.L145,.L653-.L145
+	.half	1
+	.byte	85
+	.word	0,0
+.L144:
+	.word	-1,.L145,0,.L548-.L145
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L551:
+	.word	-1,.L145,0,.L652-.L145
+	.half	1
+	.byte	86
+	.word	.L44-.L145,.L653-.L145
+	.half	1
+	.byte	86
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('pid_control')
+	.sect	'.debug_loc'
+.L481:
+	.word	-1,.L173,0,.L797-.L173
+	.half	1
+	.byte	85
+	.word	.L799-.L173,.L479-.L173
+	.half	1
+	.byte	88
+	.word	0,0
+.L484:
+	.word	-1,.L173,.L801-.L173,.L479-.L173
+	.half	1
+	.byte	89
+	.word	0,0
+.L482:
+	.word	-1,.L173,0,.L797-.L173
+	.half	1
+	.byte	100
+	.word	.L800-.L173,.L479-.L173
+	.half	1
+	.byte	111
+	.word	0,0
+.L172:
+	.word	-1,.L173,0,.L479-.L173
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L480:
+	.word	-1,.L173,0,.L798-.L173
+	.half	1
+	.byte	84
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('pid_init')
+	.sect	'.debug_loc'
+.L448:
+	.word	-1,.L165,0,.L784-.L165
+	.half	1
+	.byte	100
+	.word	0,0
+.L164:
+	.word	-1,.L165,0,.L783-.L165
+	.half	2
+	.byte	138,0
+	.word	.L783-.L165,.L447-.L165
+	.half	2
+	.byte	138,32
+	.word	.L447-.L165,.L447-.L165
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('pid_motor_pwd_output')
+	.sect	'.debug_loc'
+.L499:
+	.word	-1,.L187,0,.L837-.L187
+	.half	1
+	.byte	86
+	.word	.L838-.L187,.L496-.L187
+	.half	1
+	.byte	95
+	.word	.L840-.L187,.L841-.L187
+	.half	1
+	.byte	86
+	.word	0,0
+.L498:
+	.word	-1,.L187,0,.L837-.L187
+	.half	1
+	.byte	85
+	.word	0,0
+.L500:
+	.word	-1,.L187,0,.L837-.L187
+	.half	1
+	.byte	100
+	.word	.L839-.L187,.L496-.L187
+	.half	1
+	.byte	111
+	.word	0,0
+.L186:
+	.word	-1,.L187,0,.L496-.L187
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L497:
+	.word	-1,.L187,0,.L837-.L187
+	.half	1
+	.byte	84
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('pid_vector_init')
+	.sect	'.debug_loc'
+.L461:
+	.word	-1,.L179,0,.L810-.L179
+	.half	1
+	.byte	84
+	.word	.L813-.L179,.L458-.L179
+	.half	1
+	.byte	88
+	.word	0,0
+.L465:
+	.word	-1,.L179,.L814-.L179,.L458-.L179
+	.half	1
+	.byte	89
+	.word	0,0
+.L460:
+	.word	-1,.L179,0,.L811-.L179
+	.half	1
+	.byte	100
+	.word	.L812-.L179,.L458-.L179
+	.half	1
+	.byte	111
+	.word	0,0
+.L462:
+	.word	-1,.L179,.L811-.L179,.L114-.L179
+	.half	1
+	.byte	98
+	.word	.L463-.L179,.L458-.L179
+	.half	1
+	.byte	108
+	.word	.L815-.L179,.L458-.L179
+	.half	1
+	.byte	98
+	.word	0,0
+.L178:
+	.word	-1,.L179,0,.L458-.L179
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('raw_fuzzy_pid_init')
+	.sect	'.debug_loc'
+.L429:
+	.word	-1,.L159,0,.L424-.L159
+	.half	2
+	.byte	145,0
+	.word	.L754-.L159,.L755-.L159
+	.half	1
+	.byte	95
+	.word	0,0
+.L432:
+	.word	-1,.L159,0,.L424-.L159
+	.half	2
+	.byte	145,12
+	.word	.L731-.L159,.L424-.L159
+	.half	1
+	.byte	94
+	.word	0,0
+.L435:
+	.word	-1,.L159,0,.L424-.L159
+	.half	2
+	.byte	145,24
+	.word	.L735-.L159,.L424-.L159
+	.half	1
+	.byte	92
+	.word	0,0
+.L434:
+	.word	-1,.L159,0,.L424-.L159
+	.half	2
+	.byte	145,20
+	.word	.L734-.L159,.L424-.L159
+	.half	1
+	.byte	91
+	.word	0,0
+.L433:
+	.word	-1,.L159,0,.L424-.L159
+	.half	2
+	.byte	145,16
+	.word	.L732-.L159,.L733-.L159
+	.half	1
+	.byte	95
+	.word	0,0
+.L438:
+	.word	-1,.L159,0,.L424-.L159
+	.half	2
+	.byte	145,36
+	.word	.L751-.L159,.L749-.L159
+	.half	1
+	.byte	86
+	.word	0,0
+.L431:
+	.word	-1,.L159,0,.L424-.L159
+	.half	2
+	.byte	145,8
+	.word	.L740-.L159,.L741-.L159
+	.half	1
+	.byte	95
+	.word	0,0
+.L430:
+	.word	-1,.L159,0,.L424-.L159
+	.half	2
+	.byte	145,4
+	.word	.L755-.L159,.L756-.L159
+	.half	1
+	.byte	95
+	.word	0,0
+.L437:
+	.word	-1,.L159,0,.L424-.L159
+	.half	2
+	.byte	145,32
+	.word	.L750-.L159,.L749-.L159
+	.half	1
+	.byte	85
+	.word	0,0
+.L428:
+	.word	-1,.L159,0,.L725-.L159
+	.half	1
+	.byte	87
+	.word	.L730-.L159,.L424-.L159
+	.half	1
+	.byte	90
+	.word	0,0
+.L427:
+	.word	-1,.L159,0,.L725-.L159
+	.half	1
+	.byte	86
+	.word	.L729-.L159,.L424-.L159
+	.half	1
+	.byte	89
+	.word	.L744-.L159,.L745-.L159
+	.half	1
+	.byte	84
+	.word	0,0
+.L426:
+	.word	-1,.L159,0,.L725-.L159
+	.half	1
+	.byte	85
+	.word	.L728-.L159,.L424-.L159
+	.half	1
+	.byte	93
+	.word	.L743-.L159,.L738-.L159
+	.half	1
+	.byte	84
+	.word	0,0
+.L425:
+	.word	-1,.L159,0,.L726-.L159
+	.half	1
+	.byte	84
+	.word	.L727-.L159,.L424-.L159
+	.half	1
+	.byte	88
+	.word	0,0
+.L439:
+	.word	-1,.L159,0,.L725-.L159
+	.half	1
+	.byte	100
+	.word	.L736-.L159,.L424-.L159
+	.half	1
+	.byte	108
+	.word	.L752-.L159,.L749-.L159
+	.half	1
+	.byte	101
+	.word	0,0
+.L436:
+	.word	-1,.L159,0,.L424-.L159
+	.half	2
+	.byte	145,28
+	.word	.L748-.L159,.L749-.L159
+	.half	1
+	.byte	84
+	.word	0,0
+.L446:
+	.word	-1,.L159,.L741-.L159,.L742-.L159
+	.half	1
+	.byte	95
+	.word	.L746-.L159,.L747-.L159
+	.half	1
+	.byte	85
+	.word	0,0
+.L443:
+	.word	-1,.L159,0,.L424-.L159
+	.half	2
+	.byte	145,48
+	.word	0,0
+.L442:
+	.word	-1,.L159,0,.L424-.L159
+	.half	2
+	.byte	145,44
+	.word	.L757-.L159,.L758-.L159
+	.half	1
+	.byte	95
+	.word	0,0
+.L441:
+	.word	-1,.L159,0,.L424-.L159
+	.half	2
+	.byte	145,40
+	.word	.L758-.L159,.L424-.L159
+	.half	1
+	.byte	95
+	.word	0,0
+.L444:
+	.word	-1,.L159,.L725-.L159,.L738-.L159
+	.half	1
+	.byte	98
+	.word	.L739-.L159,.L424-.L159
+	.half	1
+	.byte	111
+	.word	.L759-.L159,.L424-.L159
+	.half	1
+	.byte	98
+	.word	0,0
+.L158:
+	.word	-1,.L159,0,.L424-.L159
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L440:
+	.word	-1,.L159,0,.L725-.L159
+	.half	1
+	.byte	101
+	.word	.L737-.L159,.L424-.L159
+	.half	1
+	.byte	109
+	.word	.L753-.L159,.L749-.L159
+	.half	1
+	.byte	102
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('raw_pid_init')
+	.sect	'.debug_loc'
+.L415:
+	.word	-1,.L163,0,.L410-.L163
+	.half	2
+	.byte	145,0
+	.word	.L779-.L163,.L780-.L163
+	.half	1
+	.byte	95
+	.word	0,0
+.L419:
+	.word	-1,.L163,0,.L410-.L163
+	.half	2
+	.byte	145,16
+	.word	.L776-.L163,.L410-.L163
+	.half	1
+	.byte	92
+	.word	0,0
+.L418:
+	.word	-1,.L163,0,.L410-.L163
+	.half	2
+	.byte	145,12
+	.word	.L775-.L163,.L410-.L163
+	.half	1
+	.byte	91
+	.word	0,0
+.L416:
+	.word	-1,.L163,0,.L410-.L163
+	.half	2
+	.byte	145,4
+	.word	.L780-.L163,.L781-.L163
+	.half	1
+	.byte	95
+	.word	0,0
+.L414:
+	.word	-1,.L163,0,.L768-.L163
+	.half	1
+	.byte	87
+	.word	.L774-.L163,.L410-.L163
+	.half	1
+	.byte	90
+	.word	0,0
+.L413:
+	.word	-1,.L163,0,.L768-.L163
+	.half	1
+	.byte	86
+	.word	.L773-.L163,.L410-.L163
+	.half	1
+	.byte	89
+	.word	0,0
+.L412:
+	.word	-1,.L163,0,.L768-.L163
+	.half	1
+	.byte	85
+	.word	.L771-.L163,.L772-.L163
+	.half	1
+	.byte	95
+	.word	0,0
+.L411:
+	.word	-1,.L163,0,.L769-.L163
+	.half	1
+	.byte	84
+	.word	.L770-.L163,.L410-.L163
+	.half	1
+	.byte	88
+	.word	0,0
+.L417:
+	.word	-1,.L163,0,.L410-.L163
+	.half	2
+	.byte	145,8
+	.word	.L782-.L163,.L410-.L163
+	.half	1
+	.byte	95
+	.word	0,0
+.L422:
+	.word	-1,.L163,0,.L410-.L163
+	.half	2
+	.byte	145,28
+	.word	.L778-.L163,.L410-.L163
+	.half	1
+	.byte	94
+	.word	0,0
+.L421:
+	.word	-1,.L163,0,.L410-.L163
+	.half	2
+	.byte	145,24
+	.word	.L777-.L163,.L410-.L163
+	.half	1
+	.byte	93
+	.word	0,0
+.L420:
+	.word	-1,.L163,0,.L410-.L163
+	.half	2
+	.byte	145,20
+	.word	.L781-.L163,.L782-.L163
+	.half	1
+	.byte	95
+	.word	0,0
+.L423:
+	.word	-1,.L163,.L768-.L163,.L410-.L163
+	.half	1
+	.byte	98
+	.word	0,0
+.L162:
+	.word	-1,.L163,0,.L410-.L163
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('round_user')
+	.sect	'.debug_loc'
+.L595:
+	.word	-1,.L167,0,.L785-.L167
+	.half	1
+	.byte	84
+	.word	.L786-.L167,.L594-.L167
+	.half	1
+	.byte	88
+	.word	0,0
+.L166:
+	.word	-1,.L167,0,.L594-.L167
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('sigmf')
+	.sect	'.debug_loc'
+.L527:
+	.word	-1,.L135,0,.L623-.L135
+	.half	1
+	.byte	85
+	.word	0,0
+.L528:
+	.word	-1,.L135,0,.L623-.L135
+	.half	1
+	.byte	86
+	.word	0,0
+.L134:
+	.word	-1,.L135,0,.L525-.L135
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L526:
+	.word	-1,.L135,0,.L624-.L135
+	.half	1
+	.byte	84
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('trapmf')
+	.sect	'.debug_loc'
+.L531:
+	.word	-1,.L137,0,.L529-.L137
+	.half	1
+	.byte	85
+	.word	0,0
+.L532:
+	.word	-1,.L137,0,.L529-.L137
+	.half	1
+	.byte	86
+	.word	0,0
+.L533:
+	.word	-1,.L137,0,.L529-.L137
+	.half	1
+	.byte	87
+	.word	0,0
+.L534:
+	.word	-1,.L137,0,.L529-.L137
+	.half	2
+	.byte	145,0
+	.word	0,.L529-.L137
+	.half	2
+	.byte	145,0
+	.word	.L625-.L137,.L626-.L137
+	.half	5
+	.byte	144,32,157,32,0
+	.word	.L10-.L137,.L627-.L137
+	.half	5
+	.byte	144,32,157,32,0
+	.word	.L16-.L137,.L12-.L137
+	.half	5
+	.byte	144,32,157,32,0
+	.word	0,0
+.L136:
+	.word	-1,.L137,0,.L529-.L137
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L530:
+	.word	-1,.L137,0,.L529-.L137
+	.half	1
+	.byte	84
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('trimf')
+	.sect	'.debug_loc'
+.L537:
+	.word	-1,.L139,0,.L629-.L139
+	.half	1
+	.byte	85
+	.word	0,0
+.L538:
+	.word	-1,.L139,0,.L629-.L139
+	.half	1
+	.byte	86
+	.word	.L630-.L139,.L629-.L139
+	.half	1
+	.byte	87
+	.word	0,0
+.L539:
+	.word	-1,.L139,0,.L630-.L139
+	.half	1
+	.byte	87
+	.word	0,0
+.L138:
+	.word	-1,.L139,0,.L628-.L139
+	.half	2
+	.byte	138,0
+	.word	.L628-.L139,.L535-.L139
+	.half	2
+	.byte	138,8
+	.word	.L535-.L139,.L535-.L139
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L536:
+	.word	-1,.L139,0,.L629-.L139
+	.half	1
+	.byte	84
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('zmf')
+	.sect	'.debug_loc'
+.L542:
+	.word	-1,.L141,0,.L631-.L141
+	.half	1
+	.byte	85
+	.word	.L23-.L141,.L634-.L141
+	.half	1
+	.byte	85
+	.word	.L26-.L141,.L22-.L141
+	.half	1
+	.byte	85
+	.word	0,0
+.L543:
+	.word	-1,.L141,0,.L632-.L141
+	.half	1
+	.byte	86
+	.word	.L23-.L141,.L635-.L141
+	.half	1
+	.byte	86
+	.word	.L26-.L141,.L22-.L141
+	.half	1
+	.byte	86
+	.word	0,0
+.L541:
+	.word	-1,.L141,0,.L633-.L141
+	.half	1
+	.byte	84
+	.word	.L23-.L141,.L636-.L141
+	.half	1
+	.byte	84
+	.word	.L26-.L141,.L22-.L141
+	.half	1
+	.byte	84
+	.word	0,0
+.L140:
+	.word	-1,.L141,0,.L540-.L141
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_frame',debug
+	.sect	'.debug_frame'
+.L1397:
+	.word	48
+	.word	-1
+	.byte	3,0,2,1,27,12,26,0,8,26,8,27,8,30,8,29,8,28,8,16,8,17,8,24,8,25,8,31,8,32,8,33,8,34,8,35,8,36,8,37,8,38
+	.byte	8,39
+	.sdecl	'.debug_frame',debug,cluster('fuzzy_init')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L1397,.L125,.L359-.L125
+	.sdecl	'.debug_frame',debug,cluster('delete_fuzzy')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L1397,.L127,.L514-.L127
+	.sdecl	'.debug_frame',debug,cluster('fuzzy_params_init')
+	.sect	'.debug_frame'
+	.word	20
+	.word	.L1397,.L129,.L364-.L129
+	.byte	8,18,8,19,8,23,0,0
+	.sdecl	'.debug_frame',debug,cluster('gaussmf')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L1397,.L131,.L516-.L131
+	.sdecl	'.debug_frame',debug,cluster('gbellmf')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L1397,.L133,.L520-.L133
+	.sdecl	'.debug_frame',debug,cluster('sigmf')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L1397,.L135,.L525-.L135
+	.sdecl	'.debug_frame',debug,cluster('trapmf')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L1397,.L137,.L529-.L137
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('trimf')
+	.sect	'.debug_frame'
+	.word	36
+	.word	.L1397,.L139,.L535-.L139
+	.byte	4
+	.word	(.L628-.L139)/2
+	.byte	19,8,22,26,3,19,138,8,4
+	.word	(.L535-.L628)/2
+	.byte	19,0,8,26,0,0
+	.sdecl	'.debug_frame',debug,cluster('zmf')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L1397,.L141,.L540-.L141
+	.sdecl	'.debug_frame',debug,cluster('mf')
+	.sect	'.debug_frame'
+	.word	36
+	.word	.L1397,.L143,.L544-.L143
+	.byte	4
+	.word	(.L637-.L143)/2
+	.byte	19,8,22,26,3,19,138,8,4
+	.word	(.L544-.L637)/2
+	.byte	19,0,8,26,0,0
+	.sdecl	'.debug_frame',debug,cluster('or')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L1397,.L145,.L548-.L145
+	.sdecl	'.debug_frame',debug,cluster('and')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L1397,.L147,.L552-.L147
+	.sdecl	'.debug_frame',debug,cluster('equilibrium')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L1397,.L149,.L556-.L149
+	.sdecl	'.debug_frame',debug,cluster('fo')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L1397,.L151,.L560-.L151
+	.sdecl	'.debug_frame',debug,cluster('moc')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L1397,.L153,.L564-.L153
+	.sdecl	'.debug_frame',debug,cluster('df')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L1397,.L155,.L588-.L155
+	.sdecl	'.debug_frame',debug,cluster('fuzzy_control')
+	.sect	'.debug_frame'
+	.word	36
+	.word	.L1397,.L157,.L377-.L157
+	.byte	4
+	.word	(.L700-.L157)/2
+	.byte	19,248,0,22,26,4,19,138,248,0,4
+	.word	(.L377-.L700)/2
+	.byte	19,0,8,26
+	.sdecl	'.debug_frame',debug,cluster('raw_fuzzy_pid_init')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L1397,.L159,.L424-.L159
+	.sdecl	'.debug_frame',debug,cluster('fuzzy_pid_init')
+	.sect	'.debug_frame'
+	.word	36
+	.word	.L1397,.L161,.L449-.L161
+	.byte	4
+	.word	(.L760-.L161)/2
+	.byte	19,56,22,26,3,19,138,56,4
+	.word	(.L449-.L760)/2
+	.byte	19,0,8,26,0,0
+	.sdecl	'.debug_frame',debug,cluster('raw_pid_init')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L1397,.L163,.L410-.L163
+	.sdecl	'.debug_frame',debug,cluster('pid_init')
+	.sect	'.debug_frame'
+	.word	36
+	.word	.L1397,.L165,.L447-.L165
+	.byte	4
+	.word	(.L783-.L165)/2
+	.byte	19,32,22,26,3,19,138,32,4
+	.word	(.L447-.L783)/2
+	.byte	19,0,8,26,0,0
+	.sdecl	'.debug_frame',debug,cluster('round_user')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L1397,.L167,.L594-.L167
+	.sdecl	'.debug_frame',debug,cluster('limit')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L1397,.L169,.L596-.L169
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('fuzzy_pid_control')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L1397,.L171,.L485-.L171
+	.sdecl	'.debug_frame',debug,cluster('pid_control')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L1397,.L173,.L479-.L173
+	.sdecl	'.debug_frame',debug,cluster('delete_pid')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L1397,.L175,.L506-.L175
+	.sdecl	'.debug_frame',debug,cluster('delete_pid_vector')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L1397,.L177,.L508-.L177
+	.sdecl	'.debug_frame',debug,cluster('pid_vector_init')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L1397,.L179,.L458-.L179
+	.sdecl	'.debug_frame',debug,cluster('fuzzy_pid_vector_init')
+	.sect	'.debug_frame'
+	.word	36
+	.word	.L1397,.L181,.L466-.L181
+	.byte	4
+	.word	(.L816-.L181)/2
+	.byte	19,8,22,26,3,19,138,8,4
+	.word	(.L466-.L816)/2
+	.byte	19,0,8,26,0,0
+	.sdecl	'.debug_frame',debug,cluster('direct_control')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L1397,.L183,.L491-.L183
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('fuzzy_pid_motor_pwd_output')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L1397,.L185,.L501-.L185
+	.sdecl	'.debug_frame',debug,cluster('pid_motor_pwd_output')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L1397,.L187,.L496-.L187
+	; Module end

@@ -1,0 +1,779 @@
+	; Module start
+	.compiler_version	"TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler v1.1r8 Build 22011964"
+	.compiler_invocation	"ctc -f cc24840a --dep-file=zf_device_type.d -c99 --fp-model=1cFLNRSTZ -D__CPU__=tc26xb -D__CPU_TC26XB__ --core=tc1.6.x -D__CPU__=tc26xb -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18) -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\API -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\BSP -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\FATFS -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\FATFS\\\\exfuns -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\FATFS\\\\src -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\MALLOC -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Configurations -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Infra -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Platform -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Platform\\\\Tricore -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Platform\\\\Tricore\\\\Compilers -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Sfr -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Sfr\\\\TC26B -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Sfr\\\\TC26B\\\\_Reg -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\If -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\If\\\\Ccu6If -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\StdIf -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Bsp -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Comm -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\General -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Math -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Time -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\_Utilities -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Asc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Lin -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Spi -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6 -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Icu -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\PwmBc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\PwmHl -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\TPwm -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Timer -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\TimerWithTrigger -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cif -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cif\\\\Cam -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cif\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\CStart -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Irq -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Trap -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma\\\\Dma -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc\\\\Dsadc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc\\\\Rdc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dts -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dts\\\\Dts -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dts\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Emem -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Emem\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eray -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eray\\\\Eray -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eray\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eth -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eth\\\\Phy_Pef7071 -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eth\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fce -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fce\\\\Crc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fce\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fft -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fft\\\\Fft -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fft\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Flash -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Flash\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12 -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12\\\\IncrEnc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom\\\\Pwm -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom\\\\PwmHl -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom\\\\Timer -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tim -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tim\\\\In -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom\\\\Pwm -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom\\\\PwmHl -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom\\\\Timer -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Trig -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Hssl -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Hssl\\\\Hssl -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Hssl\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\I2c -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\I2c\\\\I2c -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\I2c\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Iom -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Iom\\\\Driver -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Iom\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Msc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Msc\\\\Msc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Msc\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Mtu -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Mtu\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Multican -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Multican\\\\Can -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Multican\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port\\\\Io -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5 -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5\\\\Psi5 -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5s -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5s\\\\Psi5s -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5s\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\SpiMaster -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\SpiSlave -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Scu -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Scu\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Sent -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Sent\\\\Sent -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Sent\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Smu -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Smu\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Src -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Src\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm\\\\Timer -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc\\\\Adc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Impl -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib\\\\DataHandling -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib\\\\InternalMux -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_PinMap -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\zf_common -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\zf_device -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\zf_driver -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\user -g2 -w544 -w557 -t4 --language=+volatile -N0 -O0 -Y0 -Z0 --compact-max-size=200 --misrac-version=2004 -o libraries/zf_device/zf_device_type.src ../libraries/zf_device/zf_device_type.c"
+	.compiler_name		"ctc"
+	;source	'../libraries/zf_device/zf_device_type.c'
+
+	
+$TC16X
+	
+	.sdecl	'.text.zf_device_type.type_default_callback',code,cluster('type_default_callback')
+	.sect	'.text.zf_device_type.type_default_callback'
+	.align	2
+	
+; Function type_default_callback
+.L12:
+type_default_callback:	.type	func
+	ret
+.L61:
+	
+__type_default_callback_function_end:
+	.size	type_default_callback,__type_default_callback_function_end-type_default_callback
+.L35:
+	; End of function
+	
+	.sdecl	'.text.zf_device_type.set_camera_type',code,cluster('set_camera_type')
+	.sect	'.text.zf_device_type.set_camera_type'
+	.align	2
+	
+	.global	set_camera_type
+; Function set_camera_type
+.L14:
+set_camera_type:	.type	func
+	movh.a	a15,#@his(camera_type)
+	lea	a15,[a15]@los(camera_type)
+.L70:
+	st.b	[a15],d4
+.L71:
+	jnz.a	a4,.L2
+.L72:
+	movh.a	a15,#@his(camera_dma_handler)
+	lea	a15,[a15]@los(camera_dma_handler)
+.L73:
+	movh.a	a2,#@his(type_default_callback)
+	lea	a2,[a2]@los(type_default_callback)
+.L74:
+	st.a	[a15],a2
+.L75:
+	j	.L3
+.L2:
+	movh.a	a15,#@his(camera_dma_handler)
+	lea	a15,[a15]@los(camera_dma_handler)
+.L76:
+	st.a	[a15],a5
+.L3:
+	jnz.a	a5,.L4
+.L77:
+	movh.a	a15,#@his(camera_vsync_handler)
+	lea	a15,[a15]@los(camera_vsync_handler)
+.L78:
+	movh.a	a2,#@his(type_default_callback)
+	lea	a2,[a2]@los(type_default_callback)
+.L79:
+	st.a	[a15],a2
+.L80:
+	j	.L5
+.L4:
+	movh.a	a15,#@his(camera_vsync_handler)
+	lea	a15,[a15]@los(camera_vsync_handler)
+.L81:
+	st.a	[a15],a4
+.L5:
+	jnz.a	a6,.L6
+.L82:
+	movh.a	a15,#@his(camera_uart_handler)
+	lea	a15,[a15]@los(camera_uart_handler)
+.L83:
+	movh.a	a2,#@his(type_default_callback)
+	lea	a2,[a2]@los(type_default_callback)
+.L84:
+	st.a	[a15],a2
+.L85:
+	j	.L7
+.L6:
+	movh.a	a15,#@his(camera_uart_handler)
+	lea	a15,[a15]@los(camera_uart_handler)
+.L86:
+	st.a	[a15],a6
+.L7:
+	ret
+.L50:
+	
+__set_camera_type_function_end:
+	.size	set_camera_type,__set_camera_type_function_end-set_camera_type
+.L25:
+	; End of function
+	
+	.sdecl	'.text.zf_device_type.set_wireless_type',code,cluster('set_wireless_type')
+	.sect	'.text.zf_device_type.set_wireless_type'
+	.align	2
+	
+	.global	set_wireless_type
+; Function set_wireless_type
+.L16:
+set_wireless_type:	.type	func
+	movh.a	a15,#@his(wireless_type)
+	lea	a15,[a15]@los(wireless_type)
+.L91:
+	st.b	[a15],d4
+.L92:
+	jne	d4,#4,.L8
+.L93:
+	movh.a	a15,#@his(wireless_module_uart_handler)
+	lea	a15,[a15]@los(wireless_module_uart_handler)
+.L94:
+	st.a	[a15],a4
+.L95:
+	j	.L9
+.L8:
+	jne	d4,#3,.L10
+.L96:
+	movh.a	a15,#@his(uart_receiver_handler)
+	lea	a15,[a15]@los(uart_receiver_handler)
+.L97:
+	st.a	[a15],a4
+.L10:
+.L9:
+	ret
+.L57:
+	
+__set_wireless_type_function_end:
+	.size	set_wireless_type,__set_wireless_type_function_end-set_wireless_type
+.L30:
+	; End of function
+	
+	.sdecl	'.data.zf_device_type.camera_type',data,cluster('camera_type')
+	.sect	'.data.zf_device_type.camera_type'
+	.global	camera_type
+camera_type:	.type	object
+	.size	camera_type,1
+	.space	1
+	.sdecl	'.data.zf_device_type.camera_dma_handler',data,cluster('camera_dma_handler')
+	.sect	'.data.zf_device_type.camera_dma_handler'
+	.global	camera_dma_handler
+	.align	4
+camera_dma_handler:	.type	object
+	.size	camera_dma_handler,4
+	.word	type_default_callback
+	.sdecl	'.data.zf_device_type.camera_vsync_handler',data,cluster('camera_vsync_handler')
+	.sect	'.data.zf_device_type.camera_vsync_handler'
+	.global	camera_vsync_handler
+	.align	4
+camera_vsync_handler:	.type	object
+	.size	camera_vsync_handler,4
+	.word	type_default_callback
+	.sdecl	'.data.zf_device_type.camera_uart_handler',data,cluster('camera_uart_handler')
+	.sect	'.data.zf_device_type.camera_uart_handler'
+	.global	camera_uart_handler
+	.align	4
+camera_uart_handler:	.type	object
+	.size	camera_uart_handler,4
+	.word	type_default_callback
+	.sdecl	'.data.zf_device_type.uart_receiver_handler',data,cluster('uart_receiver_handler')
+	.sect	'.data.zf_device_type.uart_receiver_handler'
+	.global	uart_receiver_handler
+	.align	4
+uart_receiver_handler:	.type	object
+	.size	uart_receiver_handler,4
+	.word	type_default_callback
+	.sdecl	'.data.zf_device_type.wireless_type',data,cluster('wireless_type')
+	.sect	'.data.zf_device_type.wireless_type'
+	.global	wireless_type
+wireless_type:	.type	object
+	.size	wireless_type,1
+	.space	1
+	.sdecl	'.data.zf_device_type.wireless_module_uart_handler',data,cluster('wireless_module_uart_handler')
+	.sect	'.data.zf_device_type.wireless_module_uart_handler'
+	.global	wireless_module_uart_handler
+	.align	4
+wireless_module_uart_handler:	.type	object
+	.size	wireless_module_uart_handler,4
+	.word	type_default_callback
+	.calls	'__INDIRECT__','type_default_callback'
+	.calls	'type_default_callback','',0
+	.calls	'set_camera_type','',0
+	.extern	__INDIRECT__
+	.calls	'set_wireless_type','',0
+	.sdecl	'.debug_info',debug
+	.sect	'.debug_info'
+.L18:
+	.word	1021
+	.half	3
+	.word	.L19
+	.byte	4
+.L17:
+	.byte	1
+	.byte	'../libraries/zf_device/zf_device_type.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L20
+.L51:
+	.byte	2,1,42,9,1,3
+	.byte	'NO_CAMERE',0,0,3
+	.byte	'CAMERA_BIN_IIC',0,1,3
+	.byte	'CAMERA_BIN_UART',0,2,3
+	.byte	'CAMERA_GRAYSCALE',0,3,3
+	.byte	'CAMERA_COLOR',0,4,0,4,1,1,5
+	.word	274
+	.byte	5
+	.word	274
+.L53:
+	.byte	6
+	.byte	'callback_function',0,1,64,16
+	.word	282
+.L58:
+	.byte	2,1,52,9,1,3
+	.byte	'NO_WIRELESS',0,0,3
+	.byte	'WIRELESS_UART',0,1,3
+	.byte	'BLUETOOTH_CH9141',0,2,3
+	.byte	'RECEIVER_UART',0,3,3
+	.byte	'GPS_TAU1201',0,4,3
+	.byte	'WIFI_UART',0,5,3
+	.byte	'WIFI_SPI',0,6,0,7
+	.byte	'__INDIRECT__',0,2,1,1,1,1,1,8
+	.byte	'short int',0,2,5,6
+	.byte	'__wchar_t',0,2,1,1
+	.word	441
+	.byte	8
+	.byte	'unsigned int',0,4,7,6
+	.byte	'__size_t',0,2,1,1
+	.word	472
+	.byte	8
+	.byte	'int',0,4,5,6
+	.byte	'__ptrdiff_t',0,2,1,1
+	.word	505
+	.byte	9,1,5
+	.word	532
+	.byte	6
+	.byte	'__codeptr',0,2,1,1
+	.word	534
+	.byte	6
+	.byte	'__intptr_t',0,2,1,1
+	.word	505
+	.byte	6
+	.byte	'__uintptr_t',0,2,1,1
+	.word	472
+	.byte	8
+	.byte	'unsigned short int',0,2,7,6
+	.byte	'_iob_flag_t',0,3,82,25
+	.word	596
+	.byte	8
+	.byte	'unsigned char',0,1,8,6
+	.byte	'uint8',0,4,105,29
+	.word	638
+	.byte	6
+	.byte	'uint16',0,4,109,29
+	.word	596
+	.byte	8
+	.byte	'unsigned long int',0,4,7,6
+	.byte	'uint32',0,4,113,29
+	.word	684
+	.byte	8
+	.byte	'unsigned long long int',0,8,7,6
+	.byte	'uint64',0,4,118,29
+	.word	720
+	.byte	6
+	.byte	'sint16',0,4,126,29
+	.word	441
+	.byte	8
+	.byte	'long int',0,4,5,6
+	.byte	'sint32',0,4,131,1,29
+	.word	776
+	.byte	8
+	.byte	'long long int',0,8,5,6
+	.byte	'sint64',0,4,138,1,29
+	.word	804
+	.byte	8
+	.byte	'float',0,4,4,6
+	.byte	'float32',0,4,167,1,29
+	.word	837
+	.byte	10
+	.byte	'void',0,5
+	.word	863
+	.byte	6
+	.byte	'pvoid',0,5,57,28
+	.word	869
+	.byte	6
+	.byte	'Ifx_TickTime',0,5,79,28
+	.word	804
+	.byte	8
+	.byte	'char',0,1,6,6
+	.byte	'int8',0,6,54,29
+	.word	909
+	.byte	6
+	.byte	'int16',0,6,55,29
+	.word	441
+	.byte	6
+	.byte	'int32',0,6,56,29
+	.word	505
+	.byte	6
+	.byte	'int64',0,6,57,29
+	.word	804
+	.byte	6
+	.byte	'camera_type_enum',0,1,50,2
+	.word	187
+	.byte	6
+	.byte	'wireless_type_enum',0,1,61,2
+	.word	313
+	.byte	0
+	.sdecl	'.debug_abbrev',debug
+	.sect	'.debug_abbrev'
+.L19:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,16,6,0,0,2,4,1,58,15,59,15,57,15,11,15,0,0,3,40,0,3,8,28,13,0,0,4
+	.byte	21,0,54,15,39,12,0,0,5,15,0,73,19,0,0,6,22,0,3,8,58,15,59,15,57,15,73,19,0,0,7,46,0,3,8,58,15,59,15,57
+	.byte	15,54,15,63,12,60,12,0,0,8,36,0,3,8,11,15,62,15,0,0,9,21,0,54,15,0,0,10,59,0,3,8,0,0,0
+	.sdecl	'.debug_line',debug
+	.sect	'.debug_line'
+.L20:
+	.word	.L63-.L62
+.L62:
+	.half	3
+	.word	.L65-.L64
+.L64:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1
+	.byte	'D:\\AURIX\\AURIX-Studio-1.10.2\\tools\\Compilers\\Tasking_1.1r8\\ctc\\include\\',0
+	.byte	'D:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Std',0
+	.byte	'D:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\zf_common',0,0
+	.byte	'..\\libraries\\zf_device\\zf_device_type.h',0,0,0,0
+	.byte	'../libraries/zf_device/zf_device_type.c',0,0,0,0
+	.byte	'stdio.h',0,1,0,0
+	.byte	'Platform_Types.h',0,2,0,0
+	.byte	'ifx_types.h',0,2,0,0
+	.byte	'zf_common_typedef.h',0,3,0,0,0
+.L65:
+.L63:
+	.sdecl	'.debug_info',debug,cluster('set_camera_type')
+	.sect	'.debug_info'
+.L21:
+	.word	338
+	.half	3
+	.word	.L22
+	.byte	4,1
+	.byte	'../libraries/zf_device/zf_device_type.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L24,.L23
+	.byte	2
+	.word	.L17
+	.byte	3
+	.byte	'set_camera_type',0,1,66,6,1,1,1
+	.word	.L14,.L50,.L13
+	.byte	4
+	.byte	'type_set',0,1,66,40
+	.word	.L51,.L52
+	.byte	4
+	.byte	'vsync_callback',0,1,66,68
+	.word	.L53,.L54
+	.byte	4
+	.byte	'dma_callback',0,1,66,102
+	.word	.L53,.L55
+	.byte	4
+	.byte	'uart_callback',0,1,66,134,1
+	.word	.L53,.L56
+	.byte	5
+	.word	.L14,.L50
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('set_camera_type')
+	.sect	'.debug_abbrev'
+.L22:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('set_camera_type')
+	.sect	'.debug_line'
+.L23:
+	.word	.L67-.L66
+.L66:
+	.half	3
+	.word	.L69-.L68
+.L68:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/zf_device/zf_device_type.c',0,0,0,0,0
+.L69:
+	.byte	5,5,7,0,5,2
+	.word	.L14
+	.byte	3,195,0,1,5,17,9
+	.half	.L70-.L14
+	.byte	1,5,5,9
+	.half	.L71-.L70
+	.byte	3,1,1,5,33,7,9
+	.half	.L72-.L71
+	.byte	1,5,59,9
+	.half	.L73-.L72
+	.byte	1,5,57,9
+	.half	.L74-.L73
+	.byte	1,5,80,9
+	.half	.L75-.L74
+	.byte	1,5,33,9
+	.half	.L2-.L75
+	.byte	3,1,1,5,57,9
+	.half	.L76-.L2
+	.byte	1,5,5,9
+	.half	.L3-.L76
+	.byte	3,1,1,5,33,7,9
+	.half	.L77-.L3
+	.byte	1,5,59,9
+	.half	.L78-.L77
+	.byte	1,5,57,9
+	.half	.L79-.L78
+	.byte	1,5,80,9
+	.half	.L80-.L79
+	.byte	1,5,33,9
+	.half	.L4-.L80
+	.byte	3,1,1,5,57,9
+	.half	.L81-.L4
+	.byte	1,5,5,9
+	.half	.L5-.L81
+	.byte	3,1,1,5,33,7,9
+	.half	.L82-.L5
+	.byte	1,5,59,9
+	.half	.L83-.L82
+	.byte	1,5,57,9
+	.half	.L84-.L83
+	.byte	1,5,80,9
+	.half	.L85-.L84
+	.byte	1,5,33,9
+	.half	.L6-.L85
+	.byte	3,1,1,5,57,9
+	.half	.L86-.L6
+	.byte	1,5,1,9
+	.half	.L7-.L86
+	.byte	3,1,1,7,9
+	.half	.L25-.L7
+	.byte	0,1,1
+.L67:
+	.sdecl	'.debug_ranges',debug,cluster('set_camera_type')
+	.sect	'.debug_ranges'
+.L24:
+	.word	-1,.L14,0,.L25-.L14,0,0
+	.sdecl	'.debug_info',debug,cluster('set_wireless_type')
+	.sect	'.debug_info'
+.L26:
+	.word	287
+	.half	3
+	.word	.L27
+	.byte	4,1
+	.byte	'../libraries/zf_device/zf_device_type.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L29,.L28
+	.byte	2
+	.word	.L17
+	.byte	3
+	.byte	'set_wireless_type',0,1,84,6,1,1,1
+	.word	.L16,.L57,.L15
+	.byte	4
+	.byte	'type_set',0,1,84,44
+	.word	.L58,.L59
+	.byte	4
+	.byte	'uart_callback',0,1,84,72
+	.word	.L53,.L60
+	.byte	5
+	.word	.L16,.L57
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('set_wireless_type')
+	.sect	'.debug_abbrev'
+.L27:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('set_wireless_type')
+	.sect	'.debug_line'
+.L28:
+	.word	.L88-.L87
+.L87:
+	.half	3
+	.word	.L90-.L89
+.L89:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/zf_device/zf_device_type.c',0,0,0,0,0
+.L90:
+	.byte	5,5,7,0,5,2
+	.word	.L16
+	.byte	3,213,0,1,5,19,9
+	.half	.L91-.L16
+	.byte	1,5,5,9
+	.half	.L92-.L91
+	.byte	3,1,1,7,9
+	.half	.L93-.L92
+	.byte	3,1,1,5,34,9
+	.half	.L94-.L93
+	.byte	1,5,49,9
+	.half	.L95-.L94
+	.byte	1,5,10,9
+	.half	.L8-.L95
+	.byte	3,1,1,5,5,7,9
+	.half	.L96-.L8
+	.byte	3,1,1,5,27,9
+	.half	.L97-.L96
+	.byte	1,5,1,9
+	.half	.L9-.L97
+	.byte	3,1,1,7,9
+	.half	.L30-.L9
+	.byte	0,1,1
+.L88:
+	.sdecl	'.debug_ranges',debug,cluster('set_wireless_type')
+	.sect	'.debug_ranges'
+.L29:
+	.word	-1,.L16,0,.L30-.L16,0,0
+	.sdecl	'.debug_info',debug,cluster('type_default_callback')
+	.sect	'.debug_info'
+.L31:
+	.word	243
+	.half	3
+	.word	.L32
+	.byte	4,1
+	.byte	'../libraries/zf_device/zf_device_type.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L34,.L33
+	.byte	2
+	.word	.L17
+	.byte	3
+	.byte	'type_default_callback',0,1,55,13,1,1
+	.word	.L12,.L61,.L11
+	.byte	4
+	.word	.L12,.L61
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('type_default_callback')
+	.sect	'.debug_abbrev'
+.L32:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,17,1,18,1,64,6,0,0,4,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('type_default_callback')
+	.sect	'.debug_line'
+.L33:
+	.word	.L99-.L98
+.L98:
+	.half	3
+	.word	.L101-.L100
+.L100:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/zf_device/zf_device_type.c',0,0,0,0,0
+.L101:
+	.byte	5,1,7,0,5,2
+	.word	.L12
+	.byte	3,57,1,7,9
+	.half	.L35-.L12
+	.byte	0,1,1
+.L99:
+	.sdecl	'.debug_ranges',debug,cluster('type_default_callback')
+	.sect	'.debug_ranges'
+.L34:
+	.word	-1,.L12,0,.L35-.L12,0,0
+	.sdecl	'.debug_info',debug,cluster('wireless_type')
+	.sect	'.debug_info'
+.L36:
+	.word	214
+	.half	3
+	.word	.L37
+	.byte	4,1
+	.byte	'../libraries/zf_device/zf_device_type.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1,2
+	.word	.L17
+	.byte	3
+	.byte	'wireless_type',0,2,45,21
+	.word	.L58
+	.byte	1,5,3
+	.word	wireless_type
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('wireless_type')
+	.sect	'.debug_abbrev'
+.L37:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('wireless_module_uart_handler')
+	.sect	'.debug_info'
+.L38:
+	.word	229
+	.half	3
+	.word	.L39
+	.byte	4,1
+	.byte	'../libraries/zf_device/zf_device_type.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1,2
+	.word	.L17
+	.byte	3
+	.byte	'wireless_module_uart_handler',0,2,46,21
+	.word	.L53
+	.byte	1,5,3
+	.word	wireless_module_uart_handler
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('wireless_module_uart_handler')
+	.sect	'.debug_abbrev'
+.L39:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('uart_receiver_handler')
+	.sect	'.debug_info'
+.L40:
+	.word	222
+	.half	3
+	.word	.L41
+	.byte	4,1
+	.byte	'../libraries/zf_device/zf_device_type.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1,2
+	.word	.L17
+	.byte	3
+	.byte	'uart_receiver_handler',0,2,44,21
+	.word	.L53
+	.byte	1,5,3
+	.word	uart_receiver_handler
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('uart_receiver_handler')
+	.sect	'.debug_abbrev'
+.L41:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('camera_type')
+	.sect	'.debug_info'
+.L42:
+	.word	212
+	.half	3
+	.word	.L43
+	.byte	4,1
+	.byte	'../libraries/zf_device/zf_device_type.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1,2
+	.word	.L17
+	.byte	3
+	.byte	'camera_type',0,2,40,21
+	.word	.L51
+	.byte	1,5,3
+	.word	camera_type
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('camera_type')
+	.sect	'.debug_abbrev'
+.L43:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('camera_dma_handler')
+	.sect	'.debug_info'
+.L44:
+	.word	219
+	.half	3
+	.word	.L45
+	.byte	4,1
+	.byte	'../libraries/zf_device/zf_device_type.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1,2
+	.word	.L17
+	.byte	3
+	.byte	'camera_dma_handler',0,2,41,21
+	.word	.L53
+	.byte	1,5,3
+	.word	camera_dma_handler
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('camera_dma_handler')
+	.sect	'.debug_abbrev'
+.L45:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('camera_vsync_handler')
+	.sect	'.debug_info'
+.L46:
+	.word	221
+	.half	3
+	.word	.L47
+	.byte	4,1
+	.byte	'../libraries/zf_device/zf_device_type.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1,2
+	.word	.L17
+	.byte	3
+	.byte	'camera_vsync_handler',0,2,42,21
+	.word	.L53
+	.byte	1,5,3
+	.word	camera_vsync_handler
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('camera_vsync_handler')
+	.sect	'.debug_abbrev'
+.L47:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('camera_uart_handler')
+	.sect	'.debug_info'
+.L48:
+	.word	220
+	.half	3
+	.word	.L49
+	.byte	4,1
+	.byte	'../libraries/zf_device/zf_device_type.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1,2
+	.word	.L17
+	.byte	3
+	.byte	'camera_uart_handler',0,2,43,21
+	.word	.L53
+	.byte	1,5,3
+	.word	camera_uart_handler
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('camera_uart_handler')
+	.sect	'.debug_abbrev'
+.L49:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_loc',debug,cluster('set_camera_type')
+	.sect	'.debug_loc'
+.L55:
+	.word	-1,.L14,0,.L50-.L14
+	.half	1
+	.byte	101
+	.word	0,0
+.L13:
+	.word	-1,.L14,0,.L50-.L14
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L52:
+	.word	-1,.L14,0,.L50-.L14
+	.half	1
+	.byte	84
+	.word	0,0
+.L56:
+	.word	-1,.L14,0,.L50-.L14
+	.half	1
+	.byte	102
+	.word	0,0
+.L54:
+	.word	-1,.L14,0,.L50-.L14
+	.half	1
+	.byte	100
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('set_wireless_type')
+	.sect	'.debug_loc'
+.L15:
+	.word	-1,.L16,0,.L57-.L16
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L59:
+	.word	-1,.L16,0,.L57-.L16
+	.half	1
+	.byte	84
+	.word	0,0
+.L60:
+	.word	-1,.L16,0,.L57-.L16
+	.half	1
+	.byte	100
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('type_default_callback')
+	.sect	'.debug_loc'
+.L11:
+	.word	-1,.L12,0,.L61-.L12
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_frame',debug
+	.sect	'.debug_frame'
+.L102:
+	.word	48
+	.word	-1
+	.byte	3,0,2,1,27,12,26,0,8,26,8,27,8,30,8,29,8,28,8,16,8,17,8,24,8,25,8,31,8,32,8,33,8,34,8,35,8,36,8,37,8,38
+	.byte	8,39
+	.sdecl	'.debug_frame',debug,cluster('type_default_callback')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L102,.L12,.L61-.L12
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('set_camera_type')
+	.sect	'.debug_frame'
+	.word	16
+	.word	.L102,.L14,.L50-.L14
+	.byte	8,19,8,23
+	.sdecl	'.debug_frame',debug,cluster('set_wireless_type')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L102,.L16,.L57-.L16
+	.byte	8,18,8,19,8,21,8,22,8,23,0,0
+	; Module end

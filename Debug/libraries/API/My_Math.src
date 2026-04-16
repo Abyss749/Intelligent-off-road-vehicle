@@ -1,0 +1,2461 @@
+	; Module start
+	.compiler_version	"TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler v1.1r8 Build 22011964"
+	.compiler_invocation	"ctc -f cc30884a --dep-file=My_Math.d -c99 --fp-model=1cFLNRSTZ -D__CPU__=tc26xb -D__CPU_TC26XB__ --core=tc1.6.x -D__CPU__=tc26xb -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18) -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\API -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\BSP -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\FATFS -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\FATFS\\\\exfuns -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\FATFS\\\\src -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\MALLOC -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Configurations -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Infra -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Platform -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Platform\\\\Tricore -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Platform\\\\Tricore\\\\Compilers -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Sfr -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Sfr\\\\TC26B -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Sfr\\\\TC26B\\\\_Reg -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\If -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\If\\\\Ccu6If -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\StdIf -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Bsp -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Comm -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\General -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Math -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Time -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\_Utilities -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Asc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Lin -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Spi -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6 -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Icu -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\PwmBc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\PwmHl -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\TPwm -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Timer -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\TimerWithTrigger -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cif -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cif\\\\Cam -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cif\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\CStart -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Irq -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Trap -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma\\\\Dma -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc\\\\Dsadc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc\\\\Rdc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dsadc\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dts -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dts\\\\Dts -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dts\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Emem -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Emem\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eray -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eray\\\\Eray -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eray\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eth -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eth\\\\Phy_Pef7071 -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Eth\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fce -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fce\\\\Crc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fce\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fft -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fft\\\\Fft -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Fft\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Flash -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Flash\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12 -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12\\\\IncrEnc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom\\\\Pwm -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom\\\\PwmHl -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom\\\\Timer -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tim -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tim\\\\In -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom\\\\Pwm -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom\\\\PwmHl -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Tom\\\\Timer -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Trig -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Hssl -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Hssl\\\\Hssl -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Hssl\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\I2c -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\I2c\\\\I2c -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\I2c\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Iom -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Iom\\\\Driver -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Iom\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Msc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Msc\\\\Msc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Msc\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Mtu -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Mtu\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Multican -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Multican\\\\Can -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Multican\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port\\\\Io -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5 -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5\\\\Psi5 -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5s -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5s\\\\Psi5s -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Psi5s\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\SpiMaster -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\SpiSlave -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Scu -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Scu\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Sent -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Sent\\\\Sent -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Sent\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Smu -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Smu\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Src -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Src\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm\\\\Timer -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc\\\\Adc -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc\\\\Std -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Impl -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib\\\\DataHandling -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib\\\\InternalMux -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_PinMap -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\zf_common -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\zf_device -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\libraries\\\\zf_driver -ID:\\\\Access\\\\last\\\\OffRoadProject_AutoRecord(18)\\\\user -g2 -w544 -w557 -t4 --language=+volatile -N0 -O0 -Y0 -Z0 --compact-max-size=200 --misrac-version=2004 -o libraries/API/My_Math.src ../libraries/API/My_Math.c"
+	.compiler_name		"ctc"
+	;source	'../libraries/API/My_Math.c'
+
+	
+$TC16X
+	.sdecl	'.rodata.My_Math..1.cnt',data,rom
+	.sect	'.rodata.My_Math..1.cnt'
+	.align	4
+.1.cnt:	.type	object
+	.size	.1.cnt,8
+	.word	1073741824,1073291771
+	
+	.sdecl	'.text.My_Math.myMath_sqrt',code,cluster('myMath_sqrt')
+	.sect	'.text.My_Math.myMath_sqrt'
+	.align	2
+	
+	.global	myMath_sqrt
+; Function myMath_sqrt
+.L62:
+myMath_sqrt:	.type	func
+	movh	d15,#16320
+.L211:
+	movh	d0,#16128
+.L280:
+	mul.f	d1,d4,d0
+.L213:
+	mov	d0,#23007
+	addih	d0,d0,#24375
+.L281:
+	sha	d2,d4,#-1
+.L215:
+	sub	d0,d2
+.L282:
+	mul.f	d2,d1,d0
+.L283:
+	msub.f	d2,d15,d2,d0
+.L284:
+	mul.f	d0,d0,d2
+.L216:
+	mul.f	d1,d1,d0
+.L214:
+	msub.f	d15,d15,d1,d0
+.L212:
+	mul.f	d15,d0,d15
+.L217:
+	mul.f	d2,d4,d15
+.L285:
+	j	.L2
+.L2:
+	ret
+.L152:
+	
+__myMath_sqrt_function_end:
+	.size	myMath_sqrt,__myMath_sqrt_function_end-myMath_sqrt
+.L93:
+	; End of function
+	
+	.sdecl	'.text.My_Math.myMath_fast_atan2',code,cluster('myMath_fast_atan2')
+	.sect	'.text.My_Math.myMath_fast_atan2'
+	.align	2
+	
+	.global	myMath_fast_atan2
+; Function myMath_fast_atan2
+.L64:
+myMath_fast_atan2:	.type	func
+	mov	d15,#0
+.L290:
+	cmp.f	d15,d4,d15
+	jnz.t	d15:1,.L3
+.L291:
+	mov	d15,#0
+.L292:
+	cmp.f	d15,d5,d15
+	extr.u	d15,d15,#1,#1
+	jeq	d15,#0,.L4
+.L3:
+	mov	d2,#0
+.L218:
+	j	.L5
+.L4:
+	mov	d15,#0
+	cmp.f	d15,d4,d15
+	jnz.t	d15:2,.L6
+	insn.t	d2,d4:31,d4:31
+	j	.L7
+.L6:
+	mov	d2,d4
+.L7:
+	mov	d15,#0
+	cmp.f	d15,d5,d15
+	jnz.t	d15:2,.L8
+	insn.t	d6,d5:31,d5:31
+	j	.L9
+.L8:
+	mov	d6,d5
+.L9:
+	cmp.f	d15,d2,d6
+	jnz.t	d15:0,.L10
+.L293:
+	div.f	d0,d6,d2
+.L219:
+	j	.L11
+.L10:
+	div.f	d0,d2,d6
+.L11:
+	mov.u	d15,#32897
+	addih	d15,d15,#15232
+.L294:
+	cmp.f	d15,d0,d15
+	jnz.t	d15:0,.L12
+.L295:
+	movh	d15,#17280
+.L296:
+	mul.f	d15,d0,d15
+.L297:
+	movh	d0,#16128
+.L220:
+	sub.f	d0,d15,d0
+.L221:
+	ftoiz	d1,d0
+.L223:
+	itof	d15,d1
+.L298:
+	sub.f	d0,d0,d15
+.L299:
+	mul	d15,d1,#4
+.L300:
+	movh.a	a15,#@his(fast_atan_table)
+	lea	a15,[a15]@los(fast_atan_table)
+.L301:
+	addsc.a	a15,a15,d15,#0
+	ld.w	d3,[a15]
+.L224:
+	add	d15,d1,#1
+.L302:
+	mul	d15,d15,#4
+.L303:
+	movh.a	a15,#@his(fast_atan_table)
+	lea	a15,[a15]@los(fast_atan_table)
+.L304:
+	addsc.a	a15,a15,d15,#0
+	ld.w	d7,[a15]
+.L305:
+	mul	d15,d1,#4
+.L306:
+	movh.a	a15,#@his(fast_atan_table)
+	lea	a15,[a15]@los(fast_atan_table)
+.L307:
+	addsc.a	a15,a15,d15,#0
+	ld.w	d15,[a15]
+.L308:
+	sub.f	d15,d7,d15
+.L309:
+	madd.f	d0,d3,d15,d0
+.L222:
+	j	.L13
+.L12:
+.L13:
+	cmp.f	d15,d6,d2
+	extr.u	d15,d15,#2,#1
+.L310:
+	jeq	d15,#0,.L14
+.L311:
+	mov	d15,#0
+.L312:
+	cmp.f	d15,d5,d15
+	and	d15,#6
+	ne	d15,d15,#0
+.L313:
+	jeq	d15,#0,.L15
+.L314:
+	mov	d15,#0
+.L315:
+	cmp.f	d15,d4,d15
+	and	d15,#6
+	ne	d15,d15,#0
+.L316:
+	jne	d15,#0,.L16
+.L317:
+	insn.t	d2,d0:31,d0:31
+.L225:
+	j	.L17
+.L16:
+	mov	d2,d0
+.L17:
+	j	.L18
+.L15:
+	mov	d1,#4059
+.L226:
+	addih	d1,d1,#16457
+.L318:
+	mov	d15,#0
+.L319:
+	cmp.f	d15,d4,d15
+	and	d15,#6
+	ne	d15,d15,#0
+.L320:
+	jne	d15,#0,.L19
+.L321:
+	sub.f	d2,d0,d1
+.L227:
+	j	.L20
+.L19:
+	sub.f	d2,d1,d0
+.L20:
+.L18:
+	j	.L21
+.L14:
+	mov	d15,#0
+.L322:
+	cmp.f	d15,d4,d15
+	and	d15,#6
+	ne	d15,d15,#0
+.L323:
+	jeq	d15,#0,.L22
+.L324:
+	mov	d1,#4059
+.L228:
+	addih	d1,d1,#16329
+.L325:
+	mov	d15,#0
+.L326:
+	cmp.f	d15,d5,d15
+	and	d15,#6
+	ne	d15,d15,#0
+.L327:
+	jne	d15,#0,.L23
+.L328:
+	add.f	d2,d1,d0
+.L229:
+	j	.L24
+.L23:
+	sub.f	d2,d1,d0
+.L24:
+	j	.L25
+.L22:
+	mov	d1,#4059
+.L230:
+	addih	d1,d1,#49097
+.L329:
+	mov	d15,#0
+.L330:
+	cmp.f	d15,d5,d15
+	and	d15,#6
+	ne	d15,d15,#0
+.L331:
+	jne	d15,#0,.L26
+.L332:
+	sub.f	d2,d1,d0
+.L231:
+	j	.L27
+.L26:
+	add.f	d2,d1,d0
+.L27:
+.L25:
+.L21:
+.L5:
+	j	.L28
+.L28:
+	ret
+.L160:
+	
+__myMath_fast_atan2_function_end:
+	.size	myMath_fast_atan2,__myMath_fast_atan2_function_end-myMath_fast_atan2
+.L98:
+	; End of function
+	
+	.sdecl	'.text.My_Math.myMath_atan',code,cluster('myMath_atan')
+	.sect	'.text.My_Math.myMath_atan'
+	.align	2
+	
+	.global	myMath_atan
+; Function myMath_atan
+.L66:
+myMath_atan:	.type	func
+	mov	d15,d4
+.L234:
+	mov	d4,d5
+.L232:
+	mov	d5,d15
+.L233:
+	call	myMath_fast_atan2
+.L235:
+	j	.L29
+.L29:
+	ret
+.L171:
+	
+__myMath_atan_function_end:
+	.size	myMath_atan,__myMath_atan_function_end-myMath_atan
+.L103:
+	; End of function
+	
+	.sdecl	'.text.My_Math.myMath_mx_sin',code,cluster('myMath_mx_sin')
+	.sect	'.text.My_Math.myMath_mx_sin'
+	.align	2
+	
+	.global	myMath_mx_sin
+; Function myMath_mx_sin
+.L68:
+myMath_mx_sin:	.type	func
+	mov	d15,#0
+.L341:
+	cmp.f	d15,d4,d15
+	jnz.t	d15:0,.L30
+.L342:
+	mov.u	d15,#63875
+	addih	d15,d15,#16290
+.L343:
+	mov.u	d0,#33147
+	addih	d0,d0,#16079
+.L344:
+	msub.f	d15,d15,d4,d0
+.L345:
+	mul.f	d15,d4,d15
+.L236:
+	j	.L31
+.L30:
+	mov.u	d15,#33147
+	addih	d15,d15,#16079
+.L346:
+	mov.u	d0,#63875
+	addih	d0,d0,#16290
+.L347:
+	madd.f	d15,d0,d4,d15
+.L348:
+	mul.f	d15,d4,d15
+.L31:
+	mov	d0,#0
+.L349:
+	cmp.f	d0,d15,d0
+	jnz.t	d0:0,.L32
+.L350:
+	movh	d0,#16256
+.L351:
+	sub.f	d0,d15,d0
+.L352:
+	mov	d1,#26214
+	addih	d1,d1,#15974
+.L353:
+	movh	d2,#16256
+.L354:
+	madd.f	d0,d2,d0,d1
+.L355:
+	mul.f	d2,d15,d0
+.L237:
+	j	.L33
+.L32:
+	movh	d0,#16256
+.L356:
+	add.f	d0,d15,d0
+.L357:
+	mov	d1,#26214
+	addih	d1,d1,#48742
+.L358:
+	movh	d2,#16256
+.L359:
+	madd.f	d0,d2,d0,d1
+.L360:
+	mul.f	d2,d15,d0
+.L33:
+	j	.L34
+.L34:
+	ret
+.L174:
+	
+__myMath_mx_sin_function_end:
+	.size	myMath_mx_sin,__myMath_mx_sin_function_end-myMath_mx_sin
+.L108:
+	; End of function
+	
+	.sdecl	'.text.My_Math.myMath_sin',code,cluster('myMath_sin')
+	.sect	'.text.My_Math.myMath_sin'
+	.align	2
+	
+	.global	myMath_sin
+; Function myMath_sin
+.L70:
+myMath_sin:	.type	func
+	mov	d8,#1
+.L239:
+	mov	d15,#4058
+	addih	d15,d15,#16457
+.L365:
+	cmp.f	d15,d4,d15
+	and	d15,#6
+	ne	d15,d15,#0
+.L366:
+	jeq	d15,#0,.L35
+.L367:
+	mov	d15,#4058
+	addih	d15,d15,#16457
+.L368:
+	sub.f	d4,d4,d15
+.L369:
+	mov	d8,#-1
+.L35:
+	call	myMath_mx_sin
+.L238:
+	itof	d15,d8
+.L370:
+	mul.f	d2,d2,d15
+.L371:
+	j	.L36
+.L36:
+	ret
+.L177:
+	
+__myMath_sin_function_end:
+	.size	myMath_sin,__myMath_sin_function_end-myMath_sin
+.L113:
+	; End of function
+	
+	.sdecl	'.text.My_Math.myMath_cos',code,cluster('myMath_cos')
+	.sect	'.text.My_Math.myMath_cos'
+	.align	2
+	
+	.global	myMath_cos
+; Function myMath_cos
+.L72:
+myMath_cos:	.type	func
+	mov	d8,#1
+.L241:
+	call	__f_ftod
+.L240:
+	mov	e4,d3,d2
+.L376:
+	movh.a	a15,#@his(.1.cnt)
+	lea	a15,[a15]@los(.1.cnt)
+	ld.d	e6,[a15]0
+.L377:
+	call	__d_add
+	mov	e4,d3,d2
+	call	__d_dtof
+.L378:
+	mov	d15,#4058
+	addih	d15,d15,#16457
+.L242:
+	cmp.f	d15,d2,d15
+.L243:
+	and	d15,#6
+	ne	d15,d15,#0
+.L379:
+	jeq	d15,#0,.L37
+.L380:
+	mov	d8,#-1
+.L381:
+	mov	d15,#4058
+	addih	d15,d15,#16457
+.L244:
+	sub.f	d2,d2,d15
+.L37:
+	mov	d4,d2
+.L245:
+	call	myMath_sin
+.L246:
+	itof	d15,d8
+.L382:
+	mul.f	d2,d2,d15
+.L383:
+	j	.L38
+.L38:
+	ret
+.L181:
+	
+__myMath_cos_function_end:
+	.size	myMath_cos,__myMath_cos_function_end-myMath_cos
+.L118:
+	; End of function
+	
+	.sdecl	'.text.My_Math.myMath_linear_interpolation',code,cluster('myMath_linear_interpolation')
+	.sect	'.text.My_Math.myMath_linear_interpolation'
+	.align	2
+	
+	.global	myMath_linear_interpolation
+; Function myMath_linear_interpolation
+.L74:
+myMath_linear_interpolation:	.type	func
+	add	d5,#-1
+.L247:
+	extr.u	d0,d5,#0,#8
+.L248:
+	j	.L39
+.L40:
+	mov	d15,#0
+	cmp.f	d15,d4,d15
+	jnz.t	d15:2,.L41
+	insn.t	d1,d4:31,d4:31
+	j	.L42
+.L41:
+	mov	d1,d4
+.L42:
+	mul	d15,d0,#4
+	addsc.a	a15,a4,d15,#0
+	ld.w	d15,[a15]
+.L388:
+	cmp.f	d15,d1,d15
+	extr.u	d15,d15,#2,#1
+.L389:
+	jeq	d15,#0,.L43
+.L390:
+	mov	d15,#0
+.L391:
+	cmp.f	d15,d4,d15
+	extr.u	d15,d15,#0,#1
+.L392:
+	jeq	d15,#0,.L44
+.L393:
+	mul	d15,d0,#4
+	addsc.a	a15,a5,d15,#0
+	ld.w	d15,[a15]
+.L394:
+	insn.t	d2,d15:31,d15:31
+.L395:
+	j	.L45
+.L44:
+	mul	d15,d0,#4
+	addsc.a	a15,a5,d15,#0
+	ld.w	d2,[a15]
+.L396:
+	j	.L46
+.L43:
+	add	d0,#-1
+.L39:
+	jge.u	d0,#1,.L40
+.L397:
+	mov	d2,#0
+.L398:
+	j	.L47
+.L47:
+.L46:
+.L45:
+	ret
+.L184:
+	
+__myMath_linear_interpolation_function_end:
+	.size	myMath_linear_interpolation,__myMath_linear_interpolation_function_end-myMath_linear_interpolation
+.L123:
+	; End of function
+	
+	.sdecl	'.text.My_Math.myMath_delay',code,cluster('myMath_delay')
+	.sect	'.text.My_Math.myMath_delay'
+	.align	2
+	
+	.global	myMath_delay
+; Function myMath_delay
+.L76:
+myMath_delay:	.type	func
+	j	.L48
+.L49:
+	add	d4,#-1
+.L48:
+	jne	d4,#0,.L49
+.L403:
+	ret
+.L192:
+	
+__myMath_delay_function_end:
+	.size	myMath_delay,__myMath_delay_function_end-myMath_delay
+.L128:
+	; End of function
+	
+	.sdecl	'.text.My_Math.myMath_iDigits',code,cluster('myMath_iDigits')
+	.sect	'.text.My_Math.myMath_iDigits'
+	.align	2
+	
+	.global	myMath_iDigits
+; Function myMath_iDigits
+.L78:
+myMath_iDigits:	.type	func
+	mov	d2,#0
+.L249:
+	jne	d4,#0,.L50
+.L408:
+	mov	d2,#1
+.L250:
+	j	.L51
+.L50:
+	jge	d4,#0,.L52
+.L409:
+	rsub	d4,#0
+.L52:
+	j	.L53
+.L54:
+	mov	d15,#10
+.L252:
+	div	e4,d4,d15
+.L253:
+	add	d2,#1
+.L251:
+	extr.u	d2,d2,#0,#8
+.L53:
+	jge	d4,#1,.L54
+.L254:
+	j	.L55
+.L55:
+.L51:
+	ret
+.L194:
+	
+__myMath_iDigits_function_end:
+	.size	myMath_iDigits,__myMath_iDigits_function_end-myMath_iDigits
+.L133:
+	; End of function
+	
+	.sdecl	'.text.My_Math.myMath_power',code,cluster('myMath_power')
+	.sect	'.text.My_Math.myMath_power'
+	.align	2
+	
+	.global	myMath_power
+; Function myMath_power
+.L80:
+myMath_power:	.type	func
+	mov	d8,d4
+.L255:
+	mov	d15,d5
+.L256:
+	mov	d10,#0
+	mov	d11,#0
+.L257:
+	addih	d11,d11,#16368
+.L414:
+	j	.L56
+.L57:
+	add	d15,#-1
+.L415:
+	mov	d4,d8
+.L258:
+	call	__f_ftod
+.L259:
+	mov	e6,d3,d2
+.L260:
+	mov	e4,d11,d10
+.L261:
+	call	__d_mul_precise
+	mov	e10,d3,d2
+.L56:
+	jne	d15,#0,.L57
+.L262:
+	mov	e2,d11,d10
+.L263:
+	j	.L58
+.L58:
+	ret
+.L198:
+	
+__myMath_power_function_end:
+	.size	myMath_power,__myMath_power_function_end-myMath_power
+.L138:
+	; End of function
+	
+	.sdecl	'.text.My_Math.myMath_fast_exp',code,cluster('myMath_fast_exp')
+	.sect	'.text.My_Math.myMath_fast_exp'
+	.align	2
+	
+	.global	myMath_fast_exp
+; Function myMath_fast_exp
+.L82:
+myMath_fast_exp:	.type	func
+	call	__f_ftod
+.L264:
+	mov	d6,#0
+	mov	d7,#0
+	addih	d7,d7,#16528
+.L420:
+	mov	e4,d3,d2
+	call	__d_div
+.L421:
+	mov	d6,#0
+	mov	d7,#0
+	addih	d7,d7,#16368
+.L422:
+	mov	e4,d3,d2
+	call	__d_add
+	mov	e4,d3,d2
+	call	__d_dtof
+.L265:
+	mul.f	d15,d2,d2
+.L266:
+	mul.f	d15,d15,d15
+.L423:
+	mul.f	d15,d15,d15
+.L424:
+	mul.f	d15,d15,d15
+.L425:
+	mul.f	d15,d15,d15
+.L426:
+	mul.f	d15,d15,d15
+.L427:
+	mul.f	d15,d15,d15
+.L428:
+	mul.f	d15,d15,d15
+.L429:
+	mul.f	d15,d15,d15
+.L430:
+	mul.f	d2,d15,d15
+.L267:
+	j	.L59
+.L59:
+	ret
+.L202:
+	
+__myMath_fast_exp_function_end:
+	.size	myMath_fast_exp,__myMath_fast_exp_function_end-myMath_fast_exp
+.L143:
+	; End of function
+	
+	.sdecl	'.text.My_Math._ifabs',code,cluster('_ifabs')
+	.sect	'.text.My_Math._ifabs'
+	.align	2
+	
+	.global	_ifabs
+; Function _ifabs
+.L84:
+_ifabs:	.type	func
+	sub.a	a10,#8
+.L268:
+	st.w	[a10],d4
+.L435:
+	lea	a15,[a10]0
+.L269:
+	ld.w	d15,[a15]
+.L270:
+	sh	d15,#1
+.L436:
+	sh	d2,d15,#-1
+.L271:
+	j	.L60
+.L60:
+	ret
+.L204:
+	
+___ifabs_function_end:
+	.size	_ifabs,___ifabs_function_end-_ifabs
+.L148:
+	; End of function
+	
+	.sdecl	'.data.My_Math.fast_atan_table',data,cluster('fast_atan_table')
+	.sect	'.data.My_Math.fast_atan_table'
+	.global	fast_atan_table
+	.align	2
+fast_atan_table:	.type	object
+	.size	fast_atan_table,1028
+	.space	4
+	.word	998277206,1006665683,1010876023,1015053775,1017158491,1019262886,1021366894,1023440311
+	.word	1024491829,1025543057,1026593963,1027644512,1028694674,1029744421,1030793713,1031820655
+	.word	1032344803,1032868679,1033392268,1033915551,1034438514,1034961143,1035483419,1036005330
+	.word	1036526860,1037047986,1037568710,1038089005,1038608857,1039128240,1039647166,1040165595
+	.word	1040435460,1040694165,1040952608,1041210775,1041468661,1041726265,1041983574,1042240574
+	.word	1042497272,1042753655,1043009716,1043265441,1043520837,1043775891,1044030589,1044284938
+	.word	1044538919,1044792536,1045045778,1045298631,1045551102,1045803183,1046054854,1046306123
+	.word	1046556983,1046807420,1047057434,1047307018,1047556167,1047804872,1048053128,1048300934
+	.word	1048548277,1048685582,1048808787,1048931758,1049054486,1049176973,1049299215,1049421209
+	.word	1049542955,1049664449,1049785684,1049906665,1050027387,1050147847,1050268043,1050387970
+	.word	1050507631,1050627021,1050746140,1050864983,1050983551,1051101837,1051219844,1051337570
+	.word	1051455011,1051572162,1051689029,1051805604,1051921890,1052037881,1052153577,1052268977
+	.word	1052384079,1052498882,1052613383,1052727582,1052841476,1052955068,1053068351,1053181326
+	.word	1053293988,1053406345,1053518387,1053630116,1053741530,1053852629,1053963412,1054073880
+	.word	1054184026,1054293856,1054403361,1054512547,1054621411,1054729953,1054838170,1054946061
+	.word	1055053626,1055160866,1055267781,1055374363,1055480623,1055586551,1055692150,1055797417
+	.word	1055902355,1056006965,1056111238,1056215183,1056318793,1056422073,1056525018,1056627631
+	.word	1056729912,1056831857,1056933466,1056999676,1057050147,1057100450,1057150587,1057200556
+	.word	1057250358,1057299991,1057349457,1057398755,1057447886,1057496850,1057545645,1057594274
+	.word	1057642735,1057691028,1057739155,1057787113,1057834906,1057882530,1057929987,1057977279
+	.word	1058024403,1058071361,1058118152,1058164778,1058211236,1058257529,1058303656,1058349619
+	.word	1058395416,1058441047,1058486513,1058531815,1058576952,1058621927,1058666735,1058711381
+	.word	1058755864,1058800183,1058844339,1058888334,1058932164,1058975834,1059019342,1059062689
+	.word	1059105874,1059148899,1059191763,1059234468,1059277013,1059319399,1059361626,1059403693
+	.word	1059445603,1059487354,1059528948,1059570386,1059611667,1059652791,1059693759,1059734572
+	.word	1059775230,1059815731,1059856081,1059896274,1059936316,1059976204,1060015939,1060055521
+	.word	1060094953,1060134233,1060173363,1060212341,1060251169,1060289849,1060328379,1060366761
+	.word	1060404994,1060443079,1060481017,1060518809,1060556454,1060593953,1060631307,1060668516
+	.word	1060705582,1060742501,1060779279,1060815914,1060852404,1060888755,1060924962,1060961030
+	.word	1060996957,1061032742,1061068391,1061103898,1061139268,1061174500,1061209593,1061244550
+	.word	1061279369,1061314054,1061348602,1061383015,1061417295,1061451440,1061485452,1061519330
+	.word	1061553076,1061586689,1061620171,1061653523,1061686743,1061719833,1061752797,1061752797
+	.calls	'myMath_cos','__f_ftod'
+	.calls	'myMath_cos','__d_add'
+	.calls	'myMath_cos','__d_dtof'
+	.calls	'myMath_power','__f_ftod'
+	.calls	'myMath_power','__d_mul_precise'
+	.calls	'myMath_fast_exp','__f_ftod'
+	.calls	'myMath_fast_exp','__d_div'
+	.calls	'myMath_fast_exp','__d_add'
+	.calls	'myMath_fast_exp','__d_dtof'
+	.calls	'myMath_atan','myMath_fast_atan2'
+	.calls	'myMath_sin','myMath_mx_sin'
+	.calls	'myMath_cos','myMath_sin'
+	.calls	'myMath_sqrt','',0
+	.calls	'myMath_fast_atan2','',0
+	.calls	'myMath_atan','',0
+	.calls	'myMath_mx_sin','',0
+	.calls	'myMath_sin','',0
+	.calls	'myMath_cos','',0
+	.calls	'myMath_linear_interpolation','',0
+	.calls	'myMath_delay','',0
+	.calls	'myMath_iDigits','',0
+	.calls	'myMath_power','',0
+	.calls	'myMath_fast_exp','',0
+	.extern	__f_ftod
+	.extern	__d_add
+	.extern	__d_dtof
+	.extern	__d_mul_precise
+	.extern	__d_div
+	.calls	'_ifabs','',8
+	.sdecl	'.debug_info',debug
+	.sect	'.debug_info'
+.L86:
+	.word	357
+	.half	3
+	.word	.L87
+	.byte	4
+.L85:
+	.byte	1
+	.byte	'../libraries/API/My_Math.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L88
+.L151:
+	.byte	2
+	.byte	'float',0,4,4
+.L154:
+	.byte	2
+	.byte	'long int',0,4,5
+.L158:
+	.byte	3
+	.word	174
+.L169:
+	.byte	2
+	.byte	'int',0,4,5
+.L179:
+	.byte	2
+	.byte	'char',0,1,6
+.L185:
+	.byte	4
+	.word	174
+.L189:
+	.byte	2
+	.byte	'unsigned char',0,1,8
+.L197:
+	.byte	2
+	.byte	'double',0,8,4
+.L208:
+	.byte	2
+	.byte	'unsigned int',0,4,7
+.L206:
+	.byte	4
+	.word	247
+	.byte	5,1,4
+	.word	268
+	.byte	6
+	.byte	'__codeptr',0,1,1,1
+	.word	270
+	.byte	6
+	.byte	'__intptr_t',0,1,1,1
+	.word	200
+	.byte	6
+	.byte	'__uintptr_t',0,1,1,1
+	.word	247
+	.byte	6
+	.byte	'uint8_t',0,2,242,1,41
+	.word	220
+.L210:
+	.byte	7,132,8
+	.word	174
+	.byte	8,128,2,0,0
+	.sdecl	'.debug_abbrev',debug
+	.sect	'.debug_abbrev'
+.L87:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,16,6,0,0,2,36,0,3,8,11,15,62,15,0,0,3,38,0,73,19,0,0,4,15,0,73,19
+	.byte	0,0,5,21,0,54,15,0,0,6,22,0,3,8,58,15,59,15,57,15,73,19,0,0,7,1,1,11,15,73,19,0,0,8,33,0,47,15,0,0,0
+	.sdecl	'.debug_line',debug
+	.sect	'.debug_line'
+.L88:
+	.word	.L273-.L272
+.L272:
+	.half	3
+	.word	.L275-.L274
+.L274:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1
+	.byte	'D:\\AURIX\\AURIX-Studio-1.10.2\\tools\\Compilers\\Tasking_1.1r8\\ctc\\include\\',0,0
+	.byte	'../libraries/API/My_Math.c',0,0,0,0
+	.byte	'stdint.h',0,1,0,0,0
+.L275:
+.L273:
+	.sdecl	'.debug_info',debug,cluster('myMath_sqrt')
+	.sect	'.debug_info'
+.L89:
+	.word	301
+	.half	3
+	.word	.L90
+	.byte	4,1
+	.byte	'../libraries/API/My_Math.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L92,.L91
+	.byte	2
+	.word	.L85
+	.byte	3
+	.byte	'myMath_sqrt',0,1,91,7
+	.word	.L151
+	.byte	1,1,1
+	.word	.L62,.L152,.L61
+	.byte	4
+	.byte	'number',0,1,91,25
+	.word	.L151,.L153
+	.byte	5
+	.word	.L62,.L152
+	.byte	6
+	.byte	'i',0,1,93,10
+	.word	.L154,.L155
+	.byte	6
+	.byte	'x',0,1,94,11
+	.word	.L151,.L156
+	.byte	6
+	.byte	'y',0,1,94,14
+	.word	.L151,.L157
+	.byte	6
+	.byte	'f',0,1,95,17
+	.word	.L158,.L159
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('myMath_sqrt')
+	.sect	'.debug_abbrev'
+.L90:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('myMath_sqrt')
+	.sect	'.debug_line'
+.L91:
+	.word	.L277-.L276
+.L276:
+	.half	3
+	.word	.L279-.L278
+.L278:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/My_Math.c',0,0,0,0,0
+.L279:
+	.byte	5,21,7,0,5,2
+	.word	.L62
+	.byte	3,222,0,1,5,18,9
+	.half	.L211-.L62
+	.byte	3,1,1,5,16,9
+	.half	.L280-.L211
+	.byte	1,5,9,9
+	.half	.L213-.L280
+	.byte	3,3,1,5,26,9
+	.half	.L281-.L213
+	.byte	1,5,20,9
+	.half	.L215-.L281
+	.byte	1,5,23,9
+	.half	.L282-.L215
+	.byte	3,3,1,5,17,9
+	.half	.L283-.L282
+	.byte	1,5,11,9
+	.half	.L284-.L283
+	.byte	1,5,23,9
+	.half	.L216-.L284
+	.byte	3,1,1,5,17,9
+	.half	.L214-.L216
+	.byte	1,5,11,9
+	.half	.L212-.L214
+	.byte	1,5,19,9
+	.half	.L217-.L212
+	.byte	3,1,1,5,5,9
+	.half	.L285-.L217
+	.byte	1,5,1,9
+	.half	.L2-.L285
+	.byte	3,1,1,7,9
+	.half	.L93-.L2
+	.byte	0,1,1
+.L277:
+	.sdecl	'.debug_ranges',debug,cluster('myMath_sqrt')
+	.sect	'.debug_ranges'
+.L92:
+	.word	-1,.L62,0,.L93-.L62,0,0
+	.sdecl	'.debug_info',debug,cluster('myMath_fast_atan2')
+	.sect	'.debug_info'
+.L94:
+	.word	387
+	.half	3
+	.word	.L95
+	.byte	4,1
+	.byte	'../libraries/API/My_Math.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L97,.L96
+	.byte	2
+	.word	.L85
+	.byte	3
+	.byte	'myMath_fast_atan2',0,1,112,7
+	.word	.L151
+	.byte	1,1,1
+	.word	.L64,.L160,.L63
+	.byte	4
+	.byte	'y',0,1,112,31
+	.word	.L151,.L161
+	.byte	4
+	.byte	'x',0,1,112,40
+	.word	.L151,.L162
+	.byte	5
+	.word	.L64,.L160
+	.byte	6
+	.byte	'x_abs',0,1,114,11
+	.word	.L151,.L163
+	.byte	6
+	.byte	'y_abs',0,1,114,18
+	.word	.L151,.L164
+	.byte	6
+	.byte	'z',0,1,114,25
+	.word	.L151,.L165
+	.byte	6
+	.byte	'alpha',0,1,115,11
+	.word	.L151,.L166
+	.byte	6
+	.byte	'angle',0,1,115,18
+	.word	.L151,.L167
+	.byte	6
+	.byte	'base_angle',0,1,115,25
+	.word	.L151,.L168
+	.byte	6
+	.byte	'index',0,1,116,9
+	.word	.L169,.L170
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('myMath_fast_atan2')
+	.sect	'.debug_abbrev'
+.L95:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('myMath_fast_atan2')
+	.sect	'.debug_line'
+.L96:
+	.word	.L287-.L286
+.L286:
+	.half	3
+	.word	.L289-.L288
+.L288:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/My_Math.c',0,0,0,0,0
+.L289:
+	.byte	5,15,7,0,5,2
+	.word	.L64
+	.byte	3,246,0,1,5,9,9
+	.half	.L290-.L64
+	.byte	1,5,30,9
+	.half	.L291-.L290
+	.byte	1,5,27,9
+	.half	.L292-.L291
+	.byte	1,5,15,9
+	.half	.L3-.L292
+	.byte	3,1,1,5,21,9
+	.half	.L218-.L3
+	.byte	1,5,17,9
+	.half	.L4-.L218
+	.byte	3,5,1,9
+	.half	.L7-.L4
+	.byte	3,1,1,5,9,9
+	.half	.L9-.L7
+	.byte	3,2,1,5,23,9
+	.half	.L293-.L9
+	.byte	3,4,1,5,30,9
+	.half	.L219-.L293
+	.byte	3,125,1,5,23,9
+	.half	.L10-.L219
+	.byte	1,5,17,9
+	.half	.L11-.L10
+	.byte	3,7,1,5,9,9
+	.half	.L294-.L11
+	.byte	1,5,25,9
+	.half	.L295-.L294
+	.byte	3,6,1,5,23,9
+	.half	.L296-.L295
+	.byte	1,5,55,9
+	.half	.L297-.L296
+	.byte	1,5,53,9
+	.half	.L220-.L297
+	.byte	1,5,21,9
+	.half	.L221-.L220
+	.byte	3,1,1,5,22,9
+	.half	.L223-.L221
+	.byte	3,1,1,5,19,9
+	.half	.L298-.L223
+	.byte	1,5,41,9
+	.half	.L299-.L298
+	.byte	3,3,1,5,26,9
+	.half	.L300-.L299
+	.byte	1,5,41,9
+	.half	.L301-.L300
+	.byte	1,5,50,9
+	.half	.L224-.L301
+	.byte	3,1,1,5,43,9
+	.half	.L302-.L224
+	.byte	1,5,28,9
+	.half	.L303-.L302
+	.byte	1,5,43,9
+	.half	.L304-.L303
+	.byte	1,5,72,9
+	.half	.L305-.L304
+	.byte	1,5,57,9
+	.half	.L306-.L305
+	.byte	1,5,72,9
+	.half	.L307-.L306
+	.byte	1,5,55,9
+	.half	.L308-.L307
+	.byte	1,5,24,9
+	.half	.L309-.L308
+	.byte	1,5,27,9
+	.half	.L222-.L309
+	.byte	3,117,1,5,19,9
+	.half	.L13-.L222
+	.byte	3,14,1,5,9,9
+	.half	.L310-.L13
+	.byte	1,5,22,7,9
+	.half	.L311-.L310
+	.byte	3,2,1,5,19,9
+	.half	.L312-.L311
+	.byte	1,5,13,9
+	.half	.L313-.L312
+	.byte	1,5,26,7,9
+	.half	.L314-.L313
+	.byte	3,2,1,5,23,9
+	.half	.L315-.L314
+	.byte	1,5,17,9
+	.half	.L316-.L315
+	.byte	1,5,29,7,9
+	.half	.L317-.L316
+	.byte	3,3,1,5,39,9
+	.half	.L225-.L317
+	.byte	3,126,1,5,27,9
+	.half	.L16-.L225
+	.byte	1,5,17,9
+	.half	.L17-.L16
+	.byte	3,1,1,5,25,9
+	.half	.L15-.L17
+	.byte	3,4,1,5,26,9
+	.half	.L318-.L15
+	.byte	3,1,1,5,23,9
+	.half	.L319-.L318
+	.byte	1,5,17,9
+	.half	.L320-.L319
+	.byte	1,5,40,7,9
+	.half	.L321-.L320
+	.byte	3,3,1,9
+	.half	.L227-.L321
+	.byte	3,126,1,5,27,9
+	.half	.L19-.L227
+	.byte	1,5,13,9
+	.half	.L18-.L19
+	.byte	3,125,1,5,22,9
+	.half	.L14-.L18
+	.byte	3,9,1,5,19,9
+	.half	.L322-.L14
+	.byte	1,5,13,9
+	.half	.L323-.L322
+	.byte	1,5,25,7,9
+	.half	.L324-.L323
+	.byte	3,2,1,5,26,9
+	.half	.L325-.L324
+	.byte	3,1,1,5,23,9
+	.half	.L326-.L325
+	.byte	1,5,17,9
+	.half	.L327-.L326
+	.byte	1,5,27,7,9
+	.half	.L328-.L327
+	.byte	3,3,1,5,40,9
+	.half	.L229-.L328
+	.byte	3,126,1,5,27,9
+	.half	.L23-.L229
+	.byte	1,5,17,9
+	.half	.L24-.L23
+	.byte	3,1,1,5,25,9
+	.half	.L22-.L24
+	.byte	3,4,1,5,26,9
+	.half	.L329-.L22
+	.byte	3,1,1,5,23,9
+	.half	.L330-.L329
+	.byte	1,5,17,9
+	.half	.L331-.L330
+	.byte	1,5,27,7,9
+	.half	.L332-.L331
+	.byte	3,3,1,5,40,9
+	.half	.L231-.L332
+	.byte	3,126,1,5,27,9
+	.half	.L26-.L231
+	.byte	1,5,5,9
+	.half	.L5-.L26
+	.byte	3,14,1,5,1,9
+	.half	.L28-.L5
+	.byte	3,3,1,7,9
+	.half	.L98-.L28
+	.byte	0,1,1
+.L287:
+	.sdecl	'.debug_ranges',debug,cluster('myMath_fast_atan2')
+	.sect	'.debug_ranges'
+.L97:
+	.word	-1,.L64,0,.L98-.L64,0,0
+	.sdecl	'.debug_info',debug,cluster('myMath_atan')
+	.sect	'.debug_info'
+.L99:
+	.word	256
+	.half	3
+	.word	.L100
+	.byte	4,1
+	.byte	'../libraries/API/My_Math.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L102,.L101
+	.byte	2
+	.word	.L85
+	.byte	3
+	.byte	'myMath_atan',0,1,204,1,7
+	.word	.L151
+	.byte	1,1,1
+	.word	.L66,.L171,.L65
+	.byte	4
+	.byte	'x',0,1,204,1,25
+	.word	.L151,.L172
+	.byte	4
+	.byte	'y',0,1,204,1,34
+	.word	.L151,.L173
+	.byte	5
+	.word	.L66,.L171
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('myMath_atan')
+	.sect	'.debug_abbrev'
+.L100:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('myMath_atan')
+	.sect	'.debug_line'
+.L101:
+	.word	.L334-.L333
+.L333:
+	.half	3
+	.word	.L336-.L335
+.L335:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/My_Math.c',0,0,0,0,0
+.L336:
+	.byte	5,7,7,0,5,2
+	.word	.L66
+	.byte	3,203,1,1,5,33,9
+	.half	.L234-.L66
+	.byte	3,2,1,5,5,9
+	.half	.L235-.L234
+	.byte	1,5,1,9
+	.half	.L29-.L235
+	.byte	3,1,1,7,9
+	.half	.L103-.L29
+	.byte	0,1,1
+.L334:
+	.sdecl	'.debug_ranges',debug,cluster('myMath_atan')
+	.sect	'.debug_ranges'
+.L102:
+	.word	-1,.L66,0,.L103-.L66,0,0
+	.sdecl	'.debug_info',debug,cluster('myMath_mx_sin')
+	.sect	'.debug_info'
+.L104:
+	.word	264
+	.half	3
+	.word	.L105
+	.byte	4,1
+	.byte	'../libraries/API/My_Math.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L107,.L106
+	.byte	2
+	.word	.L85
+	.byte	3
+	.byte	'myMath_mx_sin',0,1,214,1,7
+	.word	.L151
+	.byte	1,1,1
+	.word	.L68,.L174,.L67
+	.byte	4
+	.byte	'rad',0,1,214,1,27
+	.word	.L151,.L175
+	.byte	5
+	.word	.L68,.L174
+	.byte	6
+	.byte	'sine',0,1,216,1,11
+	.word	.L151,.L176
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('myMath_mx_sin')
+	.sect	'.debug_abbrev'
+.L105:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('myMath_mx_sin')
+	.sect	'.debug_line'
+.L106:
+	.word	.L338-.L337
+.L337:
+	.half	3
+	.word	.L340-.L339
+.L339:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/My_Math.c',0,0,0,0,0
+.L340:
+	.byte	5,15,7,0,5,2
+	.word	.L68
+	.byte	3,216,1,1,5,5,9
+	.half	.L341-.L68
+	.byte	1,5,23,9
+	.half	.L342-.L341
+	.byte	3,3,1,5,37,9
+	.half	.L343-.L342
+	.byte	1,5,35,9
+	.half	.L344-.L343
+	.byte	1,5,20,9
+	.half	.L345-.L344
+	.byte	1,5,54,9
+	.half	.L236-.L345
+	.byte	3,126,1,5,35,9
+	.half	.L30-.L236
+	.byte	1,5,21,9
+	.half	.L346-.L30
+	.byte	1,5,33,9
+	.half	.L347-.L346
+	.byte	1,5,19,9
+	.half	.L348-.L347
+	.byte	1,5,16,9
+	.half	.L31-.L348
+	.byte	3,3,1,5,5,9
+	.half	.L349-.L31
+	.byte	1,5,41,9
+	.half	.L350-.L349
+	.byte	3,3,1,5,39,9
+	.half	.L351-.L350
+	.byte	1,5,24,9
+	.half	.L352-.L351
+	.byte	1,5,46,9
+	.half	.L353-.L352
+	.byte	1,5,44,9
+	.half	.L354-.L353
+	.byte	1,5,21,9
+	.half	.L355-.L354
+	.byte	1,5,47,9
+	.half	.L237-.L355
+	.byte	3,126,1,5,40,9
+	.half	.L32-.L237
+	.byte	1,5,38,9
+	.half	.L356-.L32
+	.byte	1,5,22,9
+	.half	.L357-.L356
+	.byte	1,5,45,9
+	.half	.L358-.L357
+	.byte	1,5,43,9
+	.half	.L359-.L358
+	.byte	1,5,20,9
+	.half	.L360-.L359
+	.byte	1,5,5,9
+	.half	.L33-.L360
+	.byte	3,3,1,5,1,9
+	.half	.L34-.L33
+	.byte	3,1,1,7,9
+	.half	.L108-.L34
+	.byte	0,1,1
+.L338:
+	.sdecl	'.debug_ranges',debug,cluster('myMath_mx_sin')
+	.sect	'.debug_ranges'
+.L107:
+	.word	-1,.L68,0,.L108-.L68,0,0
+	.sdecl	'.debug_info',debug,cluster('myMath_sin')
+	.sect	'.debug_info'
+.L109:
+	.word	261
+	.half	3
+	.word	.L110
+	.byte	4,1
+	.byte	'../libraries/API/My_Math.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L112,.L111
+	.byte	2
+	.word	.L85
+	.byte	3
+	.byte	'myMath_sin',0,1,233,1,7
+	.word	.L151
+	.byte	1,1,1
+	.word	.L70,.L177,.L69
+	.byte	4
+	.byte	'rad',0,1,233,1,24
+	.word	.L151,.L178
+	.byte	5
+	.word	.L70,.L177
+	.byte	6
+	.byte	'flag',0,1,235,1,12
+	.word	.L179,.L180
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('myMath_sin')
+	.sect	'.debug_abbrev'
+.L110:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('myMath_sin')
+	.sect	'.debug_line'
+.L111:
+	.word	.L362-.L361
+.L361:
+	.half	3
+	.word	.L364-.L363
+.L363:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/My_Math.c',0,0,0,0,0
+.L364:
+	.byte	5,17,7,0,5,2
+	.word	.L70
+	.byte	3,234,1,1,5,16,9
+	.half	.L239-.L70
+	.byte	3,2,1,5,13,9
+	.half	.L365-.L239
+	.byte	1,5,5,9
+	.half	.L366-.L365
+	.byte	1,5,16,7,9
+	.half	.L367-.L366
+	.byte	3,2,1,5,13,9
+	.half	.L368-.L367
+	.byte	1,5,14,9
+	.half	.L369-.L368
+	.byte	3,1,1,5,26,9
+	.half	.L35-.L369
+	.byte	3,3,1,5,33,9
+	.half	.L238-.L35
+	.byte	1,5,31,9
+	.half	.L370-.L238
+	.byte	1,5,5,9
+	.half	.L371-.L370
+	.byte	1,5,1,9
+	.half	.L36-.L371
+	.byte	3,1,1,7,9
+	.half	.L113-.L36
+	.byte	0,1,1
+.L362:
+	.sdecl	'.debug_ranges',debug,cluster('myMath_sin')
+	.sect	'.debug_ranges'
+.L112:
+	.word	-1,.L70,0,.L113-.L70,0,0
+	.sdecl	'.debug_info',debug,cluster('myMath_cos')
+	.sect	'.debug_info'
+.L114:
+	.word	261
+	.half	3
+	.word	.L115
+	.byte	4,1
+	.byte	'../libraries/API/My_Math.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L117,.L116
+	.byte	2
+	.word	.L85
+	.byte	3
+	.byte	'myMath_cos',0,1,251,1,7
+	.word	.L151
+	.byte	1,1,1
+	.word	.L72,.L181,.L71
+	.byte	4
+	.byte	'rad',0,1,251,1,24
+	.word	.L151,.L182
+	.byte	5
+	.word	.L72,.L181
+	.byte	6
+	.byte	'flag',0,1,253,1,12
+	.word	.L179,.L183
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('myMath_cos')
+	.sect	'.debug_abbrev'
+.L115:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('myMath_cos')
+	.sect	'.debug_line'
+.L116:
+	.word	.L373-.L372
+.L372:
+	.half	3
+	.word	.L375-.L374
+.L374:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/My_Math.c',0,0,0,0,0
+.L375:
+	.byte	5,17,7,0,5,2
+	.word	.L72
+	.byte	3,252,1,1,5,5,9
+	.half	.L241-.L72
+	.byte	3,1,1,5,25,9
+	.half	.L376-.L241
+	.byte	1,5,9,9
+	.half	.L377-.L376
+	.byte	1,5,16,9
+	.half	.L378-.L377
+	.byte	3,2,1,5,13,9
+	.half	.L242-.L378
+	.byte	1,5,5,9
+	.half	.L379-.L242
+	.byte	1,5,14,7,9
+	.half	.L380-.L379
+	.byte	3,2,1,5,16,9
+	.half	.L381-.L380
+	.byte	3,1,1,5,13,9
+	.half	.L244-.L381
+	.byte	1,5,23,9
+	.half	.L37-.L244
+	.byte	3,3,1,5,28,9
+	.half	.L246-.L37
+	.byte	1,5,27,9
+	.half	.L382-.L246
+	.byte	1,5,5,9
+	.half	.L383-.L382
+	.byte	1,5,1,9
+	.half	.L38-.L383
+	.byte	3,1,1,7,9
+	.half	.L118-.L38
+	.byte	0,1,1
+.L373:
+	.sdecl	'.debug_ranges',debug,cluster('myMath_cos')
+	.sect	'.debug_ranges'
+.L117:
+	.word	-1,.L72,0,.L118-.L72,0,0
+	.sdecl	'.debug_info',debug,cluster('myMath_linear_interpolation')
+	.sect	'.debug_info'
+.L119:
+	.word	340
+	.half	3
+	.word	.L120
+	.byte	4,1
+	.byte	'../libraries/API/My_Math.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L122,.L121
+	.byte	2
+	.word	.L85
+	.byte	3
+	.byte	'myMath_linear_interpolation',0,1,142,2,7
+	.word	.L151
+	.byte	1,1,1
+	.word	.L74,.L184,.L73
+	.byte	4
+	.byte	'range',0,1,142,2,41
+	.word	.L185,.L186
+	.byte	4
+	.byte	'interpolation',0,1,142,2,56
+	.word	.L185,.L187
+	.byte	4
+	.byte	'in',0,1,142,2,79
+	.word	.L151,.L188
+	.byte	4
+	.byte	'length',0,1,142,2,91
+	.word	.L189,.L190
+	.byte	5
+	.word	.L74,.L184
+	.byte	6
+	.byte	'i',0,1,144,2,13
+	.word	.L189,.L191
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('myMath_linear_interpolation')
+	.sect	'.debug_abbrev'
+.L120:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('myMath_linear_interpolation')
+	.sect	'.debug_line'
+.L121:
+	.word	.L385-.L384
+.L384:
+	.half	3
+	.word	.L387-.L386
+.L386:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/My_Math.c',0,0,0,0,0
+.L387:
+	.byte	5,19,7,0,5,2
+	.word	.L74
+	.byte	3,145,2,1,5,28,9
+	.half	.L248-.L74
+	.byte	1,5,12,9
+	.half	.L40-.L248
+	.byte	3,2,1,5,28,9
+	.half	.L42-.L40
+	.byte	1,5,21,9
+	.half	.L388-.L42
+	.byte	1,5,9,9
+	.half	.L389-.L388
+	.byte	1,5,21,7,9
+	.half	.L390-.L389
+	.byte	3,2,1,5,19,9
+	.half	.L391-.L390
+	.byte	1,5,13,9
+	.half	.L392-.L391
+	.byte	1,5,39,7,9
+	.half	.L393-.L392
+	.byte	3,1,1,5,25,9
+	.half	.L394-.L393
+	.byte	1,5,17,9
+	.half	.L395-.L394
+	.byte	1,5,38,9
+	.half	.L44-.L395
+	.byte	3,3,1,5,17,9
+	.half	.L396-.L44
+	.byte	1,5,31,9
+	.half	.L43-.L396
+	.byte	3,120,1,5,28,9
+	.half	.L39-.L43
+	.byte	1,5,12,7,9
+	.half	.L397-.L39
+	.byte	3,12,1,5,5,9
+	.half	.L398-.L397
+	.byte	1,5,1,9
+	.half	.L45-.L398
+	.byte	3,1,1,7,9
+	.half	.L123-.L45
+	.byte	0,1,1
+.L385:
+	.sdecl	'.debug_ranges',debug,cluster('myMath_linear_interpolation')
+	.sect	'.debug_ranges'
+.L122:
+	.word	-1,.L74,0,.L123-.L74,0,0
+	.sdecl	'.debug_info',debug,cluster('myMath_delay')
+	.sect	'.debug_info'
+.L124:
+	.word	238
+	.half	3
+	.word	.L125
+	.byte	4,1
+	.byte	'../libraries/API/My_Math.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L127,.L126
+	.byte	2
+	.word	.L85
+	.byte	3
+	.byte	'myMath_delay',0,1,166,2,6,1,1,1
+	.word	.L76,.L192,.L75
+	.byte	4
+	.byte	't',0,1,166,2,24
+	.word	.L154,.L193
+	.byte	5
+	.word	.L76,.L192
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('myMath_delay')
+	.sect	'.debug_abbrev'
+.L125:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('myMath_delay')
+	.sect	'.debug_line'
+.L126:
+	.word	.L400-.L399
+.L399:
+	.half	3
+	.word	.L402-.L401
+.L401:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/My_Math.c',0,0,0,0,0
+.L402:
+	.byte	5,14,7,0,5,2
+	.word	.L76
+	.byte	3,167,2,1,5,12,9
+	.half	.L49-.L76
+	.byte	1,5,14,9
+	.half	.L48-.L49
+	.byte	1,5,1,7,9
+	.half	.L403-.L48
+	.byte	3,1,1,7,9
+	.half	.L128-.L403
+	.byte	0,1,1
+.L400:
+	.sdecl	'.debug_ranges',debug,cluster('myMath_delay')
+	.sect	'.debug_ranges'
+.L127:
+	.word	-1,.L76,0,.L128-.L76,0,0
+	.sdecl	'.debug_info',debug,cluster('myMath_iDigits')
+	.sect	'.debug_info'
+.L129:
+	.word	262
+	.half	3
+	.word	.L130
+	.byte	4,1
+	.byte	'../libraries/API/My_Math.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L132,.L131
+	.byte	2
+	.word	.L85
+	.byte	3
+	.byte	'myMath_iDigits',0,1,176,2,9
+	.word	.L189
+	.byte	1,1,1
+	.word	.L78,.L194,.L77
+	.byte	4
+	.byte	'num',0,1,176,2,28
+	.word	.L169,.L195
+	.byte	5
+	.word	.L78,.L194
+	.byte	6
+	.byte	'n',0,1,178,2,13
+	.word	.L189,.L196
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('myMath_iDigits')
+	.sect	'.debug_abbrev'
+.L130:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('myMath_iDigits')
+	.sect	'.debug_line'
+.L131:
+	.word	.L405-.L404
+.L404:
+	.half	3
+	.word	.L407-.L406
+.L406:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/My_Math.c',0,0,0,0,0
+.L407:
+	.byte	5,15,7,0,5,2
+	.word	.L78
+	.byte	3,177,2,1,5,5,9
+	.half	.L249-.L78
+	.byte	3,2,1,5,28,7,9
+	.half	.L408-.L249
+	.byte	1,5,21,9
+	.half	.L250-.L408
+	.byte	1,5,5,9
+	.half	.L50-.L250
+	.byte	3,1,1,5,27,7,9
+	.half	.L409-.L50
+	.byte	1,5,19,9
+	.half	.L52-.L409
+	.byte	3,1,1,9
+	.half	.L54-.L52
+	.byte	3,1,1,5,18,9
+	.half	.L252-.L54
+	.byte	1,5,10,9
+	.half	.L253-.L252
+	.byte	3,1,1,5,19,9
+	.half	.L53-.L253
+	.byte	3,126,1,5,5,7,9
+	.half	.L254-.L53
+	.byte	3,4,1,5,1,9
+	.half	.L51-.L254
+	.byte	3,1,1,7,9
+	.half	.L133-.L51
+	.byte	0,1,1
+.L405:
+	.sdecl	'.debug_ranges',debug,cluster('myMath_iDigits')
+	.sect	'.debug_ranges'
+.L132:
+	.word	-1,.L78,0,.L133-.L78,0,0
+	.sdecl	'.debug_info',debug,cluster('myMath_power')
+	.sect	'.debug_info'
+.L134:
+	.word	278
+	.half	3
+	.word	.L135
+	.byte	4,1
+	.byte	'../libraries/API/My_Math.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L137,.L136
+	.byte	2
+	.word	.L85
+	.byte	3
+	.byte	'myMath_power',0,1,194,2,8
+	.word	.L197
+	.byte	1,1,1
+	.word	.L80,.L198,.L79
+	.byte	4
+	.byte	'm',0,1,194,2,27
+	.word	.L151,.L199
+	.byte	4
+	.byte	'n',0,1,194,2,38
+	.word	.L189,.L200
+	.byte	5
+	.word	.L80,.L198
+	.byte	6
+	.byte	'result',0,1,196,2,12
+	.word	.L197,.L201
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('myMath_power')
+	.sect	'.debug_abbrev'
+.L135:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('myMath_power')
+	.sect	'.debug_line'
+.L136:
+	.word	.L411-.L410
+.L410:
+	.half	3
+	.word	.L413-.L412
+.L412:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/My_Math.c',0,0,0,0,0
+.L413:
+	.byte	5,8,7,0,5,2
+	.word	.L80
+	.byte	3,193,2,1,5,21,9
+	.half	.L256-.L80
+	.byte	3,2,1,5,14,9
+	.half	.L414-.L256
+	.byte	3,1,1,5,12,9
+	.half	.L57-.L414
+	.byte	1,5,19,9
+	.half	.L415-.L57
+	.byte	3,1,1,5,16,9
+	.half	.L260-.L415
+	.byte	1,5,14,9
+	.half	.L56-.L260
+	.byte	3,127,1,5,5,7,9
+	.half	.L262-.L56
+	.byte	3,3,1,5,1,9
+	.half	.L58-.L262
+	.byte	3,1,1,7,9
+	.half	.L138-.L58
+	.byte	0,1,1
+.L411:
+	.sdecl	'.debug_ranges',debug,cluster('myMath_power')
+	.sect	'.debug_ranges'
+.L137:
+	.word	-1,.L80,0,.L138-.L80,0,0
+	.sdecl	'.debug_info',debug,cluster('myMath_fast_exp')
+	.sect	'.debug_info'
+.L139:
+	.word	245
+	.half	3
+	.word	.L140
+	.byte	4,1
+	.byte	'../libraries/API/My_Math.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L142,.L141
+	.byte	2
+	.word	.L85
+	.byte	3
+	.byte	'myMath_fast_exp',0,1,208,2,7
+	.word	.L151
+	.byte	1,1,1
+	.word	.L82,.L202,.L81
+	.byte	4
+	.byte	'x',0,1,208,2,29
+	.word	.L151,.L203
+	.byte	5
+	.word	.L82,.L202
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('myMath_fast_exp')
+	.sect	'.debug_abbrev'
+.L140:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('myMath_fast_exp')
+	.sect	'.debug_line'
+.L141:
+	.word	.L417-.L416
+.L416:
+	.half	3
+	.word	.L419-.L418
+.L418:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/My_Math.c',0,0,0,0,0
+.L419:
+	.byte	5,15,7,0,5,2
+	.word	.L82
+	.byte	3,209,2,1,5,19,9
+	.half	.L264-.L82
+	.byte	1,5,17,9
+	.half	.L420-.L264
+	.byte	1,5,9,9
+	.half	.L421-.L420
+	.byte	1,5,13,9
+	.half	.L422-.L421
+	.byte	1,5,7,9
+	.half	.L265-.L422
+	.byte	3,1,1,5,15,9
+	.half	.L266-.L265
+	.byte	1,5,23,9
+	.half	.L423-.L266
+	.byte	1,5,31,9
+	.half	.L424-.L423
+	.byte	1,5,7,9
+	.half	.L425-.L424
+	.byte	3,1,1,5,15,9
+	.half	.L426-.L425
+	.byte	1,5,23,9
+	.half	.L427-.L426
+	.byte	1,5,31,9
+	.half	.L428-.L427
+	.byte	1,5,7,9
+	.half	.L429-.L428
+	.byte	3,1,1,5,15,9
+	.half	.L430-.L429
+	.byte	1,5,5,9
+	.half	.L267-.L430
+	.byte	3,1,1,5,1,9
+	.half	.L59-.L267
+	.byte	3,1,1,7,9
+	.half	.L143-.L59
+	.byte	0,1,1
+.L417:
+	.sdecl	'.debug_ranges',debug,cluster('myMath_fast_exp')
+	.sect	'.debug_ranges'
+.L142:
+	.word	-1,.L82,0,.L143-.L82,0,0
+	.sdecl	'.debug_info',debug,cluster('_ifabs')
+	.sect	'.debug_info'
+.L144:
+	.word	277
+	.half	3
+	.word	.L145
+	.byte	4,1
+	.byte	'../libraries/API/My_Math.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1
+	.word	.L147,.L146
+	.byte	2
+	.word	.L85
+	.byte	3
+	.byte	'_ifabs',0,1,231,2,7
+	.word	.L151
+	.byte	1,1,1
+	.word	.L84,.L204,.L83
+	.byte	4
+	.byte	'number',0,1,231,2,20
+	.word	.L151,.L205
+	.byte	5
+	.word	.L84,.L204
+	.byte	6
+	.byte	'temp',0,1,233,2,16
+	.word	.L206,.L207
+	.byte	6
+	.byte	'out',0,1,234,2,15
+	.word	.L208,.L209
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('_ifabs')
+	.sect	'.debug_abbrev'
+.L145:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('_ifabs')
+	.sect	'.debug_line'
+.L146:
+	.word	.L432-.L431
+.L431:
+	.half	3
+	.word	.L434-.L433
+.L433:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../libraries/API/My_Math.c',0,0,0,0,0
+.L434:
+	.byte	5,7,7,0,5,2
+	.word	.L84
+	.byte	3,230,2,1,5,39,9
+	.half	.L435-.L84
+	.byte	3,2,1,5,21,9
+	.half	.L269-.L435
+	.byte	3,1,1,5,12,9
+	.half	.L270-.L269
+	.byte	3,1,1,9
+	.half	.L436-.L270
+	.byte	3,1,1,5,2,9
+	.half	.L271-.L436
+	.byte	3,1,1,5,1,9
+	.half	.L60-.L271
+	.byte	3,1,1,7,9
+	.half	.L148-.L60
+	.byte	0,1,1
+.L432:
+	.sdecl	'.debug_ranges',debug,cluster('_ifabs')
+	.sect	'.debug_ranges'
+.L147:
+	.word	-1,.L84,0,.L148-.L84,0,0
+	.sdecl	'.debug_info',debug,cluster('fast_atan_table')
+	.sect	'.debug_info'
+.L149:
+	.word	203
+	.half	3
+	.word	.L150
+	.byte	4,1
+	.byte	'../libraries/API/My_Math.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Access\\last\\OffRoadProject_AutoRecord(18)\\Debug\\',0,12,1,2
+	.word	.L85
+	.byte	3
+	.byte	'fast_atan_table',0,1,17,7
+	.word	.L210
+	.byte	1,5,3
+	.word	fast_atan_table
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('fast_atan_table')
+	.sect	'.debug_abbrev'
+.L150:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_loc',debug,cluster('_ifabs')
+	.sect	'.debug_loc'
+.L83:
+	.word	-1,.L84,0,.L268-.L84
+	.half	2
+	.byte	138,0
+	.word	.L268-.L84,.L204-.L84
+	.half	2
+	.byte	138,8
+	.word	.L204-.L84,.L204-.L84
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L205:
+	.word	-1,.L84,0,.L204-.L84
+	.half	2
+	.byte	145,120
+	.word	0,.L204-.L84
+	.half	1
+	.byte	84
+	.word	0,0
+.L209:
+	.word	-1,.L84,.L270-.L84,.L271-.L84
+	.half	1
+	.byte	95
+	.word	.L271-.L84,.L204-.L84
+	.half	1
+	.byte	82
+	.word	0,0
+.L207:
+	.word	-1,.L84,.L269-.L84,.L204-.L84
+	.half	1
+	.byte	111
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('myMath_atan')
+	.sect	'.debug_loc'
+.L65:
+	.word	-1,.L66,0,.L171-.L66
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L172:
+	.word	-1,.L66,0,.L232-.L66
+	.half	1
+	.byte	84
+	.word	.L234-.L66,.L171-.L66
+	.half	1
+	.byte	95
+	.word	.L233-.L66,.L235-.L66
+	.half	1
+	.byte	85
+	.word	0,0
+.L173:
+	.word	-1,.L66,0,.L233-.L66
+	.half	1
+	.byte	85
+	.word	.L232-.L66,.L235-.L66
+	.half	1
+	.byte	84
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('myMath_cos')
+	.sect	'.debug_loc'
+.L183:
+	.word	-1,.L72,.L241-.L72,.L181-.L72
+	.half	1
+	.byte	88
+	.word	0,0
+.L71:
+	.word	-1,.L72,0,.L181-.L72
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L182:
+	.word	-1,.L72,0,.L240-.L72
+	.half	1
+	.byte	84
+	.word	.L242-.L72,.L243-.L72
+	.half	1
+	.byte	82
+	.word	.L244-.L72,.L245-.L72
+	.half	1
+	.byte	82
+	.word	.L245-.L72,.L246-.L72
+	.half	1
+	.byte	84
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('myMath_delay')
+	.sect	'.debug_loc'
+.L75:
+	.word	-1,.L76,0,.L192-.L76
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L193:
+	.word	-1,.L76,0,.L192-.L76
+	.half	1
+	.byte	84
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('myMath_fast_atan2')
+	.sect	'.debug_loc'
+.L166:
+	.word	-1,.L64,.L221-.L64,.L222-.L64
+	.half	5
+	.byte	144,32,157,32,0
+	.word	0,0
+.L167:
+	.word	-1,.L64,.L218-.L64,.L4-.L64
+	.half	1
+	.byte	82
+	.word	.L225-.L64,.L16-.L64
+	.half	1
+	.byte	82
+	.word	.L17-.L64,.L15-.L64
+	.half	1
+	.byte	82
+	.word	.L226-.L64,.L227-.L64
+	.half	1
+	.byte	81
+	.word	.L227-.L64,.L19-.L64
+	.half	1
+	.byte	82
+	.word	.L19-.L64,.L18-.L64
+	.half	1
+	.byte	81
+	.word	.L18-.L64,.L14-.L64
+	.half	1
+	.byte	82
+	.word	.L228-.L64,.L229-.L64
+	.half	1
+	.byte	81
+	.word	.L229-.L64,.L23-.L64
+	.half	1
+	.byte	82
+	.word	.L23-.L64,.L24-.L64
+	.half	1
+	.byte	81
+	.word	.L24-.L64,.L22-.L64
+	.half	1
+	.byte	82
+	.word	.L230-.L64,.L231-.L64
+	.half	1
+	.byte	81
+	.word	.L231-.L64,.L26-.L64
+	.half	1
+	.byte	82
+	.word	.L26-.L64,.L5-.L64
+	.half	1
+	.byte	81
+	.word	.L5-.L64,.L160-.L64
+	.half	1
+	.byte	82
+	.word	0,0
+.L168:
+	.word	-1,.L64,.L224-.L64,.L13-.L64
+	.half	1
+	.byte	83
+	.word	0,0
+.L170:
+	.word	-1,.L64,.L223-.L64,.L13-.L64
+	.half	1
+	.byte	81
+	.word	0,0
+.L63:
+	.word	-1,.L64,0,.L160-.L64
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L162:
+	.word	-1,.L64,0,.L160-.L64
+	.half	1
+	.byte	85
+	.word	0,0
+.L163:
+	.word	0,0
+.L161:
+	.word	-1,.L64,0,.L160-.L64
+	.half	1
+	.byte	84
+	.word	0,0
+.L164:
+	.word	0,0
+.L165:
+	.word	-1,.L64,.L219-.L64,.L10-.L64
+	.half	5
+	.byte	144,32,157,32,0
+	.word	.L11-.L64,.L220-.L64
+	.half	5
+	.byte	144,32,157,32,0
+	.word	.L222-.L64,.L5-.L64
+	.half	5
+	.byte	144,32,157,32,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('myMath_fast_exp')
+	.sect	'.debug_loc'
+.L81:
+	.word	-1,.L82,0,.L202-.L82
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L203:
+	.word	-1,.L82,0,.L264-.L82
+	.half	1
+	.byte	84
+	.word	.L265-.L82,.L266-.L82
+	.half	1
+	.byte	82
+	.word	.L266-.L82,.L267-.L82
+	.half	1
+	.byte	95
+	.word	.L267-.L82,.L202-.L82
+	.half	1
+	.byte	82
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('myMath_iDigits')
+	.sect	'.debug_loc'
+.L77:
+	.word	-1,.L78,0,.L194-.L78
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L196:
+	.word	-1,.L78,.L249-.L78,.L250-.L78
+	.half	1
+	.byte	82
+	.word	.L50-.L78,.L251-.L78
+	.half	1
+	.byte	82
+	.word	.L53-.L78,.L51-.L78
+	.half	1
+	.byte	82
+	.word	0,0
+.L195:
+	.word	-1,.L78,0,.L54-.L78
+	.half	1
+	.byte	84
+	.word	.L252-.L78,.L253-.L78
+	.half	1
+	.byte	84
+	.word	.L53-.L78,.L254-.L78
+	.half	1
+	.byte	84
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('myMath_linear_interpolation')
+	.sect	'.debug_loc'
+.L191:
+	.word	-1,.L74,.L248-.L74,.L184-.L74
+	.half	5
+	.byte	144,32,157,32,0
+	.word	0,0
+.L188:
+	.word	-1,.L74,0,.L184-.L74
+	.half	1
+	.byte	84
+	.word	0,0
+.L187:
+	.word	-1,.L74,0,.L184-.L74
+	.half	1
+	.byte	101
+	.word	0,0
+.L190:
+	.word	-1,.L74,0,.L247-.L74
+	.half	1
+	.byte	85
+	.word	0,0
+.L73:
+	.word	-1,.L74,0,.L184-.L74
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L186:
+	.word	-1,.L74,0,.L184-.L74
+	.half	1
+	.byte	100
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('myMath_mx_sin')
+	.sect	'.debug_loc'
+.L67:
+	.word	-1,.L68,0,.L174-.L68
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L175:
+	.word	-1,.L68,0,.L174-.L68
+	.half	1
+	.byte	84
+	.word	0,0
+.L176:
+	.word	-1,.L68,.L236-.L68,.L30-.L68
+	.half	1
+	.byte	95
+	.word	.L31-.L68,.L237-.L68
+	.half	1
+	.byte	95
+	.word	.L237-.L68,.L32-.L68
+	.half	1
+	.byte	82
+	.word	.L32-.L68,.L33-.L68
+	.half	1
+	.byte	95
+	.word	.L33-.L68,.L174-.L68
+	.half	1
+	.byte	82
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('myMath_power')
+	.sect	'.debug_loc'
+.L199:
+	.word	-1,.L80,0,.L57-.L80
+	.half	1
+	.byte	84
+	.word	.L255-.L80,.L198-.L80
+	.half	1
+	.byte	88
+	.word	.L258-.L80,.L259-.L80
+	.half	1
+	.byte	84
+	.word	0,0
+.L79:
+	.word	-1,.L80,0,.L198-.L80
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L200:
+	.word	-1,.L80,0,.L57-.L80
+	.half	1
+	.byte	85
+	.word	.L256-.L80,.L198-.L80
+	.half	1
+	.byte	95
+	.word	0,0
+.L201:
+	.word	-1,.L80,.L257-.L80,.L57-.L80
+	.half	2
+	.byte	144,37
+	.word	.L260-.L80,.L261-.L80
+	.half	2
+	.byte	144,37
+	.word	.L262-.L80,.L263-.L80
+	.half	2
+	.byte	144,37
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('myMath_sin')
+	.sect	'.debug_loc'
+.L180:
+	.word	-1,.L70,.L239-.L70,.L177-.L70
+	.half	1
+	.byte	88
+	.word	0,0
+.L69:
+	.word	-1,.L70,0,.L177-.L70
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L178:
+	.word	-1,.L70,0,.L238-.L70
+	.half	1
+	.byte	84
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('myMath_sqrt')
+	.sect	'.debug_loc'
+.L159:
+	.word	-1,.L62,.L211-.L62,.L212-.L62
+	.half	1
+	.byte	95
+	.word	0,0
+.L155:
+	.word	-1,.L62,.L215-.L62,.L216-.L62
+	.half	5
+	.byte	144,32,157,32,0
+	.word	0,0
+.L61:
+	.word	-1,.L62,0,.L152-.L62
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L153:
+	.word	-1,.L62,0,.L152-.L62
+	.half	1
+	.byte	84
+	.word	0,0
+.L156:
+	.word	-1,.L62,.L213-.L62,.L214-.L62
+	.half	1
+	.byte	81
+	.word	0,0
+.L157:
+	.word	-1,.L62,.L216-.L62,.L217-.L62
+	.half	5
+	.byte	144,32,157,32,0
+	.word	.L217-.L62,.L152-.L62
+	.half	1
+	.byte	95
+	.word	0,0
+	.sdecl	'.debug_frame',debug
+	.sect	'.debug_frame'
+.L437:
+	.word	48
+	.word	-1
+	.byte	3,0,2,1,27,12,26,0,8,26,8,27,8,30,8,29,8,28,8,16,8,17,8,24,8,25,8,31,8,32,8,33,8,34,8,35,8,36,8,37,8,38
+	.byte	8,39
+	.sdecl	'.debug_frame',debug,cluster('myMath_sqrt')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L437,.L62,.L152-.L62
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('myMath_fast_atan2')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L437,.L64,.L160-.L64
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('myMath_atan')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L437,.L66,.L171-.L66
+	.sdecl	'.debug_frame',debug,cluster('myMath_mx_sin')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L437,.L68,.L174-.L68
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('myMath_sin')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L437,.L70,.L177-.L70
+	.sdecl	'.debug_frame',debug,cluster('myMath_cos')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L437,.L72,.L181-.L72
+	.sdecl	'.debug_frame',debug,cluster('myMath_linear_interpolation')
+	.sect	'.debug_frame'
+	.word	20
+	.word	.L437,.L74,.L184-.L74
+	.byte	8,18,8,19,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('myMath_delay')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L437,.L76,.L192-.L76
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('myMath_iDigits')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L437,.L78,.L194-.L78
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('myMath_power')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L437,.L80,.L198-.L80
+	.sdecl	'.debug_frame',debug,cluster('myMath_fast_exp')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L437,.L82,.L202-.L82
+	.sdecl	'.debug_frame',debug,cluster('_ifabs')
+	.sect	'.debug_frame'
+	.word	48
+	.word	.L437,.L84,.L204-.L84
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23,4
+	.word	(.L268-.L84)/2
+	.byte	19,8,22,26,3,19,138,8,4
+	.word	(.L204-.L268)/2
+	.byte	19,0,8,26,0,0
+	; Module end

@@ -1,0 +1,32 @@
+ case S_SHAPE_ROAD:
+            Manual_Flag_Inf.Beep_Level=1;
+            if(!Manual_Flag_Inf.Motor_Control_Mode)PwmInfNode.MotoDuty =Basic[S_SHAPE_ROAD].expect_speed;
+            CarStatusNode.forced_changed_point_distance=Basic[S_SHAPE_ROAD].Change_Point_Distance;
+            static int cut_way=-1;//-1表示从右往左切 1表示从左往右切
+            if((CarStatusNode.Read_count-StateSet.s_shape_data.S_SHAPE_Count[StateSet.StatusOrder_Count[Element_count]])%2==1)
+            {
+                float expcutyaw=get_two_points_azimuth(CarStatusNode.expx,CarStatusNode.expy,CarStatusNode.nextexpx,CarStatusNode.nextexpy);
+                if(cut_way==-1&&(Get_MinErrorYaw(Unify_Yaw(CarStatusNode.start_yaw-Basic[S_SHAPE_ROAD].Judge_GapYaw-180),CarStatusNode.yaw)>-5||Get_MinErrorYaw(expcutyaw,CarStatusNode.yaw)>-5))
+                {
+                    CarStatusNode.Interrupt_Change_Point=1;
+                    cut_way=-cut_way;
+                }else if(cut_way==1&&(Get_MinErrorYaw(Unify_Yaw(CarStatusNode.start_yaw+Basic[S_SHAPE_ROAD].Judge_GapYaw-180),CarStatusNode.yaw)<5||Get_MinErrorYaw(expcutyaw,CarStatusNode.yaw)<5))
+                {
+                    CarStatusNode.Interrupt_Change_Point=1;
+                    cut_way=-cut_way;
+                }
+            }else if((CarStatusNode.Read_count-StateSet.s_shape_data.S_SHAPE_Count[StateSet.StatusOrder_Count[Element_count]])%2==0)
+            {
+//                if(fabs(Get_MinErrorYaw(CarStatusNode.yaw,Unify_Yaw(CarStatusNode.start_yaw-180)))<5)
+                {
+                    if(CarStatusNode.Read_count==StateSet.s_shape_data.S_SHAPE_Count[StateSet.StatusOrder_Count[Element_count]]+(StateSet.s_shape_data.Barrel_Num[StateSet.StatusOrder_Count[Element_count]]-1)*2)
+                    {
+                        if(!Element_Toggle(Element_count))
+                            Road_state=STRAIGHT_ROAD;
+                        Element_count++;
+                    }
+                    CarStatusNode.Interrupt_Change_Point=1;
+                }
+            }
+            
+            

@@ -1,0 +1,13 @@
+eclipse.preferences.version=1
+encoding//Libraries/zf_device/zf_device_bmi270.c=UTF-8
+encoding//libraries/API/My_Math.c=UTF-8
+encoding//libraries/API/cam_preprocess.c=UTF-8
+encoding//libraries/API/cam_preprocess.h=UTF-8
+encoding//libraries/API/pid.c=UTF-8
+encoding//libraries/API/pid.h=UTF-8
+encoding//libraries/BSP/BMI088.h=UTF-8
+encoding//libraries/BSP/key.c=UTF-8
+encoding//libraries/BSP/key.h=UTF-8
+encoding//libraries/BSP/pwm.c=UTF-8
+encoding//libraries/BSP/pwm.h=UTF-8
+encoding/<project>=GBK
